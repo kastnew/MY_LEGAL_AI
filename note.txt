@@ -1,0 +1,99 @@
+Dưới đây là bản giải thích chi tiết toàn bộ các file code trong ollama_data, phân theo mức độ quan trọng (file cốt lõi nói kỹ từng hàm, file phụ trợ nói ngắn gọn).
+
+1. Bộ não điều phối & Cấu hình (Quan trọng)
+src/pipeline.py — Trục chính của toàn bộ hệ thống
+
+Định nghĩa class LegalRAGPipeline:
+
+__init__(retriever, llm_client, formatter_style): Nhận vào bất kỳ Retriever nào kế thừa BaseRetriever (Dense, Hybrid, Graph hoặc mô hình clone sau này) và OllamaClient.
+run(query, top_k=5, filters=None, verbose=True) -> AnswerResult:
+Mặc định lọc filters={"status": "active"} để tránh lấy điều luật hết hiệu lực.
+Gọi self.retriever.retrieve(...) và đo thời gian truy xuất (retrieval_ms).
+Gọi ContextFormatter.format(...) để đóng gói các điều luật tìm được thành chuỗi ngữ cảnh.
+Gọi self.llm_client.generate_irac(...) để sinh câu trả lời chuẩn IRAC và đo generation_ms.
+Trả về object AnswerResult thống nhất cho cả CLI, Notebook và Web API sau này.
+src/config.py
+_resolve_path(): Chuyển đường dẫn tương đối trong .env thành đường dẫn tuyệt đối theo BASE_DIR.
+Settings (tạo biến settings dùng toàn dự án): Gom toàn bộ đường dẫn (raw_data_dir, merged_file, chroma_normal_dir, chroma_article_dir, bm25_index_file, graph_file, output_dir) và cấu hình model (ollama_host, model_name, embedding_model, reranker_model, chunk_size, rrf_k, llm_temperature, llm_num_ctx).
+2. Tầng Truy xuất (src/retrievers/) — Trái tim thuật toán RAG (Rất quan trọng)
+src/retrievers/graph.py — GraphRAG Retriever
+
+Định nghĩa GraphRetriever(BaseRetriever):
+
+__init__(seed_retriever, graph_store, reranker, seed_k=5, max_hops=1, citation_boost=0.08): Mặc định dùng HybridRetriever(use_rerank=False, fusion_k=10) để tìm tập đỉnh mồi rộng, kết hợp NetworkXGraphStore và RerankerModel.
+retrieve(query, top_k=6, filters=None) -> list[RetrievedItem]:
+Tìm đỉnh mồi (Seeds): Gọi seed_retriever.retrieve() lấy seed_k điều luật ban đầu, gắn role = "primary".
+Mở rộng đồ thị (Graph Expansion): Với mỗi đỉnh mồi, gọi graph_store.get_referenced_articles(seed.id, max_hops=1) để kéo thêm các điều luật được viện dẫn trực tiếp (VD: từ Điều 41 kéo thêm Điều 36, Điều 39, Điều 46), gắn role = "referenced" và ghi chú related_to (được dẫn chiếu từ điều nào).
+Graph-Aware Reranking: Đưa toàn bộ tập ứng viên (gốc + mở rộng) qua Cross-Encoder reranker.rerank(), sau đó cộng thêm điểm thưởng citation_counts[id] * citation_boost cho những điều luật được nhiều đỉnh mồi cùng dẫn chiếu tới, rồi sắp xếp lại lấy top_k.
+src/retrievers/hybrid.py — Hybrid Search (từ RAG_HARD)
+reciprocal_rank_fusion(results_list, k=60, top_k=10): Gộp kết quả từ nhiều bộ tìm kiếm theo công thức RRF (
+∑
+1
+𝑘
++
+rank
+∑
+k+rank
+1
+	​
+
+) để loại bỏ sự chênh lệch thang điểm giữa BM25 và Cosine Similarity.
+HybridRetriever.retrieve(query, top_k=5, filters=None): Chạy song song BM25Retriever (top 20) + DenseRetriever (top 20) 
+→
+→ gộp bằng reciprocal_rank_fusion 
+→
+→ nếu use_rerank=True thì chấm điểm lại bằng Cross-Encoder.
+src/retrievers/dense.py & src/retrievers/sparse.py & src/retrievers/base.py (Ngắn gọn)
+base.py: Định nghĩa interface BaseRetriever với hàm trừu tượng retrieve() để mọi mô hình (kể cả repo clone sau này) cắm vào LegalRAGPipeline đều tương thích.
+dense.py: DenseRetriever.retrieve() mã hóa câu hỏi bằng bge-m3 rồi truy vấn ChromaDBManager.
+sparse.py: BM25Retriever.retrieve() gọi BM25Store.search() để tìm theo từ khóa chính xác (như số điều luật, thuật ngữ).
+3. Tầng Lưu trữ & Đồ thị (src/stores/) (Rất quan trọng)
+src/stores/graph_store.py — Xây dựng & Truy vấn Knowledge Graph
+BaseGraphStore: Interface chuẩn (build, save, load, get_article_node, get_referenced_articles) để sau này đổi sang Neo4j hay Graph DB khác không phải sửa GraphRetriever.
+NetworkXGraphStore:
+build(articles): Duyệt 909 điều luật để dựng đồ thị có hướng nx.DiGraph:
+Tạo các Nodes: Law (văn bản), Chapter (chương), Article (điều luật kèm actor_focus và text), Concept (từ tags và keywords).
+Tạo các Edges: PART_OF_LAW, PART_OF_CHAPTER, HAS_CONCEPT, NEXT_IN_CHAPTER (nối các điều liền kề cùng chương), và REFERENCES (dùng regex tìm Điều X trong nội dung để nối tới đúng Article trong cùng bộ luật).
+save() / load(): Lưu và đọc đồ thị dưới dạng pickle (data/graph/legal_kg.pkl).
+get_article_node(article_id): Trả về dữ liệu của 1 node Article.
+get_referenced_articles(article_id, max_hops=1): Duyệt BFS theo các cạnh đi ra REFERENCES để lấy các điều luật được dẫn chiếu.
+get_stats(): Thống kê tổng số node/edge theo từng loại và Top 10 điều luật được viện dẫn nhiều nhất.
+src/stores/vector_store.py — Quản lý ChromaDB
+ChromaDBManager:
+collection (property): Tự động get_or_create_collection với độ đo cosine.
+count(): Đếm số vector đang lưu.
+rebuild(chunks, embeddings, batch_size=200): Xóa collection cũ (nếu có), tạo mới và nạp toàn bộ chunks + vector theo từng batch.
+query(query_embedding, top_k, filters): Truy vấn vector kèm filter metadata (VD: status="active"), chuyển distance thành similarity = 1 - distance và đóng gói thành RetrievedItem.
+src/stores/bm25_store.py — Quản lý BM25 Index
+BM25Store:
+build(chunks): Tokenize tiếng Việt toàn bộ corpus bằng tokenize_vietnamese() và dựng BM25Okapi.
+save() / load(): Lưu và đọc lại bm25_index.pkl để không phải tokenize lại mỗi lần chạy.
+search(query, top_k, filters): Tính điểm BM25 cho query, lọc bỏ kết quả điểm <= 0 và áp dụng post-filter theo metadata.
+4. Tầng Dữ liệu & Tiền xử lý (src/ingestion/)
+src/ingestion/preprocessor.py (Quan trọng)
+article_to_text(article): Ghép Văn bản: ..., Điều X: ... và content thành chuỗi text hoàn chỉnh giữ ngữ cảnh.
+tokenize_vietnamese(text): Chuyển chữ thường và gọi underthesea.word_tokenize(text, format="text") để nối từ ghép bằng _ (vd: sa_thải, báo_trước) giúp BM25 bắt từ khóa chính xác.
+extract_article_references(content, own_article_number): Dùng regex [Đđ]iều\s+(\d+[a-zA-Z]?)\b trích xuất danh sách số điều luật được nhắc tới trong nội dung (loại trừ chính nó và khử trùng).
+detect_actor_focus(article): Đọc tiêu đề điều luật để gắn nhãn nhanh chủ thể (người lao động, người sử dụng lao động, hoặc chung).
+src/ingestion/loader.py & src/ingestion/chunker.py (Ngắn gọn)
+loader.py: Thay thế sol.py cũ; gồm merge_raw_articles() (quét đệ quy data/raw/*.json, khử trùng theo id, sắp xếp theo tên luật + số điều rồi ghi ra articles_merged.json) và load_articles().
+chunker.py: Gồm FixedSizeChunker (cắt nhỏ 500 ký tự, overlap 50 cho RAG_normal) và ArticleChunker (giữ nguyên 1 điều = 1 chunk cho RAG_HARD và GraphRAG), đều trả về list[Chunk].
+5. Tầng Sinh câu trả lời (src/generation/)
+src/generation/formatter.py (Quan trọng)
+ContextFormatter.format(retrieved, style="auto"):
+Nếu dùng RAG thường (style="flat" hoặc không có role/related_to): Format phẳng theo từng đoạn --- Điều luật i ---.
+Nếu dùng GraphRAG (style="subgraph" hoặc tự nhận diện có node referenced): In rõ nhãn [ĐIỀU LUẬT CHÍNH] hay [ĐIỀU LUẬT ĐƯỢC DẪN CHIẾU (từ Điều X)], kèm thông tin Phân cấp: Chương... và dòng Dẫn chiếu tới: ... để LLM không nhầm chủ thể và hiểu mối liên hệ giữa các điều.
+src/generation/prompts.py & src/generation/llm_client.py (Ngắn gọn)
+prompts.py: Lưu SYSTEM_PROMPT (vai trò trợ lý pháp lý, nhắc phân biệt NLĐ vs NSDLĐ) và USER_PROMPT_TEMPLATE (yêu cầu trả lời theo cấu trúc IRAC).
+llm_client.py: OllamaClient.generate_irac(query, context) gọi ollama.Client.chat() với temperature=0.2, num_ctx=8192.
+6. Tầng Lõi & Tiện ích (src/core/, src/utils/) (Ngắn gọn)
+src/core/schema.py: Định nghĩa 3 dataclass chuẩn: Chunk, RetrievedItem (chứa id, text, metadata, score, scores_detail, role, related_to), và AnswerResult.
+src/core/embeddings.py: EmbeddingModel (bọc SentenceTransformer, có encode và encode_query) + get_embedding_model() cache singleton trên RAM.
+src/core/reranker.py: RerankerModel.rerank() (bọc CrossEncoder) + get_reranker_model() cache singleton trên RAM.
+src/utils/exporter.py: save_result(result, filename) ghi câu hỏi, câu trả lời, danh sách nguồn kèm điểm số và thời gian chạy ra file .txt trong outputs/.
+Các file __init__.py: Khai báo package Python và export sẵn các class/hàm chính để import ngắn gọn.
+7. Scripts dòng lệnh (scripts/) & Notebooks (notebooks/)
+scripts/build_indexes.py: Hàm main() nhận tham số CLI (--merge, --bm25, --graph, --vector, --vector-normal, --all) để build dữ liệu và lưu chỉ mục xuống ổ cứng.
+scripts/ask.py: Hàm build_pipeline(mode) và vòng lặp main() cho phép chat hỏi-đáp liên tục trên terminal với --mode normal|hard|graph (chỉ load model 1 lần).
+notebooks/ (01_rag_normal.ipynb, 02_rag_hard.ipynb, 03_graph_rag.ipynb, 04_benchmark.ipynb): Các notebook mỏng chỉ import LegalRAGPipeline từ src/ để chạy thử nghiệm, kiểm tra thống kê đồ thị và đối chiếu đầu ra giữa 3 mô hình trên cùng bộ câu hỏi.
+requirements.txt & .env: Khai báo thư viện cần cài và biến môi trường (OLLAMA_HOST, MODEL_NAME, OUTPUT_DIR).
