@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-357",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "357",
+  "article_title": "Trách nhiệm do chậm thực hiện nghĩa vụ trả tiền",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "1. Trường hợp bên có nghĩa vụ chậm trả tiền thì bên đó phải trả lãi đối với số tiền chậm trả tương ứng với thời gian chậm trả.\n2. Lãi suất phát sinh do chậm trả tiền được xác định theo thỏa thuận của các bên nhưng không được vượt quá mức lãi suất được quy định tại khoản 1 Điều 468 của Bộ luật này; nếu không có thỏa thuận thì thực hiện theo quy định tại khoản 2 Điều 468 của Bộ luật này.",
+  "content_html": "<p>1. Trường hợp bên có nghĩa vụ chậm trả tiền thì bên đó phải trả lãi đối với số tiền chậm trả tương ứng với thời gian chậm trả.</p><p>2. Lãi suất phát sinh do chậm trả tiền được xác định theo thỏa thuận của các bên nhưng không được vượt quá mức lãi suất được quy định tại khoản 1 Điều 468 của Bộ luật này; nếu không có thỏa thuận thì thực hiện theo quy định tại khoản 2 Điều 468 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên có nghĩa vụ chậm trả tiền thì bên đó phải trả lãi đối với số tiền chậm trả tương ứng với thời gian chậm trả."
+    },
+    {
+      "clause_number": "2",
+      "content": "Lãi suất phát sinh do chậm trả tiền được xác định theo thỏa thuận của các bên nhưng không được vượt quá mức lãi suất được quy định tại khoản 1 Điều 468 của Bộ luật này; nếu không có thỏa thuận thì thực hiện theo quy định tại khoản 2 Điều 468 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-468"
+  ],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "lãi suất",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:84eb532128c9ec2d7bc774c7527c46c0f5b696af533bbf92e415854cf8063235"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-329",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "329",
+  "article_title": "Ký cược",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Ký cược là việc bên thuê tài sản là động sản giao cho bên cho thuê một khoản tiền hoặc kim khí quý, đá quý hoặc vật có giá trị khác (sau đây gọi chung là tài sản ký cược) trong một thời hạn để bảo đảm việc trả lại tài sản thuê.\n2. Trường hợp tài sản thuê được trả lại thì bên thuê được nhận lại tài sản ký cược sau khi trả tiền thuê; nếu bên thuê không trả lại tài sản thuê thì bên cho thuê có quyền đòi lại tài sản thuê; nếu tài sản thuê không còn để trả lại thì tài sản ký cược thuộc về bên cho thuê.",
+  "content_html": "<p>1. Ký cược là việc bên thuê tài sản là động sản giao cho bên cho thuê một khoản tiền hoặc kim khí quý, đá quý hoặc vật có giá trị khác (sau đây gọi chung là tài sản ký cược) trong một thời hạn để bảo đảm việc trả lại tài sản thuê.</p><p>2. Trường hợp tài sản thuê được trả lại thì bên thuê được nhận lại tài sản ký cược sau khi trả tiền thuê; nếu bên thuê không trả lại tài sản thuê thì bên cho thuê có quyền đòi lại tài sản thuê; nếu tài sản thuê không còn để trả lại thì tài sản ký cược thuộc về bên cho thuê.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Ký cược là việc bên thuê tài sản là động sản giao cho bên cho thuê một khoản tiền hoặc kim khí quý, đá quý hoặc vật có giá trị khác (sau đây gọi chung là tài sản ký cược) trong một thời hạn để bảo đảm việc trả lại tài sản thuê."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp tài sản thuê được trả lại thì bên thuê được nhận lại tài sản ký cược sau khi trả tiền thuê; nếu bên thuê không trả lại tài sản thuê thì bên cho thuê có quyền đòi lại tài sản thuê; nếu tài sản thuê không còn để trả lại thì tài sản ký cược thuộc về bên cho thuê."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_thue",
+    "tai_san"
+  ],
+  "keywords": [
+    "ký cược",
+    "thời hạn",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d9b2a8ec649d6ccd94e0b0b1e5fc90bac3ea598b48108d5893b9207a3afba9b7"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-358",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "358",
+  "article_title": "Trách nhiệm do không thực hiện hoặc không được thực hiện một công việc",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "1. Trường hợp bên có nghĩa vụ không thực hiện một công việc mà mình phải thực hiện thì bên có quyền có thể yêu cầu bên có nghĩa vụ tiếp tục thực hiện hoặc tự mình thực hiện hoặc giao người khác thực hiện công việc đó và yêu cầu bên có nghĩa vụ thanh toán chi phí hợp lý, bồi thường thiệt hại.\n2. Khi bên có nghĩa vụ không được thực hiện một công việc mà lại thực hiện công việc đó thì bên có quyền được quyền yêu cầu bên có nghĩa vụ phải chấm dứt việc thực hiện, khôi phục tình trạng ban đầu và bồi thường thiệt hại.",
+  "content_html": "<p>1. Trường hợp bên có nghĩa vụ không thực hiện một công việc mà mình phải thực hiện thì bên có quyền có thể yêu cầu bên có nghĩa vụ tiếp tục thực hiện hoặc tự mình thực hiện hoặc giao người khác thực hiện công việc đó và yêu cầu bên có nghĩa vụ thanh toán chi phí hợp lý, bồi thường thiệt hại.</p><p>2. Khi bên có nghĩa vụ không được thực hiện một công việc mà lại thực hiện công việc đó thì bên có quyền được quyền yêu cầu bên có nghĩa vụ phải chấm dứt việc thực hiện, khôi phục tình trạng ban đầu và bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên có nghĩa vụ không thực hiện một công việc mà mình phải thực hiện thì bên có quyền có thể yêu cầu bên có nghĩa vụ tiếp tục thực hiện hoặc tự mình thực hiện hoặc giao người khác thực hiện công việc đó và yêu cầu bên có nghĩa vụ thanh toán chi phí hợp lý, bồi thường thiệt hại."
+    },
+    {
+      "clause_number": "2",
+      "content": "Khi bên có nghĩa vụ không được thực hiện một công việc mà lại thực hiện công việc đó thì bên có quyền được quyền yêu cầu bên có nghĩa vụ phải chấm dứt việc thực hiện, khôi phục tình trạng ban đầu và bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:50bfc2410c2379f47ffe40de66c5a0fed85bb51b2cf82cb75cafd4a44e2df327"
+}

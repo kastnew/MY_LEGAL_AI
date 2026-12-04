@@ -1,0 +1,56 @@
+{
+  "id": "91-2015-QH13-dieu-490",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "490",
+  "article_title": "Bảo quản, bảo dưỡng, định đoạt tài sản thuê khoán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "1. Trong thời hạn khai thác tài sản thuê khoán, bên thuê khoán phải bảo quản, bảo dưỡng tài sản thuê khoán và trang thiết bị kèm theo bằng chi phí của mình, trừ trường hợp có thoả thuận khác; nếu bên thuê khoán làm mất, hư hỏng hoặc làm mất giá trị, giảm sút giá trị tài sản thuê khoán thì phải bồi thường thiệt hại. Bên thuê khoán không chịu trách nhiệm về những hao mòn tự nhiên do sử dụng tài sản thuê khoán.\n2. Bên thuê khoán có thể tự mình sửa chữa, cải tạo tài sản thuê khoán, nếu có thoả thuận và phải bảo toàn giá trị tài sản thuê khoán.\nBên cho thuê khoán phải thanh toán cho bên thuê khoán chi phí hợp lý để sửa chữa, cải tạo tài sản thuê khoán theo thoả thuận.\n3. Bên thuê khoán không được cho thuê khoán lại, trừ trường hợp được bên cho thuê khoán đồng ý.",
+  "content_html": "<p>1. Trong thời hạn khai thác tài sản thuê khoán, bên thuê khoán phải bảo quản, bảo dưỡng tài sản thuê khoán và trang thiết bị kèm theo bằng chi phí của mình, trừ trường hợp có thoả thuận khác; nếu bên thuê khoán làm mất, hư hỏng hoặc làm mất giá trị, giảm sút giá trị tài sản thuê khoán thì phải bồi thường thiệt hại. Bên thuê khoán không chịu trách nhiệm về những hao mòn tự nhiên do sử dụng tài sản thuê khoán.</p><p>2. Bên thuê khoán có thể tự mình sửa chữa, cải tạo tài sản thuê khoán, nếu có thoả thuận và phải bảo toàn giá trị tài sản thuê khoán.</p><p>Bên cho thuê khoán phải thanh toán cho bên thuê khoán chi phí hợp lý để sửa chữa, cải tạo tài sản thuê khoán theo thoả thuận.</p><p>3. Bên thuê khoán không được cho thuê khoán lại, trừ trường hợp được bên cho thuê khoán đồng ý.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trong thời hạn khai thác tài sản thuê khoán, bên thuê khoán phải bảo quản, bảo dưỡng tài sản thuê khoán và trang thiết bị kèm theo bằng chi phí của mình, trừ trường hợp có thoả thuận khác; nếu bên thuê khoán làm mất, hư hỏng hoặc làm mất giá trị, giảm sút giá trị tài sản thuê khoán thì phải bồi thường thiệt hại. Bên thuê khoán không chịu trách nhiệm về những hao mòn tự nhiên do sử dụng tài sản thuê khoán."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên thuê khoán có thể tự mình sửa chữa, cải tạo tài sản thuê khoán, nếu có thoả thuận và phải bảo toàn giá trị tài sản thuê khoán.\nBên cho thuê khoán phải thanh toán cho bên thuê khoán chi phí hợp lý để sửa chữa, cải tạo tài sản thuê khoán theo thoả thuận."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bên thuê khoán không được cho thuê khoán lại, trừ trường hợp được bên cho thuê khoán đồng ý."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "sử dụng",
+    "thời hạn",
+    "tài sản",
+    "định đoạt"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:9c2c3a46346f0e69473886f6d2cc4030a06d713f6caf5ed53f3792b4b1264ace"
+}

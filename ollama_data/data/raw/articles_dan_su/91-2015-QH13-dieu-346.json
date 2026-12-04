@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-346",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "346",
+  "article_title": "Cầm giữ tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "Cầm giữ tài sản là việc bên có quyền (sau đây gọi là bên cầm giữ) đang nắm giữ hợp pháp tài sản là đối tượng của hợp đồng song vụ được chiếm giữ tài sản trong trường hợp bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ.",
+  "content_html": "<p>Cầm giữ tài sản là việc bên có quyền (sau đây gọi là bên cầm giữ) đang nắm giữ hợp pháp tài sản là đối tượng của hợp đồng song vụ được chiếm giữ tài sản trong trường hợp bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cầm giữ tài sản là việc bên có quyền (sau đây gọi là bên cầm giữ) đang nắm giữ hợp pháp tài sản là đối tượng của hợp đồng song vụ được chiếm giữ tài sản trong trường hợp bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:dae0077306f8eb8f31396042f2adae88a998661569b68b11831ba226add874d5"
+}

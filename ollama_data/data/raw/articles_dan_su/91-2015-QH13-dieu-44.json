@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-44",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "44",
+  "article_title": "Nơi cư trú của quân nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 3",
+  "section_title": "Nơi Cư Trú",
+  "content": "1. Nơi cư trú của quân nhân đang thực hiện nghĩa vụ quân sự là nơi đơn vị của quân nhân đó đóng quân.\n2. Nơi cư trú của sĩ quan quân đội, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng là nơi đơn vị của người đó đóng quân, trừ trường hợp họ có nơi cư trú theo quy định tại khoản 1 Điều 40 của Bộ luật này.",
+  "content_html": "<p>1. Nơi cư trú của quân nhân đang thực hiện nghĩa vụ quân sự là nơi đơn vị của quân nhân đó đóng quân.</p><p>2. Nơi cư trú của sĩ quan quân đội, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng là nơi đơn vị của người đó đóng quân, trừ trường hợp họ có nơi cư trú theo quy định tại khoản 1 Điều 40 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nơi cư trú của quân nhân đang thực hiện nghĩa vụ quân sự là nơi đơn vị của quân nhân đó đóng quân."
+    },
+    {
+      "clause_number": "2",
+      "content": "Nơi cư trú của sĩ quan quân đội, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng là nơi đơn vị của người đó đóng quân, trừ trường hợp họ có nơi cư trú theo quy định tại khoản 1 Điều 40 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-40"
+  ],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "nơi cư trú",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c7b8e33f3e109b17065b01e2fdc2ae0fe0249e3e3d91d0c0fcaecbc7955f0d43"
+}

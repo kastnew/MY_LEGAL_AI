@@ -1,0 +1,64 @@
+{
+  "id": "91-2015-QH13-dieu-623",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "623",
+  "article_title": "Thời hiệu thừa kế",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxi",
+  "chapter_title": "Quy Định Chung",
+  "section": null,
+  "section_title": null,
+  "content": "1. Thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản, kể từ thời điểm mở thừa kế. Hết thời hạn này thì di sản thuộc về người thừa kế đang quản lý di sản đó. Trường hợp không có người thừa kế đang quản lý di sản thì di sản được giải quyết như sau:\na) Di sản thuộc quyền sở hữu của người đang chiếm hữu theo quy định tại Điều 236 của Bộ luật này;\nb) Di sản thuộc về Nhà nước, nếu không có người chiếm hữu quy định tại điểm a khoản này.\n2. Thời hiệu để người thừa kế yêu cầu xác nhận quyền thừa kế của mình hoặc bác bỏ quyền thừa kế của người khác là 10 năm, kể từ thời điểm mở thừa kế.\n3. Thời hiệu yêu cầu người thừa kế thực hiện nghĩa vụ về tài sản của người chết để lại là 03 năm, kể từ thời điểm mở thừa kế.",
+  "content_html": "<p>1. Thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản, kể từ thời điểm mở thừa kế. Hết thời hạn này thì di sản thuộc về người thừa kế đang quản lý di sản đó. Trường hợp không có người thừa kế đang quản lý di sản thì di sản được giải quyết như sau:</p><p>a) Di sản thuộc quyền sở hữu của người đang chiếm hữu theo quy định tại Điều 236 của Bộ luật này;</p><p>b) Di sản thuộc về Nhà nước, nếu không có người chiếm hữu quy định tại điểm a khoản này.</p><p>2. Thời hiệu để người thừa kế yêu cầu xác nhận quyền thừa kế của mình hoặc bác bỏ quyền thừa kế của người khác là 10 năm, kể từ thời điểm mở thừa kế.</p><p>3. Thời hiệu yêu cầu người thừa kế thực hiện nghĩa vụ về tài sản của người chết để lại là 03 năm, kể từ thời điểm mở thừa kế.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản, kể từ thời điểm mở thừa kế. Hết thời hạn này thì di sản thuộc về người thừa kế đang quản lý di sản đó. Trường hợp không có người thừa kế đang quản lý di sản thì di sản được giải quyết như sau:\na) Di sản thuộc quyền sở hữu của người đang chiếm hữu theo quy định tại Điều 236 của Bộ luật này;\nb) Di sản thuộc về Nhà nước, nếu không có người chiếm hữu quy định tại điểm a khoản này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thời hiệu để người thừa kế yêu cầu xác nhận quyền thừa kế của mình hoặc bác bỏ quyền thừa kế của người khác là 10 năm, kể từ thời điểm mở thừa kế."
+    },
+    {
+      "clause_number": "3",
+      "content": "Thời hiệu yêu cầu người thừa kế thực hiện nghĩa vụ về tài sản của người chết để lại là 03 năm, kể từ thời điểm mở thừa kế."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-236"
+  ],
+  "tags": [
+    "chiem_huu",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_so_huu",
+    "tai_san",
+    "thoi_hieu",
+    "thua_ke"
+  ],
+  "keywords": [
+    "bất động sản",
+    "chiếm hữu",
+    "nghĩa vụ",
+    "quyền sở hữu",
+    "thời hiệu",
+    "thời hạn",
+    "thừa kế",
+    "thực hiện nghĩa vụ",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:3b02a588284d203c974b00baedb1cee05e1e5432a1ecc31d8825e215b68211cb"
+}

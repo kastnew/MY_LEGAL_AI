@@ -1,0 +1,39 @@
+{
+  "id": "45-2019-QH14-dieu-9",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "9",
+  "article_title": "Việc làm, giải quyết việc làm",
+  "chapter": "Chương II",
+  "chapter_title": "Việc làm, tuyển dụng và quản lý lao động",
+  "section": null,
+  "section_title": null,
+  "content": "1. Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.\n2. Nhà nước, người sử dụng lao động và xã hội có trách nhiệm tham gia giải quyết việc làm, bảo đảm cho mọi người có khả năng lao động đều có cơ hội có việc làm.",
+  "content_html": "<p>1. Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm.</p><p>2. Nhà nước, người sử dụng lao động và xã hội có trách nhiệm tham gia giải quyết việc làm, bảo đảm cho mọi người có khả năng lao động đều có cơ hội có việc làm.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm."
+    },
+    {
+      "clause_number": "2",
+      "content": "Nhà nước, người sử dụng lao động và xã hội có trách nhiệm tham gia giải quyết việc làm, bảo đảm cho mọi người có khả năng lao động đều có cơ hội có việc làm."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:39131e04472ed7183f3a136111421b73617c2b7d446220fd0a0ffb3bd53dda71"
+}

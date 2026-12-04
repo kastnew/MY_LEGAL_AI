@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-388",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "388",
+  "article_title": "Thời điểm đề nghị giao kết hợp đồng có hiệu lực",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Thời điểm đề nghị giao kết hợp đồng có hiệu lực được xác định như sau:\na) Do bên đề nghị ấn định;\nb) Nếu bên đề nghị không ấn định thì đề nghị giao kết hợp đồng có hiệu lực kể từ khi bên được đề nghị nhận được đề nghị đó, trừ trường hợp luật liên quan có quy định khác.\n2. Các trường hợp sau đây được coi là đã nhận được đề nghị giao kết hợp đồng:\na) Đề nghị được chuyển đến nơi cư trú, nếu bên được đề nghị là cá nhân; được chuyển đến trụ sở, nếu bên được đề nghị là pháp nhân;\nb) Đề nghị được đưa vào hệ thống thông tin chính thức của bên được đề nghị;\nc) Khi bên được đề nghị biết được đề nghị giao kết hợp đồng thông qua các phương thức khác.",
+  "content_html": "<p>1. Thời điểm đề nghị giao kết hợp đồng có hiệu lực được xác định như sau:</p><p>a) Do bên đề nghị ấn định;</p><p>b) Nếu bên đề nghị không ấn định thì đề nghị giao kết hợp đồng có hiệu lực kể từ khi bên được đề nghị nhận được đề nghị đó, trừ trường hợp luật liên quan có quy định khác.</p><p>2. Các trường hợp sau đây được coi là đã nhận được đề nghị giao kết hợp đồng:</p><p>a) Đề nghị được chuyển đến nơi cư trú, nếu bên được đề nghị là cá nhân; được chuyển đến trụ sở, nếu bên được đề nghị là pháp nhân;</p><p>b) Đề nghị được đưa vào hệ thống thông tin chính thức của bên được đề nghị;</p><p>c) Khi bên được đề nghị biết được đề nghị giao kết hợp đồng thông qua các phương thức khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thời điểm đề nghị giao kết hợp đồng có hiệu lực được xác định như sau:\na) Do bên đề nghị ấn định;\nb) Nếu bên đề nghị không ấn định thì đề nghị giao kết hợp đồng có hiệu lực kể từ khi bên được đề nghị nhận được đề nghị đó, trừ trường hợp luật liên quan có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Các trường hợp sau đây được coi là đã nhận được đề nghị giao kết hợp đồng:\na) Đề nghị được chuyển đến nơi cư trú, nếu bên được đề nghị là cá nhân; được chuyển đến trụ sở, nếu bên được đề nghị là pháp nhân;\nb) Đề nghị được đưa vào hệ thống thông tin chính thức của bên được đề nghị;\nc) Khi bên được đề nghị biết được đề nghị giao kết hợp đồng thông qua các phương thức khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "nơi cư trú",
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:a9d81bdc4706df0929c40527d75d695976febecb27dfae157a46533141018ba2"
+}

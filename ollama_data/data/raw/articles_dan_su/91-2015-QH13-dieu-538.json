@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-538",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "538",
+  "article_title": "Giao tài sản cho bên nhận tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Bên nhận tài sản có thể là bên thuê vận chuyển tài sản hoặc là người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản.\n2. Bên vận chuyển phải giao tài sản đầy đủ, đúng thời hạn và địa điểm cho bên nhận tài sản theo thoả thuận.\n3. Trường hợp tài sản đã được chuyển đến địa điểm giao tài sản đúng thời hạn nhưng không có bên nhận tài sản thì bên vận chuyển có thể gửi số tài sản đó tại nơi nhận gửi giữ và phải báo ngay cho bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản. Bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản phải chịu chi phí hợp lý phát sinh từ việc gửi giữ tài sản.\n    Nghĩa vụ giao tài sản hoàn thành khi tài sản đã được gửi giữ và bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản đã được thông báo về việc gửi giữ.",
+  "content_html": "<p>1. Bên nhận tài sản có thể là bên thuê vận chuyển tài sản hoặc là người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản.</p><p>2. Bên vận chuyển phải giao tài sản đầy đủ, đúng thời hạn và địa điểm cho bên nhận tài sản theo thoả thuận.</p><p>3. Trường hợp tài sản đã được chuyển đến địa điểm giao tài sản đúng thời hạn nhưng không có bên nhận tài sản thì bên vận chuyển có thể gửi số tài sản đó tại nơi nhận gửi giữ và phải báo ngay cho bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản. Bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản phải chịu chi phí hợp lý phát sinh từ việc gửi giữ tài sản.\n    Nghĩa vụ giao tài sản hoàn thành khi tài sản đã được gửi giữ và bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản đã được thông báo về việc gửi giữ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên nhận tài sản có thể là bên thuê vận chuyển tài sản hoặc là người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên vận chuyển phải giao tài sản đầy đủ, đúng thời hạn và địa điểm cho bên nhận tài sản theo thoả thuận."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp tài sản đã được chuyển đến địa điểm giao tài sản đúng thời hạn nhưng không có bên nhận tài sản thì bên vận chuyển có thể gửi số tài sản đó tại nơi nhận gửi giữ và phải báo ngay cho bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản. Bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản phải chịu chi phí hợp lý phát sinh từ việc gửi giữ tài sản.\n    Nghĩa vụ giao tài sản hoàn thành khi tài sản đã được gửi giữ và bên thuê vận chuyển hoặc người thứ ba được bên thuê vận chuyển chỉ định nhận tài sản đã được thông báo về việc gửi giữ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:3d8469c14fbfac66039844d86d2164b7f064a16979562e2a1fee383cbd13fa94"
+}

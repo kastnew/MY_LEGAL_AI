@@ -1,0 +1,56 @@
+{
+  "id": "91-2015-QH13-dieu-632",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "632",
+  "article_title": "Người làm chứng cho việc lập di chúc",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "Mọi người đều có thể làm chứng cho việc lập di chúc, trừ những người sau đây:\n1. Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc.\n2. Người có quyền, nghĩa vụ tài sản liên quan tới nội dung di chúc.\n3. Người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi.",
+  "content_html": "<p>Mọi người đều có thể làm chứng cho việc lập di chúc, trừ những người sau đây:</p><p>1. Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc.</p><p>2. Người có quyền, nghĩa vụ tài sản liên quan tới nội dung di chúc.</p><p>3. Người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người có quyền, nghĩa vụ tài sản liên quan tới nội dung di chúc."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người chưa thành niên, người mất năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "nghia_vu_dan_su",
+    "tai_san",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "nghĩa vụ",
+    "năng lực hành vi",
+    "thừa kế",
+    "thừa kế theo di chúc",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:578aa8f18aac1fd44e7e4c965038fba21afe819ebaf0b68a4243ecaf38b6a589"
+}

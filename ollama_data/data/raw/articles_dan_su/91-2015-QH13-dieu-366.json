@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-366",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "366",
+  "article_title": "Nghĩa vụ cung cấp thông tin và chuyển giao giấy tờ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 5",
+  "section_title": "Chuyển Giao Quyền Yêu Cầu Và Chuyển Giao Nghĩa Vụ",
+  "content": "1. Người chuyển giao quyền yêu cầu phải cung cấp thông tin cần thiết, chuyển giao giấy tờ có liên quan cho người thế quyền.\n2. Người chuyển giao quyền yêu cầu vi phạm nghĩa vụ quy định tại khoản 1 Điều này mà gây thiệt hại thì phải bồi thường thiệt hại.",
+  "content_html": "<p>1. Người chuyển giao quyền yêu cầu phải cung cấp thông tin cần thiết, chuyển giao giấy tờ có liên quan cho người thế quyền.</p><p>2. Người chuyển giao quyền yêu cầu vi phạm nghĩa vụ quy định tại khoản 1 Điều này mà gây thiệt hại thì phải bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người chuyển giao quyền yêu cầu phải cung cấp thông tin cần thiết, chuyển giao giấy tờ có liên quan cho người thế quyền."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người chuyển giao quyền yêu cầu vi phạm nghĩa vụ quy định tại khoản 1 Điều này mà gây thiệt hại thì phải bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:91b2f3a09da3ddb09664a41f9ff13dfd6c5502a86c930f4fc83a2a04175da3a2"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-464",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "464",
+  "article_title": "Quyền sở hữu đối với tài sản vay",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 4",
+  "section_title": "Hợp Đồng Vay Tài Sản",
+  "content": "Bên vay trở thành chủ sở hữu tài sản vay kể từ thời điểm nhận tài sản đó.",
+  "content_html": "<p>Bên vay trở thành chủ sở hữu tài sản vay kể từ thời điểm nhận tài sản đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên vay trở thành chủ sở hữu tài sản vay kể từ thời điểm nhận tài sản đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_vay",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "quyền sở hữu",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:84415512a3c61847e3173da7ee32a9340cb69d4bbac86cacd4047d4c8c849a1e"
+}

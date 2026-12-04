@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-486",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "486",
+  "article_title": "Giá thuê khoán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "Giá thuê khoán do các bên thoả thuận; nếu thuê khoán thông qua đấu thầu thì giá thuê khoán là giá được xác định theo kết quả đấu thầu.",
+  "content_html": "<p>Giá thuê khoán do các bên thoả thuận; nếu thuê khoán thông qua đấu thầu thì giá thuê khoán là giá được xác định theo kết quả đấu thầu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Giá thuê khoán do các bên thoả thuận; nếu thuê khoán thông qua đấu thầu thì giá thuê khoán là giá được xác định theo kết quả đấu thầu."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue"
+  ],
+  "keywords": [
+    "hợp đồng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1bad99b5621bc1f1abfeb89dfd75b6155411a0f80d800b033cc5240799ca49a1"
+}

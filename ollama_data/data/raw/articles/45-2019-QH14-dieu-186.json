@@ -1,0 +1,39 @@
+{
+  "id": "45-2019-QH14-dieu-186",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "186",
+  "article_title": "Cấm hành động đơn phương trong khi tranh chấp lao động đang được giải quyết",
+  "chapter": "Chương XIV",
+  "chapter_title": "Giải quyết tranh chấp lao động",
+  "section": "Mục 1",
+  "section_title": "Những quy định chung về giải quyết tranh chấp lao động",
+  "content": "Khi tranh chấp lao động đang được cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết trong thời hạn theo quy định của Bộ luật này thì không bên nào được hành động đơn phương chống lại bên kia.",
+  "content_html": "<p>Khi tranh chấp lao động đang được cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết trong thời hạn theo quy định của Bộ luật này thì không bên nào được hành động đơn phương chống lại bên kia.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi tranh chấp lao động đang được cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết trong thời hạn theo quy định của Bộ luật này thì không bên nào được hành động đơn phương chống lại bên kia."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "don_phuong_cham_dut",
+    "lao_dong",
+    "tranh_chap_lao_dong"
+  ],
+  "keywords": [
+    "tranh chấp lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:985abf09a12f1fdfd6a786f405400da9da37e6d7d8714d414b7877eaa5101725"
+}

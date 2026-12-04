@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-418",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "418",
+  "article_title": "Thoả thuận phạt vi phạm",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Phạt vi phạm là sự thoả thuận giữa các bên trong hợp đồng, theo đó bên vi phạm nghĩa vụ phải nộp một khoản tiền cho bên bị vi phạm.\n2. Mức phạt vi phạm do các bên thoả thuận, trừ trường hợp luật liên quan có quy định khác.\n3. Các bên có thể thoả thuận về việc bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm mà không phải bồi thường thiệt hại hoặc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại.\nTrường hợp các bên có thoả thuận về phạt vi phạm nhưng không thỏa thuận về việc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại thì bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm.",
+  "content_html": "<p>1. Phạt vi phạm là sự thoả thuận giữa các bên trong hợp đồng, theo đó bên vi phạm nghĩa vụ phải nộp một khoản tiền cho bên bị vi phạm.</p><p>2. Mức phạt vi phạm do các bên thoả thuận, trừ trường hợp luật liên quan có quy định khác.</p><p>3. Các bên có thể thoả thuận về việc bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm mà không phải bồi thường thiệt hại hoặc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại.</p><p>Trường hợp các bên có thoả thuận về phạt vi phạm nhưng không thỏa thuận về việc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại thì bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Phạt vi phạm là sự thoả thuận giữa các bên trong hợp đồng, theo đó bên vi phạm nghĩa vụ phải nộp một khoản tiền cho bên bị vi phạm."
+    },
+    {
+      "clause_number": "2",
+      "content": "Mức phạt vi phạm do các bên thoả thuận, trừ trường hợp luật liên quan có quy định khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Các bên có thể thoả thuận về việc bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm mà không phải bồi thường thiệt hại hoặc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại.\nTrường hợp các bên có thoả thuận về phạt vi phạm nhưng không thỏa thuận về việc vừa phải chịu phạt vi phạm và vừa phải bồi thường thiệt hại thì bên vi phạm nghĩa vụ chỉ phải chịu phạt vi phạm."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1ae03a199af8551e54911b5bbf31f5899a52377c6bd16323482eba5f5893be75"
+}

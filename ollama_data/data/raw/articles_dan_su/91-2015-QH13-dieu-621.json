@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-621",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "621",
+  "article_title": "Người không được quyền hưởng di sản",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxi",
+  "chapter_title": "Quy Định Chung",
+  "section": null,
+  "section_title": null,
+  "content": "1. Những người sau đây không được quyền hưởng di sản:\na) Người bị kết án về hành vi cố ý xâm phạm tính mạng, sức khoẻ hoặc về hành vi ngược đãi nghiêm trọng, hành hạ người để lại di sản, xâm phạm nghiêm trọng danh dự, nhân phẩm của người đó;\nb) Người vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng người để lại di sản;\nc) Người bị kết án về hành vi cố ý xâm phạm tính mạng người thừa kế khác nhằm hưởng một phần hoặc toàn bộ phần di sản mà người thừa kế đó có quyền hưởng;\nd) Người có hành vi lừa dối, cưỡng ép hoặc ngăn cản người để lại di sản trong việc lập di chúc; giả mạo di chúc, sửa chữa di chúc, huỷ di chúc, che giấu di chúc nhằm hưởng một phần hoặc toàn bộ di sản trái với ý chí của người để lại di sản.\n2. Những người quy định tại khoản 1 Điều này vẫn được hưởng di sản, nếu người để lại di sản đã biết hành vi của những người đó, nhưng vẫn cho họ hưởng di sản theo di chúc.",
+  "content_html": "<p>1. Những người sau đây không được quyền hưởng di sản:</p><p>a) Người bị kết án về hành vi cố ý xâm phạm tính mạng, sức khoẻ hoặc về hành vi ngược đãi nghiêm trọng, hành hạ người để lại di sản, xâm phạm nghiêm trọng danh dự, nhân phẩm của người đó;</p><p>b) Người vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng người để lại di sản;</p><p>c) Người bị kết án về hành vi cố ý xâm phạm tính mạng người thừa kế khác nhằm hưởng một phần hoặc toàn bộ phần di sản mà người thừa kế đó có quyền hưởng;</p><p>d) Người có hành vi lừa dối, cưỡng ép hoặc ngăn cản người để lại di sản trong việc lập di chúc; giả mạo di chúc, sửa chữa di chúc, huỷ di chúc, che giấu di chúc nhằm hưởng một phần hoặc toàn bộ di sản trái với ý chí của người để lại di sản.</p><p>2. Những người quy định tại khoản 1 Điều này vẫn được hưởng di sản, nếu người để lại di sản đã biết hành vi của những người đó, nhưng vẫn cho họ hưởng di sản theo di chúc.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Những người sau đây không được quyền hưởng di sản:\na) Người bị kết án về hành vi cố ý xâm phạm tính mạng, sức khoẻ hoặc về hành vi ngược đãi nghiêm trọng, hành hạ người để lại di sản, xâm phạm nghiêm trọng danh dự, nhân phẩm của người đó;\nb) Người vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng người để lại di sản;\nc) Người bị kết án về hành vi cố ý xâm phạm tính mạng người thừa kế khác nhằm hưởng một phần hoặc toàn bộ phần di sản mà người thừa kế đó có quyền hưởng;\nd) Người có hành vi lừa dối, cưỡng ép hoặc ngăn cản người để lại di sản trong việc lập di chúc; giả mạo di chúc, sửa chữa di chúc, huỷ di chúc, che giấu di chúc nhằm hưởng một phần hoặc toàn bộ di sản trái với ý chí của người để lại di sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Những người quy định tại khoản 1 Điều này vẫn được hưởng di sản, nếu người để lại di sản đã biết hành vi của những người đó, nhưng vẫn cho họ hưởng di sản theo di chúc."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "nghia_vu_dan_su",
+    "thua_ke"
+  ],
+  "keywords": [
+    "danh dự, nhân phẩm",
+    "di chúc",
+    "nghĩa vụ",
+    "thừa kế"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:3d140fee2eaaff0813c2bb75bc4639bf7fbb2462022b13f52253b4002e7e55e8"
+}

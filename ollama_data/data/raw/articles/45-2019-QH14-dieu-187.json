@@ -1,0 +1,48 @@
+{
+  "id": "45-2019-QH14-dieu-187",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "187",
+  "article_title": "Thẩm quyền giải quyết tranh chấp lao động cá nhân",
+  "chapter": "Chương XIV",
+  "chapter_title": "Giải quyết tranh chấp lao động",
+  "section": "Mục 2",
+  "section_title": "Thẩm quyền và trình tự giải quyết tranh chấp lao động cá nhân",
+  "content": "Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động cá nhân bao gồm:\n1. Hòa giải viên lao động;\n2. Hội đồng trọng tài lao động;\n3. Tòa án nhân dân.",
+  "content_html": "<p>Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động cá nhân bao gồm:</p><p>1. Hòa giải viên lao động;</p><p>2. Hội đồng trọng tài lao động;</p><p>3. Tòa án nhân dân.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hòa giải viên lao động;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Hội đồng trọng tài lao động;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Tòa án nhân dân."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong",
+    "tranh_chap_lao_dong"
+  ],
+  "keywords": [
+    "hòa giải viên lao động",
+    "hội đồng trọng tài lao động",
+    "tranh chấp lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:a25ce19ee88876b0ca35ae7abbafe712a79ea4a98fbea61743f17383fc60036c"
+}

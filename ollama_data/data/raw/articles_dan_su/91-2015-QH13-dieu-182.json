@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-182",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "182",
+  "article_title": "Chiếm hữu liên tục",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xii",
+  "chapter_title": "Chiếm Hữu",
+  "section": null,
+  "section_title": null,
+  "content": "1. Chiếm hữu liên tục là việc chiếm hữu được thực hiện trong một khoảng thời gian mà không có tranh chấp về quyền đối với tài sản đó hoặc có tranh chấp nhưng chưa được giải quyết bằng một bản án, quyết định có hiệu lực pháp luật của Tòa án hoặc cơ quan nhà nước có thẩm quyền khác, kể cả khi tài sản được giao cho người khác chiếm hữu.\n2. Việc chiếm hữu không liên tục không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu được quy định tại Điều 184 của Bộ luật này.",
+  "content_html": "<p>1. Chiếm hữu liên tục là việc chiếm hữu được thực hiện trong một khoảng thời gian mà không có tranh chấp về quyền đối với tài sản đó hoặc có tranh chấp nhưng chưa được giải quyết bằng một bản án, quyết định có hiệu lực pháp luật của Tòa án hoặc cơ quan nhà nước có thẩm quyền khác, kể cả khi tài sản được giao cho người khác chiếm hữu.</p><p>2. Việc chiếm hữu không liên tục không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu được quy định tại Điều 184 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chiếm hữu liên tục là việc chiếm hữu được thực hiện trong một khoảng thời gian mà không có tranh chấp về quyền đối với tài sản đó hoặc có tranh chấp nhưng chưa được giải quyết bằng một bản án, quyết định có hiệu lực pháp luật của Tòa án hoặc cơ quan nhà nước có thẩm quyền khác, kể cả khi tài sản được giao cho người khác chiếm hữu."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc chiếm hữu không liên tục không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu được quy định tại Điều 184 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-184"
+  ],
+  "tags": [
+    "chiem_huu",
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "chiếm hữu",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f489ccc13178ac3ed228af8d0a14dd782f7b50b87dde54c65c934bb5199d0f16"
+}

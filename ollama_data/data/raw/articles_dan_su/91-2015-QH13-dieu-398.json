@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-398",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "398",
+  "article_title": "Nội dung của hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Các bên trong hợp đồng có quyền thỏa thuận về nội dung trong hợp đồng.\n2. Hợp đồng có thể có các nội dung sau đây:\na) Đối tượng của hợp đồng;\nb) Số lượng, chất lượng;\nc) Giá, phương thức thanh toán;\nd) Thời hạn, địa điểm, phương thức thực hiện hợp đồng;\nđ) Quyền, nghĩa vụ của các bên;\ne) Trách nhiệm do vi phạm hợp đồng;\ng) Phương thức giải quyết tranh chấp.",
+  "content_html": "<p>1. Các bên trong hợp đồng có quyền thỏa thuận về nội dung trong hợp đồng.</p><p>2. Hợp đồng có thể có các nội dung sau đây:</p><p>a) Đối tượng của hợp đồng;</p><p>b) Số lượng, chất lượng;</p><p>c) Giá, phương thức thanh toán;</p><p>d) Thời hạn, địa điểm, phương thức thực hiện hợp đồng;</p><p>đ) Quyền, nghĩa vụ của các bên;</p><p>e) Trách nhiệm do vi phạm hợp đồng;</p><p>g) Phương thức giải quyết tranh chấp.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Các bên trong hợp đồng có quyền thỏa thuận về nội dung trong hợp đồng."
+    },
+    {
+      "clause_number": "2",
+      "content": "Hợp đồng có thể có các nội dung sau đây:\na) Đối tượng của hợp đồng;\nb) Số lượng, chất lượng;\nc) Giá, phương thức thanh toán;\nd) Thời hạn, địa điểm, phương thức thực hiện hợp đồng;\nđ) Quyền, nghĩa vụ của các bên;\ne) Trách nhiệm do vi phạm hợp đồng;\ng) Phương thức giải quyết tranh chấp."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:31f38c873b5b372f21d0853ac33a6944425793a7d751c86b92e0c7ed2df1dc1d"
+}

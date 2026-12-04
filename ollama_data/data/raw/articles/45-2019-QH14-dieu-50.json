@@ -1,0 +1,38 @@
+{
+  "id": "45-2019-QH14-dieu-50",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "50",
+  "article_title": "Thẩm quyền tuyên bố hợp đồng lao động vô hiệu",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 3",
+  "section_title": "Chấm dứt hợp đồng lao động",
+  "content": "Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu.",
+  "content_html": "<p>Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "hop_dong_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "hợp đồng lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:bd8d3030d0b73fc340ce9c4bf8cb019f573b5cad431b42a9ccbbf5c7651b3b14"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-363",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "363",
+  "article_title": "Bồi thường thiệt hại trong trường hợp bên bị vi phạm có lỗi",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "Trường hợp vi phạm nghĩa vụ và có thiệt hại là do một phần lỗi của bên bị vi phạm thì bên vi phạm chỉ phải bồi thường thiệt hại tương ứng với mức độ lỗi của mình.",
+  "content_html": "<p>Trường hợp vi phạm nghĩa vụ và có thiệt hại là do một phần lỗi của bên bị vi phạm thì bên vi phạm chỉ phải bồi thường thiệt hại tương ứng với mức độ lỗi của mình.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp vi phạm nghĩa vụ và có thiệt hại là do một phần lỗi của bên bị vi phạm thì bên vi phạm chỉ phải bồi thường thiệt hại tương ứng với mức độ lỗi của mình."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5446dad5ab2fbf2ae96aff578ee8e0d6edb51a168f8eae67fae8c48df990529c"
+}

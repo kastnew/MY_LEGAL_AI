@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-49",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "49",
+  "article_title": "Điều kiện của cá nhân làm người giám hộ",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 4",
+  "section_title": "Giám Hộ",
+  "content": "Cá nhân có đủ các điều kiện sau đây có thể làm người giám hộ:\n1. Có năng lực hành vi dân sự đầy đủ;\n2. Có tư cách đạo đức tốt và các điều kiện cần thiết để thực hiện quyền, nghĩa vụ của người giám hộ;\n3. Không phải là người đang bị truy cứu trách nhiệm hình sự hoặc người bị kết án nhưng chưa được xoá án tích về một trong các tội cố ý xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, tài sản của người khác;\n4. Không phải là người bị Tòa án tuyên bố hạn chế quyền đối với con chưa thành niên.",
+  "content_html": "<p>Cá nhân có đủ các điều kiện sau đây có thể làm người giám hộ:</p><p>1. Có năng lực hành vi dân sự đầy đủ;</p><p>2. Có tư cách đạo đức tốt và các điều kiện cần thiết để thực hiện quyền, nghĩa vụ của người giám hộ;</p><p>3. Không phải là người đang bị truy cứu trách nhiệm hình sự hoặc người bị kết án nhưng chưa được xoá án tích về một trong các tội cố ý xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, tài sản của người khác;</p><p>4. Không phải là người bị Tòa án tuyên bố hạn chế quyền đối với con chưa thành niên.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Có năng lực hành vi dân sự đầy đủ;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Có tư cách đạo đức tốt và các điều kiện cần thiết để thực hiện quyền, nghĩa vụ của người giám hộ;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Không phải là người đang bị truy cứu trách nhiệm hình sự hoặc người bị kết án nhưng chưa được xoá án tích về một trong các tội cố ý xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, tài sản của người khác;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Không phải là người bị Tòa án tuyên bố hạn chế quyền đối với con chưa thành niên."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giam_ho",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "danh dự, nhân phẩm",
+    "giám hộ",
+    "nghĩa vụ",
+    "người giám hộ",
+    "năng lực hành vi",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:6bb4be987ece026e6a57971f46f9ce009a5af5e7b4cc4949e4ffd1305c2c64a1"
+}

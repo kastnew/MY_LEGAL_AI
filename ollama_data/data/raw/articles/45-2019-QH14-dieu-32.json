@@ -1,0 +1,50 @@
+{
+  "id": "45-2019-QH14-dieu-32",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "32",
+  "article_title": "Làm việc không trọn thời gian",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 2",
+  "section_title": "Thực hiện hợp đồng lao động",
+  "content": "1. Người lao động làm việc không trọn thời gian là người lao động có thời gian làm việc ngắn hơn so với thời gian làm việc bình thường theo ngày hoặc theo tuần hoặc theo tháng được quy định trong pháp luật về lao động, thỏa ước lao động tập thể hoặc nội quy lao động.\n2. Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động.\n3. Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian; bình đẳng về cơ hội, không bị phân biệt đối xử, bảo đảm an toàn, vệ sinh lao động.",
+  "content_html": "<p>1. Người lao động làm việc không trọn thời gian là người lao động có thời gian làm việc ngắn hơn so với thời gian làm việc bình thường theo ngày hoặc theo tuần hoặc theo tháng được quy định trong pháp luật về lao động, thỏa ước lao động tập thể hoặc nội quy lao động.</p><p>2. Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động.</p><p>3. Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian; bình đẳng về cơ hội, không bị phân biệt đối xử, bảo đảm an toàn, vệ sinh lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người lao động làm việc không trọn thời gian là người lao động có thời gian làm việc ngắn hơn so với thời gian làm việc bình thường theo ngày hoặc theo tuần hoặc theo tháng được quy định trong pháp luật về lao động, thỏa ước lao động tập thể hoặc nội quy lao động."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian; bình đẳng về cơ hội, không bị phân biệt đối xử, bảo đảm an toàn, vệ sinh lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "an_toan_lao_dong",
+    "hop_dong_lao_dong",
+    "lao_dong",
+    "thoa_uoc_lao_dong"
+  ],
+  "keywords": [
+    "hợp đồng lao động",
+    "thỏa ước lao động tập thể",
+    "vệ sinh lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:991560fc7b0f8b969c041328de9823954a0ad15c30c1b497aa92cad583601b71"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "91-2015-QH13-dieu-337",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "337",
+  "article_title": "Thù lao",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "Bên bảo lãnh được hưởng thù lao nếu bên bảo lãnh và bên được bảo lãnh có thoả thuận.",
+  "content_html": "<p>Bên bảo lãnh được hưởng thù lao nếu bên bảo lãnh và bên được bảo lãnh có thoả thuận.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên bảo lãnh được hưởng thù lao nếu bên bảo lãnh và bên được bảo lãnh có thoả thuận."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "bao_lanh",
+    "dan_su"
+  ],
+  "keywords": [
+    "bảo lãnh"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ed6ff70c97742d5342adb779cedbcb0c59a31e8396fcc9be31440d1f6ec879e2"
+}

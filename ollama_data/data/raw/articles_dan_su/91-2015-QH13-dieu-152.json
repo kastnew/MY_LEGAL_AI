@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-152",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "152",
+  "article_title": "Hiệu lực của thời hiệu hưởng quyền dân sự, miễn trừ nghĩa vụ dân sự",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương X",
+  "chapter_title": "Thời Hạn Và Thời Hiệu",
+  "section": "Mục 2",
+  "section_title": "Thời Hiệu",
+  "content": "Trường hợp pháp luật quy định cho các chủ thể được hưởng quyền dân sự hoặc được miễn trừ nghĩa vụ dân sự theo thời hiệu thì chỉ sau khi thời hiệu đó kết thúc, việc hưởng quyền dân sự hoặc miễn trừ nghĩa vụ dân sự mới có hiệu lực.",
+  "content_html": "<p>Trường hợp pháp luật quy định cho các chủ thể được hưởng quyền dân sự hoặc được miễn trừ nghĩa vụ dân sự theo thời hiệu thì chỉ sau khi thời hiệu đó kết thúc, việc hưởng quyền dân sự hoặc miễn trừ nghĩa vụ dân sự mới có hiệu lực.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp pháp luật quy định cho các chủ thể được hưởng quyền dân sự hoặc được miễn trừ nghĩa vụ dân sự theo thời hiệu thì chỉ sau khi thời hiệu đó kết thúc, việc hưởng quyền dân sự hoặc miễn trừ nghĩa vụ dân sự mới có hiệu lực."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_dan_su",
+    "thoi_hieu"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "nghĩa vụ dân sự",
+    "quyền dân sự",
+    "thời hiệu",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c3cc2953f7aa72274d0029fedfc543a6a091af97ff0fd192bff2d22ed15627c0"
+}

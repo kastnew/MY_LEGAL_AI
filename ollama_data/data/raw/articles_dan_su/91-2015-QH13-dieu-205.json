@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-205",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "205",
+  "article_title": "Sở hữu riêng và tài sản thuộc sở hữu riêng",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiii",
+  "chapter_title": "Quyền Sở Hữu",
+  "section": "Mục 2",
+  "section_title": "Hình Thức Sở Hữu",
+  "content": "1. Sở hữu riêng là sở hữu của một cá nhân hoặc một pháp nhân.\n2. Tài sản hợp pháp thuộc sở hữu riêng không bị hạn chế về số lượng, giá trị.",
+  "content_html": "<p>1. Sở hữu riêng là sở hữu của một cá nhân hoặc một pháp nhân.</p><p>2. Tài sản hợp pháp thuộc sở hữu riêng không bị hạn chế về số lượng, giá trị.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Sở hữu riêng là sở hữu của một cá nhân hoặc một pháp nhân."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tài sản hợp pháp thuộc sở hữu riêng không bị hạn chế về số lượng, giá trị."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "phap_nhan",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "quyền sở hữu",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:04adca01356d655b8bba5a3c7240ebb412de70d489b9803f1dcb3b7c52ce191c"
+}

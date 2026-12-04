@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-258",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "258",
+  "article_title": "Căn cứ xác lập quyền hưởng dụng",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiv",
+  "chapter_title": "Quyền Khác Đối Với Tài Sản",
+  "section": "Mục 2",
+  "section_title": "Quyền Hưởng Dụng",
+  "content": "Quyền hưởng dụng được xác lập theo quy định của luật, theo thoả thuận hoặc theo di chúc.",
+  "content_html": "<p>Quyền hưởng dụng được xác lập theo quy định của luật, theo thoả thuận hoặc theo di chúc.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quyền hưởng dụng được xác lập theo quy định của luật, theo thoả thuận hoặc theo di chúc."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "quyen_huong_dung",
+    "tai_san"
+  ],
+  "keywords": [
+    "di chúc",
+    "quyền hưởng dụng",
+    "quyền khác đối với tài sản",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f1a01b63bad3c95c3e422a020a7d70f7b6bb0a28091a0bb460271a4efb686d37"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-644",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "644",
+  "article_title": "Người thừa kế không phụ thuộc vào nội dung của di chúc",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "1. Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó:\na) Con chưa thành niên, cha, mẹ, vợ, chồng;\nb) Con thành niên mà không có khả năng lao động.\n2. Quy định tại khoản 1 Điều này không áp dụng đối với người từ chối nhận di sản theo quy định tại Điều 620 hoặc họ là những người không có quyền hưởng di sản theo quy định tại khoản 1 Điều 621 của Bộ luật này.",
+  "content_html": "<p>1. Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó:</p><p>a) Con chưa thành niên, cha, mẹ, vợ, chồng;</p><p>b) Con thành niên mà không có khả năng lao động.</p><p>2. Quy định tại khoản 1 Điều này không áp dụng đối với người từ chối nhận di sản theo quy định tại Điều 620 hoặc họ là những người không có quyền hưởng di sản theo quy định tại khoản 1 Điều 621 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Những người sau đây vẫn được hưởng phần di sản bằng hai phần ba suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật, trong trường hợp họ không được người lập di chúc cho hưởng di sản hoặc chỉ cho hưởng phần di sản ít hơn hai phần ba suất đó:\na) Con chưa thành niên, cha, mẹ, vợ, chồng;\nb) Con thành niên mà không có khả năng lao động."
+    },
+    {
+      "clause_number": "2",
+      "content": "Quy định tại khoản 1 Điều này không áp dụng đối với người từ chối nhận di sản theo quy định tại Điều 620 hoặc họ là những người không có quyền hưởng di sản theo quy định tại khoản 1 Điều 621 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-620",
+    "91-2015-QH13-dieu-621"
+  ],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "thừa kế",
+    "thừa kế theo di chúc",
+    "thừa kế theo pháp luật"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b082cd4373ce3e65a025ec3ef0c27ddf7bf7f728de6eef1aacfb41181206843d"
+}

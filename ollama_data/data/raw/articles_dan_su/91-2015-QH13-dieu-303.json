@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-303",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "303",
+  "article_title": "Phương thức xử lý tài sản cầm cố, thế chấp",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Bên bảo đảm và bên nhận bảo đảm có quyền thỏa thuận một trong các phương thức xử lý tài sản cầm cố, thế chấp sau đây:\na) Bán đấu giá tài sản;\nb) Bên nhận bảo đảm tự bán tài sản;\nc) Bên nhận bảo đảm nhận chính tài sản để thay thế cho việc thực hiện nghĩa vụ của bên bảo đảm;\nd) Phương thức khác.\n2. Trường hợp không có thỏa thuận về phương thức xử lý tài sản bảo đảm theo quy định tại khoản 1 Điều này thì tài sản được bán đấu giá, trừ trường hợp luật có quy định khác.",
+  "content_html": "<p>1. Bên bảo đảm và bên nhận bảo đảm có quyền thỏa thuận một trong các phương thức xử lý tài sản cầm cố, thế chấp sau đây:</p><p>a) Bán đấu giá tài sản;</p><p>b) Bên nhận bảo đảm tự bán tài sản;</p><p>c) Bên nhận bảo đảm nhận chính tài sản để thay thế cho việc thực hiện nghĩa vụ của bên bảo đảm;</p><p>d) Phương thức khác.</p><p>2. Trường hợp không có thỏa thuận về phương thức xử lý tài sản bảo đảm theo quy định tại khoản 1 Điều này thì tài sản được bán đấu giá, trừ trường hợp luật có quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên bảo đảm và bên nhận bảo đảm có quyền thỏa thuận một trong các phương thức xử lý tài sản cầm cố, thế chấp sau đây:\na) Bán đấu giá tài sản;\nb) Bên nhận bảo đảm tự bán tài sản;\nc) Bên nhận bảo đảm nhận chính tài sản để thay thế cho việc thực hiện nghĩa vụ của bên bảo đảm;\nd) Phương thức khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp không có thỏa thuận về phương thức xử lý tài sản bảo đảm theo quy định tại khoản 1 Điều này thì tài sản được bán đấu giá, trừ trường hợp luật có quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cam_co",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san",
+    "the_chap"
+  ],
+  "keywords": [
+    "cầm cố",
+    "nghĩa vụ",
+    "thế chấp",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:08971e30063d85d80e8132a143b073bc1eae50485eaf6ea1ca8ef79c3cddb57a"
+}

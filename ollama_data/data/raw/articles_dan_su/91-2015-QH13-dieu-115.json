@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-115",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "115",
+  "article_title": "Quyền tài sản",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Vii",
+  "chapter_title": "Tài Sản",
+  "section": null,
+  "section_title": null,
+  "content": "Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác.",
+  "content_html": "<p>Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "quyền sở hữu",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:6c1b377cbcbdcd513c9a13e6d7ea1cd403284d94e971d7ccfdb5b6378d4ef020"
+}

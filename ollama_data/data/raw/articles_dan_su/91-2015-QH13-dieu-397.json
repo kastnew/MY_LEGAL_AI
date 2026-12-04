@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-397",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "397",
+  "article_title": "Rút lại thông báo chấp nhận giao kết hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Bên được đề nghị giao kết hợp đồng có thể rút lại thông báo chấp nhận giao kết hợp đồng, nếu thông báo về việc rút lại này đến trước hoặc cùng với thời điểm bên đề nghị nhận được trả lời chấp nhận giao kết hợp đồng.",
+  "content_html": "<p>Bên được đề nghị giao kết hợp đồng có thể rút lại thông báo chấp nhận giao kết hợp đồng, nếu thông báo về việc rút lại này đến trước hoặc cùng với thời điểm bên đề nghị nhận được trả lời chấp nhận giao kết hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên được đề nghị giao kết hợp đồng có thể rút lại thông báo chấp nhận giao kết hợp đồng, nếu thông báo về việc rút lại này đến trước hoặc cùng với thời điểm bên đề nghị nhận được trả lời chấp nhận giao kết hợp đồng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c19d6e5b27ed4fa9473d1bc01a8122922343b424b4481d0c27a82d796bdeb5d1"
+}

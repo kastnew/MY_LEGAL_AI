@@ -1,0 +1,69 @@
+{
+  "id": "91-2015-QH13-dieu-265",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "265",
+  "article_title": "Chấm dứt quyền hưởng dụng",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiv",
+  "chapter_title": "Quyền Khác Đối Với Tài Sản",
+  "section": "Mục 2",
+  "section_title": "Quyền Hưởng Dụng",
+  "content": "Quyền hưởng dụng chấm dứt trong trường hợp sau đây:\n1. Thời hạn của quyền hưởng dụng đã hết.\n2. Theo thỏa thuận của các bên.\n3. Người hưởng dụng trở thành chủ sở hữu tài sản là đối tượng của quyền hưởng dụng.\n4. Người hưởng dụng từ bỏ hoặc không thực hiện quyền hưởng dụng trong thời hạn do luật quy định.\n5. Tài sản là đối tượng của quyền hưởng dụng không còn.\n6. Theo quyết định của Tòa án.\n7. Căn cứ khác theo quy định của luật.",
+  "content_html": "<p>Quyền hưởng dụng chấm dứt trong trường hợp sau đây:</p><p>1. Thời hạn của quyền hưởng dụng đã hết.</p><p>2. Theo thỏa thuận của các bên.</p><p>3. Người hưởng dụng trở thành chủ sở hữu tài sản là đối tượng của quyền hưởng dụng.</p><p>4. Người hưởng dụng từ bỏ hoặc không thực hiện quyền hưởng dụng trong thời hạn do luật quy định.</p><p>5. Tài sản là đối tượng của quyền hưởng dụng không còn.</p><p>6. Theo quyết định của Tòa án.</p><p>7. Căn cứ khác theo quy định của luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thời hạn của quyền hưởng dụng đã hết."
+    },
+    {
+      "clause_number": "2",
+      "content": "Theo thỏa thuận của các bên."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người hưởng dụng trở thành chủ sở hữu tài sản là đối tượng của quyền hưởng dụng."
+    },
+    {
+      "clause_number": "4",
+      "content": "Người hưởng dụng từ bỏ hoặc không thực hiện quyền hưởng dụng trong thời hạn do luật quy định."
+    },
+    {
+      "clause_number": "5",
+      "content": "Tài sản là đối tượng của quyền hưởng dụng không còn."
+    },
+    {
+      "clause_number": "6",
+      "content": "Theo quyết định của Tòa án."
+    },
+    {
+      "clause_number": "7",
+      "content": "Căn cứ khác theo quy định của luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_huong_dung",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "quyền hưởng dụng",
+    "quyền khác đối với tài sản",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ee851f4e37bb919fb35228171ad9786bc9d1849f6dffb6791cb4420a40d3f443"
+}

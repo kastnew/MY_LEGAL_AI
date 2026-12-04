@@ -1,0 +1,58 @@
+{
+  "id": "91-2015-QH13-dieu-241",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "241",
+  "article_title": "Xử lý tài sản để thực hiện nghĩa vụ của chủ sở hữu",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiii",
+  "chapter_title": "Quyền Sở Hữu",
+  "section": "Mục 3",
+  "section_title": "Xác Lập, Chấm Dứt Quyền Sở Hữu",
+  "content": "1. Quyền sở hữu đối với một tài sản chấm dứt khi tài sản đó bị xử lý để thực hiện nghĩa vụ của chủ sở hữu theo quyết định của Tòa án hoặc cơ quan nhà nước có thẩm quyền khác, nếu pháp luật không có quy định khác.\n2. Việc xử lý tài sản để thực hiện nghĩa vụ của chủ sở hữu không áp dụng đối với tài sản không thuộc diện kê biên theo quy định của pháp luật.\n3. Quyền sở hữu đối với tài sản bị xử lý để thực hiện nghĩa vụ của chủ sở hữu chấm dứt tại thời điểm phát sinh quyền sở hữu của người nhận tài sản đó.\n4. Việc xử lý quyền sử dụng đất được thực hiện theo quy định của pháp luật về đất đai.",
+  "content_html": "<p>1. Quyền sở hữu đối với một tài sản chấm dứt khi tài sản đó bị xử lý để thực hiện nghĩa vụ của chủ sở hữu theo quyết định của Tòa án hoặc cơ quan nhà nước có thẩm quyền khác, nếu pháp luật không có quy định khác.</p><p>2. Việc xử lý tài sản để thực hiện nghĩa vụ của chủ sở hữu không áp dụng đối với tài sản không thuộc diện kê biên theo quy định của pháp luật.</p><p>3. Quyền sở hữu đối với tài sản bị xử lý để thực hiện nghĩa vụ của chủ sở hữu chấm dứt tại thời điểm phát sinh quyền sở hữu của người nhận tài sản đó.</p><p>4. Việc xử lý quyền sử dụng đất được thực hiện theo quy định của pháp luật về đất đai.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quyền sở hữu đối với một tài sản chấm dứt khi tài sản đó bị xử lý để thực hiện nghĩa vụ của chủ sở hữu theo quyết định của Tòa án hoặc cơ quan nhà nước có thẩm quyền khác, nếu pháp luật không có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc xử lý tài sản để thực hiện nghĩa vụ của chủ sở hữu không áp dụng đối với tài sản không thuộc diện kê biên theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "3",
+      "content": "Quyền sở hữu đối với tài sản bị xử lý để thực hiện nghĩa vụ của chủ sở hữu chấm dứt tại thời điểm phát sinh quyền sở hữu của người nhận tài sản đó."
+    },
+    {
+      "clause_number": "4",
+      "content": "Việc xử lý quyền sử dụng đất được thực hiện theo quy định của pháp luật về đất đai."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "quyền sở hữu",
+    "sử dụng",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:6fa4598383176ca52ec601d53c975ba6fee40d0d3919408987fb5e86f549e9ea"
+}

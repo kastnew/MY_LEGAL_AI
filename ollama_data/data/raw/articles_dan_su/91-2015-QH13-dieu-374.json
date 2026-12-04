@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-374",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "374",
+  "article_title": "Hoàn thành nghĩa vụ trong trường hợp bên có quyền chậm tiếp nhận đối tượng của nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "Khi bên có quyền chậm tiếp nhận đối tượng của nghĩa vụ là tài sản thì nghĩa vụ hoàn thành tại thời điểm tài sản đã được gửi giữ tại",
+  "content_html": "<p>Khi bên có quyền chậm tiếp nhận đối tượng của nghĩa vụ là tài sản thì nghĩa vụ hoàn thành tại thời điểm tài sản đã được gửi giữ tại</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi bên có quyền chậm tiếp nhận đối tượng của nghĩa vụ là tài sản thì nghĩa vụ hoàn thành tại thời điểm tài sản đã được gửi giữ tại"
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c7b486cdb500815e58aa546ec529d388f88beecb54c7b54e99af2d3b2e76323f"
+}

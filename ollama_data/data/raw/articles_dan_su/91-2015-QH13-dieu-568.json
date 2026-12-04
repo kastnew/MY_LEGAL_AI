@@ -1,0 +1,56 @@
+{
+  "id": "91-2015-QH13-dieu-568",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "568",
+  "article_title": "Quyền của bên uỷ quyền",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 13",
+  "section_title": "Hợp Đồng Ủy Quyền",
+  "content": "1. Yêu cầu bên được uỷ quyền thông báo đầy đủ về việc thực hiện công việc uỷ quyền.\n2. Yêu cầu bên được uỷ quyền giao lại tài sản, lợi ích thu được từ việc thực hiện công việc uỷ quyền, trừ trường hợp có thoả thuận khác.\n3. Được bồi thường thiệt hại, nếu bên được uỷ quyền vi phạm nghĩa vụ quy định tại Điều 565 của Bộ luật này.",
+  "content_html": "<p>1. Yêu cầu bên được uỷ quyền thông báo đầy đủ về việc thực hiện công việc uỷ quyền.</p><p>2. Yêu cầu bên được uỷ quyền giao lại tài sản, lợi ích thu được từ việc thực hiện công việc uỷ quyền, trừ trường hợp có thoả thuận khác.</p><p>3. Được bồi thường thiệt hại, nếu bên được uỷ quyền vi phạm nghĩa vụ quy định tại Điều 565 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bên được uỷ quyền thông báo đầy đủ về việc thực hiện công việc uỷ quyền."
+    },
+    {
+      "clause_number": "2",
+      "content": "Yêu cầu bên được uỷ quyền giao lại tài sản, lợi ích thu được từ việc thực hiện công việc uỷ quyền, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Được bồi thường thiệt hại, nếu bên được uỷ quyền vi phạm nghĩa vụ quy định tại Điều 565 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-565"
+  ],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:e8dc0672eeb2c4af6ac8cfce406344c9a5059e98f0d3792d141f0f3b597768cd"
+}

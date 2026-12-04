@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-656",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "656",
+  "article_title": "Họp mặt những người thừa kế",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxiv",
+  "chapter_title": "Thanh Toán Và Phân Chia Di Sản",
+  "section": null,
+  "section_title": null,
+  "content": "1. Sau khi có thông báo về việc mở thừa kế hoặc di chúc được công bố, những người thừa kế có thể họp mặt để thoả thuận những việc sau đây:\na) Cử người quản lý di sản, người phân chia di sản, xác định quyền, nghĩa vụ của những người này, nếu người để lại di sản không chỉ định trong di chúc;\nb) Cách thức phân chia di sản.\n2. Mọi thoả thuận của những người thừa kế phải được lập thành văn bản.",
+  "content_html": "<p>1. Sau khi có thông báo về việc mở thừa kế hoặc di chúc được công bố, những người thừa kế có thể họp mặt để thoả thuận những việc sau đây:</p><p>a) Cử người quản lý di sản, người phân chia di sản, xác định quyền, nghĩa vụ của những người này, nếu người để lại di sản không chỉ định trong di chúc;</p><p>b) Cách thức phân chia di sản.</p><p>2. Mọi thoả thuận của những người thừa kế phải được lập thành văn bản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Sau khi có thông báo về việc mở thừa kế hoặc di chúc được công bố, những người thừa kế có thể họp mặt để thoả thuận những việc sau đây:\na) Cử người quản lý di sản, người phân chia di sản, xác định quyền, nghĩa vụ của những người này, nếu người để lại di sản không chỉ định trong di chúc;\nb) Cách thức phân chia di sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Mọi thoả thuận của những người thừa kế phải được lập thành văn bản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "nghia_vu_dan_su",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "nghĩa vụ",
+    "phân chia di sản",
+    "thừa kế"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:70829e495f791773b5f22e50900828593294ebedf3d37aaf59226f9e29e4dd9a"
+}

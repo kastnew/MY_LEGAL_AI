@@ -1,0 +1,52 @@
+{
+  "id": "45-2019-QH14-dieu-143",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "143",
+  "article_title": "Lao động chưa thành niên",
+  "chapter": "Chương XI",
+  "chapter_title": "Những quy định riêng đối với lao động chưa thành niên và một số lao động khác",
+  "section": "Mục 1",
+  "section_title": "Lao động chưa thành niên",
+  "content": "1. Lao động chưa thành niên là người lao động chưa đủ 18 tuổi.\n2. Người từ đủ 15 tuổi đến chưa đủ 18 tuổi không được làm công việc hoặc làm việc ở nơi làm việc quy định tại Điều 147 của Bộ luật này.\n3. Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.\n4. Người chưa đủ 13 tuổi chỉ được làm các công việc theo quy định tại khoản 3 Điều 145 của Bộ luật này.",
+  "content_html": "<p>1. Lao động chưa thành niên là người lao động chưa đủ 18 tuổi.</p><p>2. Người từ đủ 15 tuổi đến chưa đủ 18 tuổi không được làm công việc hoặc làm việc ở nơi làm việc quy định tại Điều 147 của Bộ luật này.</p><p>3. Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.</p><p>4. Người chưa đủ 13 tuổi chỉ được làm các công việc theo quy định tại khoản 3 Điều 145 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Lao động chưa thành niên là người lao động chưa đủ 18 tuổi."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi không được làm công việc hoặc làm việc ở nơi làm việc quy định tại Điều 147 của Bộ luật này."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành."
+    },
+    {
+      "clause_number": "4",
+      "content": "Người chưa đủ 13 tuổi chỉ được làm các công việc theo quy định tại khoản 3 Điều 145 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [
+    "45-2019-QH14-dieu-145",
+    "45-2019-QH14-dieu-147"
+  ],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [
+    "lao động chưa thành niên"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:c21767dfb3b4a1dd45d90e41482436fc7fa5a1af61c7e0b1b3d85ea4f59548dc"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-379",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "379",
+  "article_title": "Những trường hợp không được bù trừ nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "Nghĩa vụ không được bù trừ trong trường hợp sau đây:\n1. Nghĩa vụ đang có tranh chấp;\n2. Nghĩa vụ bồi thường thiệt hại do xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín;\n3. Nghĩa vụ cấp dưỡng;\n4. Nghĩa vụ khác do luật quy định.",
+  "content_html": "<p>Nghĩa vụ không được bù trừ trong trường hợp sau đây:</p><p>1. Nghĩa vụ đang có tranh chấp;</p><p>2. Nghĩa vụ bồi thường thiệt hại do xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín;</p><p>3. Nghĩa vụ cấp dưỡng;</p><p>4. Nghĩa vụ khác do luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ đang có tranh chấp;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Nghĩa vụ bồi thường thiệt hại do xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Nghĩa vụ cấp dưỡng;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Nghĩa vụ khác do luật quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "danh dự, nhân phẩm",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:a73905b73195c5aef32be6d80ec509e276963fb8b4fcdd3072327c6547f01d32"
+}

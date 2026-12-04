@@ -1,0 +1,69 @@
+{
+  "id": "91-2015-QH13-dieu-422",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "422",
+  "article_title": "Chấm dứt hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Hợp đồng chấm dứt trong trường hợp sau đây:\n1. Hợp đồng đã được hoàn thành;\n2. Theo thoả thuận của các bên;\n3. Cá nhân giao kết hợp đồng chết, pháp nhân giao kết hợp đồng chấm dứt tồn tại mà hợp đồng phải do chính cá nhân, pháp nhân đó thực hiện;\n4. Hợp đồng bị huỷ bỏ, bị đơn phương chấm dứt thực hiện;\n5. Hợp đồng không thể thực hiện được do đối tượng của hợp đồng không còn;\n6. Hợp đồng chấm dứt theo quy định tại Điều 420 của Bộ luật này;\n7. Trường hợp khác do luật quy định.",
+  "content_html": "<p>Hợp đồng chấm dứt trong trường hợp sau đây:</p><p>1. Hợp đồng đã được hoàn thành;</p><p>2. Theo thoả thuận của các bên;</p><p>3. Cá nhân giao kết hợp đồng chết, pháp nhân giao kết hợp đồng chấm dứt tồn tại mà hợp đồng phải do chính cá nhân, pháp nhân đó thực hiện;</p><p>4. Hợp đồng bị huỷ bỏ, bị đơn phương chấm dứt thực hiện;</p><p>5. Hợp đồng không thể thực hiện được do đối tượng của hợp đồng không còn;</p><p>6. Hợp đồng chấm dứt theo quy định tại Điều 420 của Bộ luật này;</p><p>7. Trường hợp khác do luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng đã được hoàn thành;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Theo thoả thuận của các bên;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Cá nhân giao kết hợp đồng chết, pháp nhân giao kết hợp đồng chấm dứt tồn tại mà hợp đồng phải do chính cá nhân, pháp nhân đó thực hiện;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Hợp đồng bị huỷ bỏ, bị đơn phương chấm dứt thực hiện;"
+    },
+    {
+      "clause_number": "5",
+      "content": "Hợp đồng không thể thực hiện được do đối tượng của hợp đồng không còn;"
+    },
+    {
+      "clause_number": "6",
+      "content": "Hợp đồng chấm dứt theo quy định tại Điều 420 của Bộ luật này;"
+    },
+    {
+      "clause_number": "7",
+      "content": "Trường hợp khác do luật quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-420"
+  ],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d3e5c48625642399ffd89bf0ebe9b9a6c5fda73528a78d6a04b08080981a8dd5"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-542",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "542",
+  "article_title": "Hợp đồng gia công",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 11",
+  "section_title": "Hợp Đồng Gia Công",
+  "content": "Hợp đồng gia công là sự thỏa thuận giữa các bên, theo đó bên nhận gia công thực hiện công việc để tạo ra sản phẩm theo yêu cầu của bên đặt gia công, bên đặt gia công nhận sản phẩm và trả tiền công.",
+  "content_html": "<p>Hợp đồng gia công là sự thỏa thuận giữa các bên, theo đó bên nhận gia công thực hiện công việc để tạo ra sản phẩm theo yêu cầu của bên đặt gia công, bên đặt gia công nhận sản phẩm và trả tiền công.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng gia công là sự thỏa thuận giữa các bên, theo đó bên nhận gia công thực hiện công việc để tạo ra sản phẩm theo yêu cầu của bên đặt gia công, bên đặt gia công nhận sản phẩm và trả tiền công."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "hợp đồng gia công"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:96a16488bd31b3a6c1cec643e714a6b6d87bddbe9ff868fd55ae819b7314cec1"
+}

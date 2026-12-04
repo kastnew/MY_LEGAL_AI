@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-426",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "426",
+  "article_title": "Huỷ bỏ hợp đồng trong trường hợp tài sản bị mất, bị hư hỏng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Trường hợp một bên làm mất, làm hư hỏng tài sản là đối tượng của hợp đồng mà không thể hoàn trả, đền bù bằng tài sản khác hoặc không thể sửa chữa, thay thế bằng tài sản cùng loại thì bên kia có quyền huỷ bỏ hợp đồng.\nBên vi phạm phải bồi thường bằng tiền ngang với giá trị của tài sản bị mất, bị hư hỏng, trừ trường hợp có thỏa thuận khác hoặc theo quy định tại khoản 2, khoản 3 Điều 351 và Điều 363 của Bộ luật này.",
+  "content_html": "<p>Trường hợp một bên làm mất, làm hư hỏng tài sản là đối tượng của hợp đồng mà không thể hoàn trả, đền bù bằng tài sản khác hoặc không thể sửa chữa, thay thế bằng tài sản cùng loại thì bên kia có quyền huỷ bỏ hợp đồng.</p><p>Bên vi phạm phải bồi thường bằng tiền ngang với giá trị của tài sản bị mất, bị hư hỏng, trừ trường hợp có thỏa thuận khác hoặc theo quy định tại khoản 2, khoản 3 Điều 351 và Điều 363 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp một bên làm mất, làm hư hỏng tài sản là đối tượng của hợp đồng mà không thể hoàn trả, đền bù bằng tài sản khác hoặc không thể sửa chữa, thay thế bằng tài sản cùng loại thì bên kia có quyền huỷ bỏ hợp đồng."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên vi phạm phải bồi thường bằng tiền ngang với giá trị của tài sản bị mất, bị hư hỏng, trừ trường hợp có thỏa thuận khác hoặc theo quy định tại khoản 2, khoản 3 Điều 351 và Điều 363 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-351",
+    "91-2015-QH13-dieu-363"
+  ],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:17bd5c9cc43a211bb49e538632f0985b53323a13dc93f96a563a575e1a0fd678"
+}

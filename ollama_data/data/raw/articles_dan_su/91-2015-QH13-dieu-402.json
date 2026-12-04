@@ -1,0 +1,64 @@
+{
+  "id": "91-2015-QH13-dieu-402",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "402",
+  "article_title": "Các loại hợp đồng chủ yếu",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Hợp đồng gồm các loại chủ yếu sau đây:\n1. Hợp đồng song vụ là hợp đồng mà mỗi bên đều có nghĩa vụ đối với nhau;\n2. Hợp đồng đơn vụ là hợp đồng mà chỉ một bên có nghĩa vụ;\n3. Hợp đồng chính là hợp đồng mà hiệu lực không phụ thuộc vào hợp đồng phụ;\n4. Hợp đồng phụ là hợp đồng mà hiệu lực phụ thuộc vào hợp đồng chính;\n5. Hợp đồng vì lợi ích của người thứ ba là hợp đồng mà các bên giao kết hợp đồng đều phải thực hiện nghĩa vụ và người thứ ba được hưởng lợi ích từ việc thực hiện nghĩa vụ đó;\n6. Hợp đồng có điều kiện là hợp đồng mà việc thực hiện phụ thuộc vào việc phát sinh, thay đổi hoặc chấm dứt một sự kiện nhất định.",
+  "content_html": "<p>Hợp đồng gồm các loại chủ yếu sau đây:</p><p>1. Hợp đồng song vụ là hợp đồng mà mỗi bên đều có nghĩa vụ đối với nhau;</p><p>2. Hợp đồng đơn vụ là hợp đồng mà chỉ một bên có nghĩa vụ;</p><p>3. Hợp đồng chính là hợp đồng mà hiệu lực không phụ thuộc vào hợp đồng phụ;</p><p>4. Hợp đồng phụ là hợp đồng mà hiệu lực phụ thuộc vào hợp đồng chính;</p><p>5. Hợp đồng vì lợi ích của người thứ ba là hợp đồng mà các bên giao kết hợp đồng đều phải thực hiện nghĩa vụ và người thứ ba được hưởng lợi ích từ việc thực hiện nghĩa vụ đó;</p><p>6. Hợp đồng có điều kiện là hợp đồng mà việc thực hiện phụ thuộc vào việc phát sinh, thay đổi hoặc chấm dứt một sự kiện nhất định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng song vụ là hợp đồng mà mỗi bên đều có nghĩa vụ đối với nhau;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Hợp đồng đơn vụ là hợp đồng mà chỉ một bên có nghĩa vụ;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Hợp đồng chính là hợp đồng mà hiệu lực không phụ thuộc vào hợp đồng phụ;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Hợp đồng phụ là hợp đồng mà hiệu lực phụ thuộc vào hợp đồng chính;"
+    },
+    {
+      "clause_number": "5",
+      "content": "Hợp đồng vì lợi ích của người thứ ba là hợp đồng mà các bên giao kết hợp đồng đều phải thực hiện nghĩa vụ và người thứ ba được hưởng lợi ích từ việc thực hiện nghĩa vụ đó;"
+    },
+    {
+      "clause_number": "6",
+      "content": "Hợp đồng có điều kiện là hợp đồng mà việc thực hiện phụ thuộc vào việc phát sinh, thay đổi hoặc chấm dứt một sự kiện nhất định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:6092dfc305b9f145dcec267e618f1c3815b42fe2725b45252aa0001f60cfb46b"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "45-2019-QH14-dieu-117",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "117",
+  "article_title": "Kỷ luật lao động",
+  "chapter": "Chương VIII",
+  "chapter_title": "Kỷ luật lao động, trách nhiệm vật chất",
+  "section": "Mục 1",
+  "section_title": "Kỷ luật lao động",
+  "content": "Kỷ luật lao động là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định.",
+  "content_html": "<p>Kỷ luật lao động là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Kỷ luật lao động là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "ky_luat_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "kỷ luật lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:a783a984766450ac6c6fd27ffd7e44b1d1582d916643d535a82e6a3667514aea"
+}

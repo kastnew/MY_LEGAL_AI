@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-399",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "399",
+  "article_title": "Địa điểm giao kết hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Địa điểm giao kết hợp đồng do các bên thoả thuận; nếu không có thoả thuận thì địa điểm giao kết hợp đồng là nơi cư trú của cá nhân hoặc trụ sở của pháp nhân đã đưa ra đề nghị giao kết hợp đồng.",
+  "content_html": "<p>Địa điểm giao kết hợp đồng do các bên thoả thuận; nếu không có thoả thuận thì địa điểm giao kết hợp đồng là nơi cư trú của cá nhân hoặc trụ sở của pháp nhân đã đưa ra đề nghị giao kết hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Địa điểm giao kết hợp đồng do các bên thoả thuận; nếu không có thoả thuận thì địa điểm giao kết hợp đồng là nơi cư trú của cá nhân hoặc trụ sở của pháp nhân đã đưa ra đề nghị giao kết hợp đồng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "nơi cư trú",
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0421487d535e48063798080f83c0627c8842739c6aac90c1072d389d80fc4f8d"
+}

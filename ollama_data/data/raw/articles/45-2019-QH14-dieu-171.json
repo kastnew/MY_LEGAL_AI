@@ -1,0 +1,42 @@
+{
+  "id": "45-2019-QH14-dieu-171",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "171",
+  "article_title": "Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam",
+  "chapter": "Chương XIII",
+  "chapter_title": "Tổ chức đại diện người lao động tại cơ sở",
+  "section": null,
+  "section_title": null,
+  "content": "1. Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam được thành lập ở các cơ quan, tổ chức, đơn vị, doanh nghiệp.\n2. Việc thành lập, giải thể, tổ chức và hoạt động của Công đoàn cơ sở được thực hiện theo quy định của Luật Công đoàn.",
+  "content_html": "<p>1. Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam được thành lập ở các cơ quan, tổ chức, đơn vị, doanh nghiệp.</p><p>2. Việc thành lập, giải thể, tổ chức và hoạt động của Công đoàn cơ sở được thực hiện theo quy định của Luật Công đoàn.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Công đoàn cơ sở thuộc hệ thống tổ chức Công đoàn Việt Nam được thành lập ở các cơ quan, tổ chức, đơn vị, doanh nghiệp."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc thành lập, giải thể, tổ chức và hoạt động của Công đoàn cơ sở được thực hiện theo quy định của Luật Công đoàn."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cong_doan",
+    "lao_dong"
+  ],
+  "keywords": [
+    "công đoàn cơ sở"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:c5dabd06ea1fbf429f876c03ba57defeb968b6d695a787ed447021af33a99106"
+}

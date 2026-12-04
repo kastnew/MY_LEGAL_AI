@@ -1,0 +1,35 @@
+{
+  "id": "45-2019-QH14-dieu-110",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "110",
+  "article_title": "Nghỉ chuyển ca",
+  "chapter": "Chương VII",
+  "chapter_title": "Thời giờ làm việc, thời giờ nghỉ ngơi",
+  "section": "Mục 1",
+  "section_title": "Thời giờ làm việc",
+  "content": "Người lao động làm việc theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác.",
+  "content_html": "<p>Người lao động làm việc theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người lao động làm việc theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:3d9c2942017473564099eeb9b51fc3cf0287ddd9fa2fa605d78f282f4625e687"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "45-2019-QH14-dieu-15",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "15",
+  "article_title": "Nguyên tắc giao kết hợp đồng lao động",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 1",
+  "section_title": "Giao kết hợp đồng lao động",
+  "content": "1. Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực.\n2. Tự do giao kết hợp đồng lao động nhưng không được trái pháp luật, thỏa ước lao động tập thể và đạo đức xã hội.",
+  "content_html": "<p>1. Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực.</p><p>2. Tự do giao kết hợp đồng lao động nhưng không được trái pháp luật, thỏa ước lao động tập thể và đạo đức xã hội.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tự do giao kết hợp đồng lao động nhưng không được trái pháp luật, thỏa ước lao động tập thể và đạo đức xã hội."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "hop_dong_lao_dong",
+    "lao_dong",
+    "thoa_uoc_lao_dong"
+  ],
+  "keywords": [
+    "hợp đồng lao động",
+    "thỏa ước lao động tập thể"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:be3dacca7dd83297f1a94d94ce5f545c20d3ba82a1919aec8302e4926fd3df33"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "91-2015-QH13-dieu-618",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "618",
+  "article_title": "Quyền của người quản lý di sản",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxi",
+  "chapter_title": "Quy Định Chung",
+  "section": null,
+  "section_title": null,
+  "content": "1. Người quản lý di sản quy định tại khoản 1 và khoản 3 Điều 616 của Bộ luật này có quyền sau đây:\na) Đại diện cho những người thừa kế trong quan hệ với người thứ ba liên quan đến di sản thừa kế;\nb) Được hưởng thù lao theo thoả thuận với những người thừa kế;\nc) Được thanh toán chi phí bảo quản di sản.\n2. Người đang chiếm hữu, sử dụng, quản lý di sản quy định tại khoản 2 Điều 616 của Bộ luật này có quyền sau đây:\na) Được tiếp tục sử dụng di sản theo thoả thuận trong hợp đồng với người để lại di sản hoặc được sự đồng ý của những người thừa kế;\nb) Được hưởng thù lao theo thoả thuận với những người thừa kế;\nc) Được thanh toán chi phí bảo quản di sản.\n3. Trường hợp không đạt được thỏa thuận với những người thừa kế về mức thù lao thì người quản lý di sản được hưởng một khoản thù lao hợp lý.",
+  "content_html": "<p>1. Người quản lý di sản quy định tại khoản 1 và khoản 3 Điều 616 của Bộ luật này có quyền sau đây:</p><p>a) Đại diện cho những người thừa kế trong quan hệ với người thứ ba liên quan đến di sản thừa kế;</p><p>b) Được hưởng thù lao theo thoả thuận với những người thừa kế;</p><p>c) Được thanh toán chi phí bảo quản di sản.</p><p>2. Người đang chiếm hữu, sử dụng, quản lý di sản quy định tại khoản 2 Điều 616 của Bộ luật này có quyền sau đây:</p><p>a) Được tiếp tục sử dụng di sản theo thoả thuận trong hợp đồng với người để lại di sản hoặc được sự đồng ý của những người thừa kế;</p><p>b) Được hưởng thù lao theo thoả thuận với những người thừa kế;</p><p>c) Được thanh toán chi phí bảo quản di sản.</p><p>3. Trường hợp không đạt được thỏa thuận với những người thừa kế về mức thù lao thì người quản lý di sản được hưởng một khoản thù lao hợp lý.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người quản lý di sản quy định tại khoản 1 và khoản 3 Điều 616 của Bộ luật này có quyền sau đây:\na) Đại diện cho những người thừa kế trong quan hệ với người thứ ba liên quan đến di sản thừa kế;\nb) Được hưởng thù lao theo thoả thuận với những người thừa kế;\nc) Được thanh toán chi phí bảo quản di sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người đang chiếm hữu, sử dụng, quản lý di sản quy định tại khoản 2 Điều 616 của Bộ luật này có quyền sau đây:\na) Được tiếp tục sử dụng di sản theo thoả thuận trong hợp đồng với người để lại di sản hoặc được sự đồng ý của những người thừa kế;\nb) Được hưởng thù lao theo thoả thuận với những người thừa kế;\nc) Được thanh toán chi phí bảo quản di sản."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp không đạt được thỏa thuận với những người thừa kế về mức thù lao thì người quản lý di sản được hưởng một khoản thù lao hợp lý."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-616"
+  ],
+  "tags": [
+    "chiem_huu",
+    "dai_dien",
+    "dan_su",
+    "hop_dong_dan_su",
+    "thua_ke"
+  ],
+  "keywords": [
+    "chiếm hữu",
+    "hợp đồng",
+    "sử dụng",
+    "thừa kế",
+    "đại diện"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:e0e8c3ec2d6270324eafaa6b0343b511403c635f5d9e013db5296c5b2c5371a9"
+}

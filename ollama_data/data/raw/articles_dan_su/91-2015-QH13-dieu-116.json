@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-116",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "116",
+  "article_title": "Giao dịch dân sự",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Viii",
+  "chapter_title": "Giao Dịch Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
+  "content_html": "<p>Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "hợp đồng",
+    "nghĩa vụ",
+    "nghĩa vụ dân sự"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:dcc778dcf3a2ad22ea5031318f0b868e3d15354e75a4d86fb579c1b3d05a5f5e"
+}

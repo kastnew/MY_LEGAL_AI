@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-634",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "634",
+  "article_title": "Di chúc bằng văn bản có người làm chứng",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "Trường hợp người lập di chúc không tự mình viết bản di chúc thì có thể tự mình đánh máy hoặc nhờ người khác viết hoặc đánh máy bản di chúc, nhưng phải có ít nhất là hai người làm chứng. Người lập di chúc phải ký hoặc điểm chỉ vào bản di chúc trước mặt những người làm chứng; những người làm chứng xác nhận chữ ký, điểm chỉ của người lập di chúc và ký vào bản di chúc. Việc lập di chúc bằng văn bản có người làm chứng phải tuân theo quy định tại Điều 631 và Điều 632 của Bộ luật này.",
+  "content_html": "<p>Trường hợp người lập di chúc không tự mình viết bản di chúc thì có thể tự mình đánh máy hoặc nhờ người khác viết hoặc đánh máy bản di chúc, nhưng phải có ít nhất là hai người làm chứng. Người lập di chúc phải ký hoặc điểm chỉ vào bản di chúc trước mặt những người làm chứng; những người làm chứng xác nhận chữ ký, điểm chỉ của người lập di chúc và ký vào bản di chúc. Việc lập di chúc bằng văn bản có người làm chứng phải tuân theo quy định tại Điều 631 và Điều 632 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp người lập di chúc không tự mình viết bản di chúc thì có thể tự mình đánh máy hoặc nhờ người khác viết hoặc đánh máy bản di chúc, nhưng phải có ít nhất là hai người làm chứng. Người lập di chúc phải ký hoặc điểm chỉ vào bản di chúc trước mặt những người làm chứng; những người làm chứng xác nhận chữ ký, điểm chỉ của người lập di chúc và ký vào bản di chúc. Việc lập di chúc bằng văn bản có người làm chứng phải tuân theo quy định tại Điều 631 và Điều 632 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-631",
+    "91-2015-QH13-dieu-632"
+  ],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "thừa kế",
+    "thừa kế theo di chúc"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:2074113ce05da792378ee23a01c64f9c7d761aac6a34e4e7a8f226519e7af3be"
+}

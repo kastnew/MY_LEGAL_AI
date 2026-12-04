@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-85",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "85",
+  "article_title": "Đại diện của pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "Đại diện của pháp nhân có thể là đại diện theo pháp luật hoặc đại diện theo ủy quyền. Người đại diện của pháp nhân phải tuân theo quy định về đại diện tại Chương IX Phần này.",
+  "content_html": "<p>Đại diện của pháp nhân có thể là đại diện theo pháp luật hoặc đại diện theo ủy quyền. Người đại diện của pháp nhân phải tuân theo quy định về đại diện tại Chương IX Phần này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Đại diện của pháp nhân có thể là đại diện theo pháp luật hoặc đại diện theo ủy quyền. Người đại diện của pháp nhân phải tuân theo quy định về đại diện tại Chương IX Phần này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "hop_dong_uy_quyen",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "đại diện",
+    "đại diện theo pháp luật",
+    "đại diện theo ủy quyền"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0eaff2b124c064ec6db5cff08aa2ab6e7b505aa11639093d5e433dd212aee708"
+}

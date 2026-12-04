@@ -1,0 +1,61 @@
+{
+  "id": "91-2015-QH13-dieu-155",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "155",
+  "article_title": "Không áp dụng thời hiệu khởi kiện",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương X",
+  "chapter_title": "Thời Hạn Và Thời Hiệu",
+  "section": "Mục 2",
+  "section_title": "Thời Hiệu",
+  "content": "Thời hiệu khởi kiện không áp dụng trong trường hợp sau đây:\n1. Yêu cầu bảo vệ quyền nhân thân không gắn với tài sản;\n2. Yêu cầu bảo vệ quyền sở hữu, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác;\n3. Tranh chấp về quyền sử dụng đất theo quy định của Luật đất đai;\n4. Trường hợp khác do luật quy định.",
+  "content_html": "<p>Thời hiệu khởi kiện không áp dụng trong trường hợp sau đây:</p><p>1. Yêu cầu bảo vệ quyền nhân thân không gắn với tài sản;</p><p>2. Yêu cầu bảo vệ quyền sở hữu, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác;</p><p>3. Tranh chấp về quyền sử dụng đất theo quy định của Luật đất đai;</p><p>4. Trường hợp khác do luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bảo vệ quyền nhân thân không gắn với tài sản;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Yêu cầu bảo vệ quyền sở hữu, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Tranh chấp về quyền sử dụng đất theo quy định của Luật đất đai;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Trường hợp khác do luật quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_nhan_than",
+    "quyen_so_huu",
+    "tai_san",
+    "thoi_hieu"
+  ],
+  "keywords": [
+    "quyền nhân thân",
+    "quyền sở hữu",
+    "sử dụng",
+    "thời hiệu",
+    "thời hiệu khởi kiện",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:95b1b5867d55bd2027106b1fdd0ac624fe9626625424b215438ed09146890824"
+}

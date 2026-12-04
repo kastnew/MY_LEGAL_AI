@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-267",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "267",
+  "article_title": "Quyền bề mặt",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiv",
+  "chapter_title": "Quyền Khác Đối Với Tài Sản",
+  "section": "Mục 3",
+  "section_title": "Quyền Bề Mặt",
+  "content": "Quyền bề mặt là quyền của một chủ thể đối với mặt đất, mặt nước, khoảng không gian trên mặt đất, mặt nước và lòng đất mà quyền sử dụng đất đó thuộc về chủ thể khác.",
+  "content_html": "<p>Quyền bề mặt là quyền của một chủ thể đối với mặt đất, mặt nước, khoảng không gian trên mặt đất, mặt nước và lòng đất mà quyền sử dụng đất đó thuộc về chủ thể khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quyền bề mặt là quyền của một chủ thể đối với mặt đất, mặt nước, khoảng không gian trên mặt đất, mặt nước và lòng đất mà quyền sử dụng đất đó thuộc về chủ thể khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_be_mat",
+    "tai_san"
+  ],
+  "keywords": [
+    "quyền bề mặt",
+    "quyền khác đối với tài sản",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b3d0ebb753841889a4a8f6da50db3888bfe9907050708eb0537b84fbaa9aa4a8"
+}

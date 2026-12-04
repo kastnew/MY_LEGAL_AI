@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-566",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "566",
+  "article_title": "Quyền của bên được uỷ quyền",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 13",
+  "section_title": "Hợp Đồng Ủy Quyền",
+  "content": "1. Yêu cầu bên uỷ quyền cung cấp thông tin, tài liệu và phương tiện cần thiết để thực hiện công việc uỷ quyền.\n2. Được thanh toán chi phí hợp lý mà mình đã bỏ ra để thực hiện công việc uỷ quyền; hưởng thù lao, nếu có thỏa thuận.",
+  "content_html": "<p>1. Yêu cầu bên uỷ quyền cung cấp thông tin, tài liệu và phương tiện cần thiết để thực hiện công việc uỷ quyền.</p><p>2. Được thanh toán chi phí hợp lý mà mình đã bỏ ra để thực hiện công việc uỷ quyền; hưởng thù lao, nếu có thỏa thuận.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bên uỷ quyền cung cấp thông tin, tài liệu và phương tiện cần thiết để thực hiện công việc uỷ quyền."
+    },
+    {
+      "clause_number": "2",
+      "content": "Được thanh toán chi phí hợp lý mà mình đã bỏ ra để thực hiện công việc uỷ quyền; hưởng thù lao, nếu có thỏa thuận."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:fdacf86eed0cf546833b201299ee0af19739c2ab00e5ee2e73f4804b0a935318"
+}

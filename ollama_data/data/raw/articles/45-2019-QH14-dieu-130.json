@@ -1,0 +1,41 @@
+{
+  "id": "45-2019-QH14-dieu-130",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "130",
+  "article_title": "Xử lý bồi thường thiệt hại",
+  "chapter": "Chương VIII",
+  "chapter_title": "Kỷ luật lao động, trách nhiệm vật chất",
+  "section": "Mục 2",
+  "section_title": "Trách nhiệm vật chất",
+  "content": "1. Việc xem xét, quyết định mức bồi thường thiệt hại phải căn cứ vào lỗi, mức độ thiệt hại thực tế và hoàn cảnh thực tế gia đình, nhân thân và tài sản của người lao động.\n2. Chính phủ quy định trình tự, thủ tục, thời hiệu xử lý việc bồi thường thiệt hại.",
+  "content_html": "<p>1. Việc xem xét, quyết định mức bồi thường thiệt hại phải căn cứ vào lỗi, mức độ thiệt hại thực tế và hoàn cảnh thực tế gia đình, nhân thân và tài sản của người lao động.</p><p>2. Chính phủ quy định trình tự, thủ tục, thời hiệu xử lý việc bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Việc xem xét, quyết định mức bồi thường thiệt hại phải căn cứ vào lỗi, mức độ thiệt hại thực tế và hoàn cảnh thực tế gia đình, nhân thân và tài sản của người lao động."
+    },
+    {
+      "clause_number": "2",
+      "content": "Chính phủ quy định trình tự, thủ tục, thời hiệu xử lý việc bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:2a859969b9acc63066059d8bc8ace7377afed76a36ed2d18f911cf0750962e0c"
+}

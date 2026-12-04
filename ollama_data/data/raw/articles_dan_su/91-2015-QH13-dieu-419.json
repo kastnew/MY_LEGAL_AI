@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-419",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "419",
+  "article_title": "Thiệt hại được bồi thường do vi phạm hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Thiệt hại được bồi thường do vi phạm nghĩa vụ theo hợp đồng được xác định theo quy định tại khoản 2 Điều này, Điều 13 và Điều 360 của Bộ luật này.\n2. Người có quyền có thể yêu cầu bồi thường thiệt hại cho lợi ích mà lẽ ra mình sẽ được hưởng do hợp đồng mang lại. Người có quyền còn có thể yêu cầu người có nghĩa vụ chi trả chi phí phát sinh do không hoàn thành nghĩa vụ hợp đồng mà không trùng lặp với mức bồi thường thiệt hại cho lợi ích mà hợp đồng mang lại.\n3. Theo yêu cầu của người có quyền, Tòa án có thể buộc người có nghĩa vụ bồi thường thiệt hại về tinh thần cho người có quyền. Mức bồi thường do Tòa án quyết định căn cứ vào nội dung vụ việc.",
+  "content_html": "<p>1. Thiệt hại được bồi thường do vi phạm nghĩa vụ theo hợp đồng được xác định theo quy định tại khoản 2 Điều này, Điều 13 và Điều 360 của Bộ luật này.</p><p>2. Người có quyền có thể yêu cầu bồi thường thiệt hại cho lợi ích mà lẽ ra mình sẽ được hưởng do hợp đồng mang lại. Người có quyền còn có thể yêu cầu người có nghĩa vụ chi trả chi phí phát sinh do không hoàn thành nghĩa vụ hợp đồng mà không trùng lặp với mức bồi thường thiệt hại cho lợi ích mà hợp đồng mang lại.</p><p>3. Theo yêu cầu của người có quyền, Tòa án có thể buộc người có nghĩa vụ bồi thường thiệt hại về tinh thần cho người có quyền. Mức bồi thường do Tòa án quyết định căn cứ vào nội dung vụ việc.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thiệt hại được bồi thường do vi phạm nghĩa vụ theo hợp đồng được xác định theo quy định tại khoản 2 Điều này, Điều 13 và Điều 360 của Bộ luật này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người có quyền có thể yêu cầu bồi thường thiệt hại cho lợi ích mà lẽ ra mình sẽ được hưởng do hợp đồng mang lại. Người có quyền còn có thể yêu cầu người có nghĩa vụ chi trả chi phí phát sinh do không hoàn thành nghĩa vụ hợp đồng mà không trùng lặp với mức bồi thường thiệt hại cho lợi ích mà hợp đồng mang lại."
+    },
+    {
+      "clause_number": "3",
+      "content": "Theo yêu cầu của người có quyền, Tòa án có thể buộc người có nghĩa vụ bồi thường thiệt hại về tinh thần cho người có quyền. Mức bồi thường do Tòa án quyết định căn cứ vào nội dung vụ việc."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-13",
+    "91-2015-QH13-dieu-360"
+  ],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d0e02d85e1f8cf3f92db6b23c18b65021d6a17ac516c166f08840b6a9a6aa9ed"
+}

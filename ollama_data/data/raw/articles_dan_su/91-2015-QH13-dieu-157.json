@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-157",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "157",
+  "article_title": "Bắt đầu lại thời hiệu khởi kiện vụ án dân sự",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương X",
+  "chapter_title": "Thời Hạn Và Thời Hiệu",
+  "section": "Mục 2",
+  "section_title": "Thời Hiệu",
+  "content": "1. Thời hiệu khởi kiện vụ án dân sự bắt đầu lại trong trường hợp sau đây:\na) Bên có nghĩa vụ đã thừa nhận một phần hoặc toàn bộ nghĩa vụ của mình đối với người khởi kiện;\nb) Bên có nghĩa vụ thừa nhận hoặc thực hiện xong một phần nghĩa vụ của mình đối với người khởi kiện;\nc) Các bên đã tự hoà giải với nhau.\n2. Thời hiệu khởi kiện vụ án dân sự bắt đầu lại kể từ ngày tiếp theo sau ngày xảy ra sự kiện quy định tại khoản 1 Điều này.",
+  "content_html": "<p>1. Thời hiệu khởi kiện vụ án dân sự bắt đầu lại trong trường hợp sau đây:</p><p>a) Bên có nghĩa vụ đã thừa nhận một phần hoặc toàn bộ nghĩa vụ của mình đối với người khởi kiện;</p><p>b) Bên có nghĩa vụ thừa nhận hoặc thực hiện xong một phần nghĩa vụ của mình đối với người khởi kiện;</p><p>c) Các bên đã tự hoà giải với nhau.</p><p>2. Thời hiệu khởi kiện vụ án dân sự bắt đầu lại kể từ ngày tiếp theo sau ngày xảy ra sự kiện quy định tại khoản 1 Điều này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thời hiệu khởi kiện vụ án dân sự bắt đầu lại trong trường hợp sau đây:\na) Bên có nghĩa vụ đã thừa nhận một phần hoặc toàn bộ nghĩa vụ của mình đối với người khởi kiện;\nb) Bên có nghĩa vụ thừa nhận hoặc thực hiện xong một phần nghĩa vụ của mình đối với người khởi kiện;\nc) Các bên đã tự hoà giải với nhau."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thời hiệu khởi kiện vụ án dân sự bắt đầu lại kể từ ngày tiếp theo sau ngày xảy ra sự kiện quy định tại khoản 1 Điều này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "thoi_hieu"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thời hiệu",
+    "thời hiệu khởi kiện",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:dae32e168c644b6d3f34b5bcc7a9b95887e075827fe298c05d1c4167c3356907"
+}

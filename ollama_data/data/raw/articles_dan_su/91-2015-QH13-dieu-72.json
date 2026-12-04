@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-72",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "72",
+  "article_title": "Quan hệ nhân thân và quan hệ tài sản của người bị Tòa án tuyên bố là đã chết",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 5",
+  "section_title": "Thông Báo Tìm Kiếm Người Vắng Mặt Tại Nơi Cư Trú, Tuyên Bố Mất Tích, Tuyên Bố Chết",
+  "content": "1. Khi quyết định của Tòa án tuyên bố một người là đã chết có hiệu lực pháp luật thì quan hệ về hôn nhân, gia đình và các quan hệ nhân thân khác của người đó được giải quyết như đối với người đã chết.\n2. Quan hệ tài sản của người bị Tòa án tuyên bố là đã chết được giải quyết như đối với người đã chết; tài sản của người đó được giải quyết theo quy định của pháp luật về thừa kế.",
+  "content_html": "<p>1. Khi quyết định của Tòa án tuyên bố một người là đã chết có hiệu lực pháp luật thì quan hệ về hôn nhân, gia đình và các quan hệ nhân thân khác của người đó được giải quyết như đối với người đã chết.</p><p>2. Quan hệ tài sản của người bị Tòa án tuyên bố là đã chết được giải quyết như đối với người đã chết; tài sản của người đó được giải quyết theo quy định của pháp luật về thừa kế.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi quyết định của Tòa án tuyên bố một người là đã chết có hiệu lực pháp luật thì quan hệ về hôn nhân, gia đình và các quan hệ nhân thân khác của người đó được giải quyết như đối với người đã chết."
+    },
+    {
+      "clause_number": "2",
+      "content": "Quan hệ tài sản của người bị Tòa án tuyên bố là đã chết được giải quyết như đối với người đã chết; tài sản của người đó được giải quyết theo quy định của pháp luật về thừa kế."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_nhan_than",
+    "tai_san",
+    "thua_ke"
+  ],
+  "keywords": [
+    "thừa kế",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:2da0cd8f70a5a2ce10183a03bdb8976e81e5a4006a663637ed9f033bcdddd0f9"
+}

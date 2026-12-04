@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-378",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "378",
+  "article_title": "Chấm dứt nghĩa vụ do bù trừ nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "1. Trường hợp các bên cùng có nghĩa vụ về tài sản cùng loại đối với nhau thì khi cùng đến hạn họ không phải thực hiện nghĩa vụ đối với nhau và nghĩa vụ được xem là chấm dứt, trừ trường hợp luật có quy định khác.\n2. Trường hợp giá trị của tài sản hoặc công việc không tương đương với nhau thì các bên thanh toán cho nhau phần giá trị chênh lệch.\n3. Những vật được định giá thành tiền cũng có thể bù trừ với nghĩa vụ trả tiền.",
+  "content_html": "<p>1. Trường hợp các bên cùng có nghĩa vụ về tài sản cùng loại đối với nhau thì khi cùng đến hạn họ không phải thực hiện nghĩa vụ đối với nhau và nghĩa vụ được xem là chấm dứt, trừ trường hợp luật có quy định khác.</p><p>2. Trường hợp giá trị của tài sản hoặc công việc không tương đương với nhau thì các bên thanh toán cho nhau phần giá trị chênh lệch.</p><p>3. Những vật được định giá thành tiền cũng có thể bù trừ với nghĩa vụ trả tiền.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp các bên cùng có nghĩa vụ về tài sản cùng loại đối với nhau thì khi cùng đến hạn họ không phải thực hiện nghĩa vụ đối với nhau và nghĩa vụ được xem là chấm dứt, trừ trường hợp luật có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp giá trị của tài sản hoặc công việc không tương đương với nhau thì các bên thanh toán cho nhau phần giá trị chênh lệch."
+    },
+    {
+      "clause_number": "3",
+      "content": "Những vật được định giá thành tiền cũng có thể bù trừ với nghĩa vụ trả tiền."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:bab04e9bebdf0850e2585f27f12f510fc7598bf9af786d27cec2db1b4a5c0c8e"
+}

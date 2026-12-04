@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-416",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "416",
+  "article_title": "Quyền từ chối của người thứ ba",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Trường hợp người thứ ba từ chối lợi ích của mình trước khi bên có nghĩa vụ thực hiện nghĩa vụ thì bên có nghĩa vụ không phải thực hiện nghĩa vụ, nhưng phải thông báo cho bên có quyền và hợp đồng được coi là bị huỷ bỏ, các bên phải hoàn trả cho nhau những gì đã nhận.\n2. Trường hợp người thứ ba từ chối lợi ích của mình sau khi bên có nghĩa vụ đã thực hiện nghĩa vụ thì nghĩa vụ được xem là đã hoàn thành và bên có quyền vẫn phải thực hiện cam kết đối với bên có nghĩa vụ. Trong trường hợp này, lợi ích phát sinh từ hợp đồng thuộc về bên mà nếu hợp đồng không vì lợi ích của người thứ ba thì họ là người thụ hưởng, trừ trường hợp có thỏa thuận khác.",
+  "content_html": "<p>1. Trường hợp người thứ ba từ chối lợi ích của mình trước khi bên có nghĩa vụ thực hiện nghĩa vụ thì bên có nghĩa vụ không phải thực hiện nghĩa vụ, nhưng phải thông báo cho bên có quyền và hợp đồng được coi là bị huỷ bỏ, các bên phải hoàn trả cho nhau những gì đã nhận.</p><p>2. Trường hợp người thứ ba từ chối lợi ích của mình sau khi bên có nghĩa vụ đã thực hiện nghĩa vụ thì nghĩa vụ được xem là đã hoàn thành và bên có quyền vẫn phải thực hiện cam kết đối với bên có nghĩa vụ. Trong trường hợp này, lợi ích phát sinh từ hợp đồng thuộc về bên mà nếu hợp đồng không vì lợi ích của người thứ ba thì họ là người thụ hưởng, trừ trường hợp có thỏa thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp người thứ ba từ chối lợi ích của mình trước khi bên có nghĩa vụ thực hiện nghĩa vụ thì bên có nghĩa vụ không phải thực hiện nghĩa vụ, nhưng phải thông báo cho bên có quyền và hợp đồng được coi là bị huỷ bỏ, các bên phải hoàn trả cho nhau những gì đã nhận."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp người thứ ba từ chối lợi ích của mình sau khi bên có nghĩa vụ đã thực hiện nghĩa vụ thì nghĩa vụ được xem là đã hoàn thành và bên có quyền vẫn phải thực hiện cam kết đối với bên có nghĩa vụ. Trong trường hợp này, lợi ích phát sinh từ hợp đồng thuộc về bên mà nếu hợp đồng không vì lợi ích của người thứ ba thì họ là người thụ hưởng, trừ trường hợp có thỏa thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ab3582b5a32f757c911a10b3b3197c0f5b73d65af437381f57edc47e6e40351f"
+}

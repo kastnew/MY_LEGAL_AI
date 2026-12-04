@@ -1,0 +1,57 @@
+{
+  "id": "91-2015-QH13-dieu-561",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "561",
+  "article_title": "Trả tiền công",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 12",
+  "section_title": "Hợp Đồng Gửi Giữ Tài Sản",
+  "content": "1. Bên gửi phải trả đủ tiền công khi lấy lại tài sản gửi giữ, trừ trường hợp có thoả thuận khác.\n2. Trường hợp các bên không thoả thuận về mức tiền công thì áp dụng mức tiền công trung bình tại địa điểm và thời điểm trả tiền công.\n3. Khi bên gửi lấy lại tài sản trước thời hạn thì vẫn phải trả đủ tiền công và thanh toán chi phí cần thiết phát sinh từ việc bên giữ phải trả lại tài sản trước thời hạn, trừ trường hợp có thoả thuận khác.\n4. Khi bên giữ yêu cầu bên gửi lấy lại tài sản trước thời hạn thì bên giữ không được nhận tiền công và phải bồi thường thiệt hại cho bên gửi, trừ trường hợp có thoả thuận khác.",
+  "content_html": "<p>1. Bên gửi phải trả đủ tiền công khi lấy lại tài sản gửi giữ, trừ trường hợp có thoả thuận khác.</p><p>2. Trường hợp các bên không thoả thuận về mức tiền công thì áp dụng mức tiền công trung bình tại địa điểm và thời điểm trả tiền công.</p><p>3. Khi bên gửi lấy lại tài sản trước thời hạn thì vẫn phải trả đủ tiền công và thanh toán chi phí cần thiết phát sinh từ việc bên giữ phải trả lại tài sản trước thời hạn, trừ trường hợp có thoả thuận khác.</p><p>4. Khi bên giữ yêu cầu bên gửi lấy lại tài sản trước thời hạn thì bên giữ không được nhận tiền công và phải bồi thường thiệt hại cho bên gửi, trừ trường hợp có thoả thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên gửi phải trả đủ tiền công khi lấy lại tài sản gửi giữ, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp các bên không thoả thuận về mức tiền công thì áp dụng mức tiền công trung bình tại địa điểm và thời điểm trả tiền công."
+    },
+    {
+      "clause_number": "3",
+      "content": "Khi bên gửi lấy lại tài sản trước thời hạn thì vẫn phải trả đủ tiền công và thanh toán chi phí cần thiết phát sinh từ việc bên giữ phải trả lại tài sản trước thời hạn, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "4",
+      "content": "Khi bên giữ yêu cầu bên gửi lấy lại tài sản trước thời hạn thì bên giữ không được nhận tiền công và phải bồi thường thiệt hại cho bên gửi, trừ trường hợp có thoả thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0a2b07b6419a0cfc53ea2699f48584e35b6871b4e31e309445bd2deefe491fd6"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-552",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "552",
+  "article_title": "Trả tiền công",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 11",
+  "section_title": "Hợp Đồng Gia Công",
+  "content": "1. Bên đặt gia công phải trả đủ tiền công vào thời điểm nhận sản phẩm, trừ trường hợp có thoả thuận khác.\n2. Trường hợp không có thoả thuận về mức tiền công thì áp dụng mức tiền công trung bình đối với việc tạo ra sản phẩm cùng loại tại địa điểm gia công và vào thời điểm trả tiền.\n3. Bên đặt gia công không có quyền giảm tiền công, nếu sản phẩm không bảo đảm chất lượng do nguyên vật liệu mà mình đã cung cấp hoặc do sự chỉ dẫn không hợp lý của mình.",
+  "content_html": "<p>1. Bên đặt gia công phải trả đủ tiền công vào thời điểm nhận sản phẩm, trừ trường hợp có thoả thuận khác.</p><p>2. Trường hợp không có thoả thuận về mức tiền công thì áp dụng mức tiền công trung bình đối với việc tạo ra sản phẩm cùng loại tại địa điểm gia công và vào thời điểm trả tiền.</p><p>3. Bên đặt gia công không có quyền giảm tiền công, nếu sản phẩm không bảo đảm chất lượng do nguyên vật liệu mà mình đã cung cấp hoặc do sự chỉ dẫn không hợp lý của mình.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên đặt gia công phải trả đủ tiền công vào thời điểm nhận sản phẩm, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp không có thoả thuận về mức tiền công thì áp dụng mức tiền công trung bình đối với việc tạo ra sản phẩm cùng loại tại địa điểm gia công và vào thời điểm trả tiền."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bên đặt gia công không có quyền giảm tiền công, nếu sản phẩm không bảo đảm chất lượng do nguyên vật liệu mà mình đã cung cấp hoặc do sự chỉ dẫn không hợp lý của mình."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0f1e66247909f22f3082a2da0685021711f7231d03dbb1a575a11625592caaaa"
+}

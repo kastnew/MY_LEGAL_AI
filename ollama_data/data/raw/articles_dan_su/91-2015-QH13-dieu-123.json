@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-123",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "123",
+  "article_title": "Giao dịch dân sự vô hiệu do vi phạm điều cấm của luật, trái đạo đức xã hội",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Viii",
+  "chapter_title": "Giao Dịch Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu.\nĐiều cấm của luật là những quy định của luật không cho phép chủ thể thực hiện những hành vi nhất định.\nĐạo đức xã hội là những chuẩn mực ứng xử chung trong đời sống xã hội, được cộng đồng thừa nhận và tôn trọng.",
+  "content_html": "<p>Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu.</p><p>Điều cấm của luật là những quy định của luật không cho phép chủ thể thực hiện những hành vi nhất định.</p><p>Đạo đức xã hội là những chuẩn mực ứng xử chung trong đời sống xã hội, được cộng đồng thừa nhận và tôn trọng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu."
+    },
+    {
+      "clause_number": "2",
+      "content": "Điều cấm của luật là những quy định của luật không cho phép chủ thể thực hiện những hành vi nhất định."
+    },
+    {
+      "clause_number": "3",
+      "content": "Đạo đức xã hội là những chuẩn mực ứng xử chung trong đời sống xã hội, được cộng đồng thừa nhận và tôn trọng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "giao dịch dân sự vô hiệu"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:4513b0e59861eaf37db8073113efab01f2d374a551277e27359bb46526ff776f"
+}

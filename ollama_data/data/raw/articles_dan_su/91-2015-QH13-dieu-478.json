@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-478",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "478",
+  "article_title": "Nghĩa vụ bảo đảm quyền sử dụng tài sản cho bên thuê",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "1. Bên cho thuê phải bảo đảm quyền sử dụng tài sản ổn định cho bên thuê.\n2. Trường hợp có tranh chấp về quyền sở hữu đối với tài sản thuê mà bên thuê không được sử dụng tài sản ổn định thì bên thuê có quyền đơn phương chấm dứt thực hiện hợp đồng và yêu cầu bồi thường thiệt hại.",
+  "content_html": "<p>1. Bên cho thuê phải bảo đảm quyền sử dụng tài sản ổn định cho bên thuê.</p><p>2. Trường hợp có tranh chấp về quyền sở hữu đối với tài sản thuê mà bên thuê không được sử dụng tài sản ổn định thì bên thuê có quyền đơn phương chấm dứt thực hiện hợp đồng và yêu cầu bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên cho thuê phải bảo đảm quyền sử dụng tài sản ổn định cho bên thuê."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp có tranh chấp về quyền sở hữu đối với tài sản thuê mà bên thuê không được sử dụng tài sản ổn định thì bên thuê có quyền đơn phương chấm dứt thực hiện hợp đồng và yêu cầu bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "nghia_vu_dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ",
+    "quyền sở hữu",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1b803f9f637f0000a9ca18ea908fd0b596ce749520001da9f30f0257537abaa6"
+}

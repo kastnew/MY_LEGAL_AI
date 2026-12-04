@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-511",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "511",
+  "article_title": "Gia nhập hợp đồng hợp tác",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 8",
+  "section_title": "Hợp Đồng Hợp Tác",
+  "content": "Trường hợp hợp đồng hợp tác không quy định khác thì một cá nhân, pháp nhân trở thành thành viên mới của hợp đồng nếu được sự đồng ý của hơn một nửa tổng số thành viên hợp tác.",
+  "content_html": "<p>Trường hợp hợp đồng hợp tác không quy định khác thì một cá nhân, pháp nhân trở thành thành viên mới của hợp đồng nếu được sự đồng ý của hơn một nửa tổng số thành viên hợp tác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp hợp đồng hợp tác không quy định khác thì một cá nhân, pháp nhân trở thành thành viên mới của hợp đồng nếu được sự đồng ý của hơn một nửa tổng số thành viên hợp tác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "hợp đồng hợp tác",
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:364d890ae3d485c51f220d4839d9477a37b1ddde1adaac1365dc34271170563a"
+}

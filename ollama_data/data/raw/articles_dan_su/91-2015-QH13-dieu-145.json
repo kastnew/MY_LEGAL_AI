@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-145",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "145",
+  "article_title": "Áp dụng cách tính thời hạn",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương X",
+  "chapter_title": "Thời Hạn Và Thời Hiệu",
+  "section": "Mục 1",
+  "section_title": "Thời Hạn",
+  "content": "1. Cách tính thời hạn được áp dụng theo quy định của Bộ luật này, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác.\n2. Thời hạn được tính theo dương lịch, trừ trường hợp có thoả thuận khác.",
+  "content_html": "<p>1. Cách tính thời hạn được áp dụng theo quy định của Bộ luật này, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác.</p><p>2. Thời hạn được tính theo dương lịch, trừ trường hợp có thoả thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cách tính thời hạn được áp dụng theo quy định của Bộ luật này, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thời hạn được tính theo dương lịch, trừ trường hợp có thoả thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "thoi_hieu"
+  ],
+  "keywords": [
+    "thời hiệu",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b67b029193e431cb846d847a932e3c661945660a4faccd9752e9dcaa83c76dae"
+}

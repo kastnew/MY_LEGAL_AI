@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-361",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "361",
+  "article_title": "Thiệt hại do vi phạm nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "1. Thiệt hại do vi phạm nghĩa vụ bao gồm thiệt hại về vật chất và thiệt hại về tinh thần.\n2. Thiệt hại về vật chất là tổn thất vật chất thực tế xác định được, bao gồm tổn thất về tài sản, chi phí hợp lý để ngăn chặn, hạn chế, khắc phục thiệt hại, thu nhập thực tế bị mất hoặc bị giảm sút.\n3. Thiệt hại về tinh thần là tổn thất về tinh thần do bị xâm phạm đến tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín và các lợi ích nhân thân khác của một chủ thể.",
+  "content_html": "<p>1. Thiệt hại do vi phạm nghĩa vụ bao gồm thiệt hại về vật chất và thiệt hại về tinh thần.</p><p>2. Thiệt hại về vật chất là tổn thất vật chất thực tế xác định được, bao gồm tổn thất về tài sản, chi phí hợp lý để ngăn chặn, hạn chế, khắc phục thiệt hại, thu nhập thực tế bị mất hoặc bị giảm sút.</p><p>3. Thiệt hại về tinh thần là tổn thất về tinh thần do bị xâm phạm đến tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín và các lợi ích nhân thân khác của một chủ thể.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thiệt hại do vi phạm nghĩa vụ bao gồm thiệt hại về vật chất và thiệt hại về tinh thần."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thiệt hại về vật chất là tổn thất vật chất thực tế xác định được, bao gồm tổn thất về tài sản, chi phí hợp lý để ngăn chặn, hạn chế, khắc phục thiệt hại, thu nhập thực tế bị mất hoặc bị giảm sút."
+    },
+    {
+      "clause_number": "3",
+      "content": "Thiệt hại về tinh thần là tổn thất về tinh thần do bị xâm phạm đến tính mạng, sức khỏe, danh dự, nhân phẩm, uy tín và các lợi ích nhân thân khác của một chủ thể."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_nhan_than",
+    "tai_san"
+  ],
+  "keywords": [
+    "danh dự, nhân phẩm",
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:fa81a02dca185cb2e3f9d7d9a27bd97209d89cd419dfb584f0d82e3c73505254"
+}

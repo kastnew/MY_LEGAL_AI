@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-350",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "350",
+  "article_title": "Chấm dứt cầm giữ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "Cầm giữ tài sản chấm dứt trong trường hợp sau đây:\n1. Bên cầm giữ không còn chiếm giữ tài sản trên thực tế;\n2. Các bên thỏa thuận sử dụng biện pháp bảo đảm khác để thay thế cho cầm giữ;\n3. Nghĩa vụ đã được thực hiện xong;\n4. Tài sản cầm giữ không còn;\n5. Theo thỏa thuận của các bên.",
+  "content_html": "<p>Cầm giữ tài sản chấm dứt trong trường hợp sau đây:</p><p>1. Bên cầm giữ không còn chiếm giữ tài sản trên thực tế;</p><p>2. Các bên thỏa thuận sử dụng biện pháp bảo đảm khác để thay thế cho cầm giữ;</p><p>3. Nghĩa vụ đã được thực hiện xong;</p><p>4. Tài sản cầm giữ không còn;</p><p>5. Theo thỏa thuận của các bên.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên cầm giữ không còn chiếm giữ tài sản trên thực tế;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Các bên thỏa thuận sử dụng biện pháp bảo đảm khác để thay thế cho cầm giữ;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Nghĩa vụ đã được thực hiện xong;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Tài sản cầm giữ không còn;"
+    },
+    {
+      "clause_number": "5",
+      "content": "Theo thỏa thuận của các bên."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:37c1e2c8cc2a00722aa23d008d123aea68476b46f272fada2fed436bb5b14db4"
+}

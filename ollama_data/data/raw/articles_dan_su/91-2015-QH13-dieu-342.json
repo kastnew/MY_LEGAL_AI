@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-342",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "342",
+  "article_title": "Trách nhiệm dân sự của bên bảo lãnh",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Trường hợp bên được bảo lãnh không thực hiện hoặc thực hiện không đúng nghĩa vụ thì bên bảo lãnh phải thực hiện nghĩa vụ đó.\n2. Trường hợp bên bảo lãnh không thực hiện đúng nghĩa vụ bảo lãnh thì bên nhận bảo lãnh có quyền yêu cầu bên bảo lãnh thanh toán giá trị nghĩa vụ vi phạm và bồi thường thiệt hại.",
+  "content_html": "<p>1. Trường hợp bên được bảo lãnh không thực hiện hoặc thực hiện không đúng nghĩa vụ thì bên bảo lãnh phải thực hiện nghĩa vụ đó.</p><p>2. Trường hợp bên bảo lãnh không thực hiện đúng nghĩa vụ bảo lãnh thì bên nhận bảo lãnh có quyền yêu cầu bên bảo lãnh thanh toán giá trị nghĩa vụ vi phạm và bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên được bảo lãnh không thực hiện hoặc thực hiện không đúng nghĩa vụ thì bên bảo lãnh phải thực hiện nghĩa vụ đó."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp bên bảo lãnh không thực hiện đúng nghĩa vụ bảo lãnh thì bên nhận bảo lãnh có quyền yêu cầu bên bảo lãnh thanh toán giá trị nghĩa vụ vi phạm và bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "bao_lanh",
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bảo lãnh",
+    "bồi thường thiệt hại",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:968ed15a96e56297c6fdb0193e885e5f36cbdab72ce3e197c54f358f76b30ad3"
+}

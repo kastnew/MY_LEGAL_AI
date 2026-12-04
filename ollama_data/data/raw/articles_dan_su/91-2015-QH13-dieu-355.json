@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-355",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "355",
+  "article_title": "Chậm tiếp nhận việc thực hiện nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "1. Chậm tiếp nhận việc thực hiện nghĩa vụ là khi đến thời hạn thực hiện nghĩa vụ mà bên có nghĩa vụ đã thực hiện nhưng bên có quyền không tiếp nhận việc thực hiện nghĩa vụ đó.\n2. Trường hợp chậm tiếp nhận đối tượng của nghĩa vụ là tài sản thì bên có nghĩa vụ có thể gửi tài sản tại nơi nhận gửi giữ tài sản hoặc áp dụng biện pháp cần thiết khác để bảo quản tài sản và có quyền yêu cầu thanh toán chi phí hợp lý. Trường hợp tài sản được gửi giữ thì bên có nghĩa vụ phải thông báo ngay cho bên có quyền.\n3. Đối với tài sản có nguy cơ bị hư hỏng thì bên có nghĩa vụ có quyền bán tài sản đó và phải thông báo ngay cho bên có quyền, trả cho bên có quyền khoản tiền thu được từ việc bán tài sản sau khi trừ chi phí hợp lý để bảo quản và bán tài sản đó.",
+  "content_html": "<p>1. Chậm tiếp nhận việc thực hiện nghĩa vụ là khi đến thời hạn thực hiện nghĩa vụ mà bên có nghĩa vụ đã thực hiện nhưng bên có quyền không tiếp nhận việc thực hiện nghĩa vụ đó.</p><p>2. Trường hợp chậm tiếp nhận đối tượng của nghĩa vụ là tài sản thì bên có nghĩa vụ có thể gửi tài sản tại nơi nhận gửi giữ tài sản hoặc áp dụng biện pháp cần thiết khác để bảo quản tài sản và có quyền yêu cầu thanh toán chi phí hợp lý. Trường hợp tài sản được gửi giữ thì bên có nghĩa vụ phải thông báo ngay cho bên có quyền.</p><p>3. Đối với tài sản có nguy cơ bị hư hỏng thì bên có nghĩa vụ có quyền bán tài sản đó và phải thông báo ngay cho bên có quyền, trả cho bên có quyền khoản tiền thu được từ việc bán tài sản sau khi trừ chi phí hợp lý để bảo quản và bán tài sản đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chậm tiếp nhận việc thực hiện nghĩa vụ là khi đến thời hạn thực hiện nghĩa vụ mà bên có nghĩa vụ đã thực hiện nhưng bên có quyền không tiếp nhận việc thực hiện nghĩa vụ đó."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp chậm tiếp nhận đối tượng của nghĩa vụ là tài sản thì bên có nghĩa vụ có thể gửi tài sản tại nơi nhận gửi giữ tài sản hoặc áp dụng biện pháp cần thiết khác để bảo quản tài sản và có quyền yêu cầu thanh toán chi phí hợp lý. Trường hợp tài sản được gửi giữ thì bên có nghĩa vụ phải thông báo ngay cho bên có quyền."
+    },
+    {
+      "clause_number": "3",
+      "content": "Đối với tài sản có nguy cơ bị hư hỏng thì bên có nghĩa vụ có quyền bán tài sản đó và phải thông báo ngay cho bên có quyền, trả cho bên có quyền khoản tiền thu được từ việc bán tài sản sau khi trừ chi phí hợp lý để bảo quản và bán tài sản đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thời hạn",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:2eeaf02d7650f6fb42727495da0fa6363f7fcccbcc741652e57cae9aaa3827cf"
+}

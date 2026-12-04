@@ -1,0 +1,49 @@
+{
+  "id": "45-2019-QH14-dieu-200",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "200",
+  "article_title": "Trình tự đình công",
+  "chapter": "Chương XIV",
+  "chapter_title": "Giải quyết tranh chấp lao động",
+  "section": "Mục 5",
+  "section_title": "Đình công",
+  "content": "1. Lấy ý kiến về đình công theo quy định tại Điều 201 của Bộ luật này.\n2. Ra quyết định đình công và thông báo đình công theo quy định tại Điều 202 của Bộ luật này.\n3. Tiến hành đình công.",
+  "content_html": "<p>1. Lấy ý kiến về đình công theo quy định tại Điều 201 của Bộ luật này.</p><p>2. Ra quyết định đình công và thông báo đình công theo quy định tại Điều 202 của Bộ luật này.</p><p>3. Tiến hành đình công.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Lấy ý kiến về đình công theo quy định tại Điều 201 của Bộ luật này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Ra quyết định đình công và thông báo đình công theo quy định tại Điều 202 của Bộ luật này."
+    },
+    {
+      "clause_number": "3",
+      "content": "Tiến hành đình công."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [
+    "45-2019-QH14-dieu-201",
+    "45-2019-QH14-dieu-202"
+  ],
+  "tags": [
+    "dinh_cong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "đình công"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:a7cf082d51460138fe27152adaf04c31cc865ded61de94ce39e6cc6f224c2bc5"
+}

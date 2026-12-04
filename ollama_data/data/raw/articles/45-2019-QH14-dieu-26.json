@@ -1,0 +1,40 @@
+{
+  "id": "45-2019-QH14-dieu-26",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "26",
+  "article_title": "Tiền lương thử việc",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 1",
+  "section_title": "Giao kết hợp đồng lao động",
+  "content": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.",
+  "content_html": "<p>Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong",
+    "thu_viec",
+    "tien_luong"
+  ],
+  "keywords": [
+    "thử việc",
+    "tiền lương"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:79e7d41e013763cc49584ae983d5b221b6a3ff76ea754704359bb9c4e8d908fa"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-74",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "74",
+  "article_title": "Pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Một tổ chức được công nhận là pháp nhân khi có đủ các điều kiện sau đây:\na) Được thành lập theo quy định của Bộ luật này, luật khác có liên quan;\nb) Có cơ cấu tổ chức theo quy định tại Điều 83 của Bộ luật này;\nc) Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;\nd) Nhân danh mình tham gia quan hệ pháp luật một cách độc lập.\n2. Mọi cá nhân, pháp nhân đều có quyền thành lập pháp nhân, trừ trường hợp luật có quy định khác.",
+  "content_html": "<p>1. Một tổ chức được công nhận là pháp nhân khi có đủ các điều kiện sau đây:</p><p>a) Được thành lập theo quy định của Bộ luật này, luật khác có liên quan;</p><p>b) Có cơ cấu tổ chức theo quy định tại Điều 83 của Bộ luật này;</p><p>c) Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;</p><p>d) Nhân danh mình tham gia quan hệ pháp luật một cách độc lập.</p><p>2. Mọi cá nhân, pháp nhân đều có quyền thành lập pháp nhân, trừ trường hợp luật có quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Một tổ chức được công nhận là pháp nhân khi có đủ các điều kiện sau đây:\na) Được thành lập theo quy định của Bộ luật này, luật khác có liên quan;\nb) Có cơ cấu tổ chức theo quy định tại Điều 83 của Bộ luật này;\nc) Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình;\nd) Nhân danh mình tham gia quan hệ pháp luật một cách độc lập."
+    },
+    {
+      "clause_number": "2",
+      "content": "Mọi cá nhân, pháp nhân đều có quyền thành lập pháp nhân, trừ trường hợp luật có quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-83"
+  ],
+  "tags": [
+    "dan_su",
+    "phap_nhan",
+    "tai_san"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b1a755c0ef479487f1ee49028952a970ff9f77eb8e4f18373ee0a8921b120c44"
+}

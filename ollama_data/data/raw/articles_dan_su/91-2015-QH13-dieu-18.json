@@ -1,0 +1,39 @@
+{
+  "id": "91-2015-QH13-dieu-18",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "18",
+  "article_title": "Không hạn chế năng lực pháp luật dân sự của cá nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 1",
+  "section_title": "Năng Lực Pháp Luật Dân Sự, Năng Lực Hành Vi Dân Sự Của Cá Nhân",
+  "content": "Năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác.",
+  "content_html": "<p>Năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Năng lực pháp luật dân sự của cá nhân không bị hạn chế, trừ trường hợp Bộ luật này, luật khác có liên quan quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su"
+  ],
+  "keywords": [
+    "năng lực pháp luật"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5db1e290068fdd248938f027760053bc0975b21b5cea177d3286b1647a48f9a9"
+}

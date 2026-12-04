@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-289",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "289",
+  "article_title": "Thực hiện nghĩa vụ đối với nhiều người có quyền liên đới",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Thực Hiện Nghĩa Vụ",
+  "content": "1. Nghĩa vụ đối với nhiều người có quyền liên đới là nghĩa vụ mà theo đó mỗi người trong số những người có quyền đều có thể yêu cầu bên có nghĩa vụ thực hiện toàn bộ nghĩa vụ.\n2. Bên có nghĩa vụ có thể thực hiện nghĩa vụ của mình đối với bất cứ ai trong số những người có quyền liên đới.\n3. Trường hợp một trong số những người có quyền liên đới miễn cho bên có nghĩa vụ không phải thực hiện phần nghĩa vụ đối với mình thì bên có nghĩa vụ vẫn phải thực hiện phần nghĩa vụ còn lại đối với những người có quyền liên đới khác.",
+  "content_html": "<p>1. Nghĩa vụ đối với nhiều người có quyền liên đới là nghĩa vụ mà theo đó mỗi người trong số những người có quyền đều có thể yêu cầu bên có nghĩa vụ thực hiện toàn bộ nghĩa vụ.</p><p>2. Bên có nghĩa vụ có thể thực hiện nghĩa vụ của mình đối với bất cứ ai trong số những người có quyền liên đới.</p><p>3. Trường hợp một trong số những người có quyền liên đới miễn cho bên có nghĩa vụ không phải thực hiện phần nghĩa vụ đối với mình thì bên có nghĩa vụ vẫn phải thực hiện phần nghĩa vụ còn lại đối với những người có quyền liên đới khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ đối với nhiều người có quyền liên đới là nghĩa vụ mà theo đó mỗi người trong số những người có quyền đều có thể yêu cầu bên có nghĩa vụ thực hiện toàn bộ nghĩa vụ."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên có nghĩa vụ có thể thực hiện nghĩa vụ của mình đối với bất cứ ai trong số những người có quyền liên đới."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp một trong số những người có quyền liên đới miễn cho bên có nghĩa vụ không phải thực hiện phần nghĩa vụ đối với mình thì bên có nghĩa vụ vẫn phải thực hiện phần nghĩa vụ còn lại đối với những người có quyền liên đới khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d131dca1808e72e93d6a92fb8bfe3d631dbc47dcb4f1b89bc9920b9975f1981e"
+}

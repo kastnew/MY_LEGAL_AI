@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-650",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "650",
+  "article_title": "Những trường hợp thừa kế theo pháp luật",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxiii",
+  "chapter_title": "Thừa Kế Theo Pháp Luật",
+  "section": null,
+  "section_title": null,
+  "content": "1. Thừa kế theo pháp luật được áp dụng trong trường hợp sau đây:\na) Không có di chúc;\nb) Di chúc không hợp pháp;\nc) Những người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc; cơ quan, tổ chức được hưởng thừa kế theo di chúc không còn tồn tại vào thời điểm mở thừa kế;\nd) Những người được chỉ định làm người thừa kế theo di chúc mà không có quyền hưởng di sản hoặc từ chối nhận di sản.\n2. Thừa kế theo pháp luật cũng được áp dụng đối với các phần di sản sau đây:\na) Phần di sản không được định đoạt trong di chúc;\nb) Phần di sản có liên quan đến phần của di chúc không có hiệu lực pháp luật;\nc) Phần di sản có liên quan đến người được thừa kế theo di chúc nhưng họ không có quyền hưởng di sản, từ chối nhận di sản, chết trước hoặc chết cùng thời điểm với người lập di chúc; liên quan đến cơ quan, tổ chức được hưởng di sản theo di chúc, nhưng không còn tồn tại vào thời điểm mở thừa kế.",
+  "content_html": "<p>1. Thừa kế theo pháp luật được áp dụng trong trường hợp sau đây:</p><p>a) Không có di chúc;</p><p>b) Di chúc không hợp pháp;</p><p>c) Những người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc; cơ quan, tổ chức được hưởng thừa kế theo di chúc không còn tồn tại vào thời điểm mở thừa kế;</p><p>d) Những người được chỉ định làm người thừa kế theo di chúc mà không có quyền hưởng di sản hoặc từ chối nhận di sản.</p><p>2. Thừa kế theo pháp luật cũng được áp dụng đối với các phần di sản sau đây:</p><p>a) Phần di sản không được định đoạt trong di chúc;</p><p>b) Phần di sản có liên quan đến phần của di chúc không có hiệu lực pháp luật;</p><p>c) Phần di sản có liên quan đến người được thừa kế theo di chúc nhưng họ không có quyền hưởng di sản, từ chối nhận di sản, chết trước hoặc chết cùng thời điểm với người lập di chúc; liên quan đến cơ quan, tổ chức được hưởng di sản theo di chúc, nhưng không còn tồn tại vào thời điểm mở thừa kế.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thừa kế theo pháp luật được áp dụng trong trường hợp sau đây:\na) Không có di chúc;\nb) Di chúc không hợp pháp;\nc) Những người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc; cơ quan, tổ chức được hưởng thừa kế theo di chúc không còn tồn tại vào thời điểm mở thừa kế;\nd) Những người được chỉ định làm người thừa kế theo di chúc mà không có quyền hưởng di sản hoặc từ chối nhận di sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thừa kế theo pháp luật cũng được áp dụng đối với các phần di sản sau đây:\na) Phần di sản không được định đoạt trong di chúc;\nb) Phần di sản có liên quan đến phần của di chúc không có hiệu lực pháp luật;\nc) Phần di sản có liên quan đến người được thừa kế theo di chúc nhưng họ không có quyền hưởng di sản, từ chối nhận di sản, chết trước hoặc chết cùng thời điểm với người lập di chúc; liên quan đến cơ quan, tổ chức được hưởng di sản theo di chúc, nhưng không còn tồn tại vào thời điểm mở thừa kế."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "thừa kế",
+    "thừa kế theo di chúc",
+    "thừa kế theo pháp luật",
+    "định đoạt"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:eaaf91c388ad5d69f01ff4d549a21d8ee874faea6db434da13ee45b89efc586a"
+}

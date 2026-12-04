@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-107",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "107",
+  "article_title": "Bất động sản và động sản",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Vii",
+  "chapter_title": "Tài Sản",
+  "section": null,
+  "section_title": null,
+  "content": "1. Bất động sản bao gồm:\na) Đất đai;\nb) Nhà, công trình xây dựng gắn liền với đất đai;\nc) Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;\nd) Tài sản khác theo quy định của pháp luật.\n2. Động sản là những tài sản không phải là bất động sản.",
+  "content_html": "<p>1. Bất động sản bao gồm:</p><p>a) Đất đai;</p><p>b) Nhà, công trình xây dựng gắn liền với đất đai;</p><p>c) Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;</p><p>d) Tài sản khác theo quy định của pháp luật.</p><p>2. Động sản là những tài sản không phải là bất động sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bất động sản bao gồm:\na) Đất đai;\nb) Nhà, công trình xây dựng gắn liền với đất đai;\nc) Tài sản khác gắn liền với đất đai, nhà, công trình xây dựng;\nd) Tài sản khác theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Động sản là những tài sản không phải là bất động sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bất động sản",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5c7e3951d03bf5f2a49711040c43ddd183932c019075646dec5ce7d91d671278"
+}

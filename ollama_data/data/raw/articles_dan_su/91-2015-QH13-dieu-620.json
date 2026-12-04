@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-620",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "620",
+  "article_title": "Từ chối nhận di sản",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxi",
+  "chapter_title": "Quy Định Chung",
+  "section": null,
+  "section_title": null,
+  "content": "1. Người thừa kế có quyền từ chối nhận di sản, trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối với người khác.\n2. Việc từ chối nhận di sản phải được lập thành văn bản và gửi đến người quản lý di sản, những người thừa kế khác, người được giao nhiệm vụ phân chia di sản để biết.\n3. Việc từ chối nhận di sản phải được thể hiện trước thời điểm phân chia di sản.",
+  "content_html": "<p>1. Người thừa kế có quyền từ chối nhận di sản, trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối với người khác.</p><p>2. Việc từ chối nhận di sản phải được lập thành văn bản và gửi đến người quản lý di sản, những người thừa kế khác, người được giao nhiệm vụ phân chia di sản để biết.</p><p>3. Việc từ chối nhận di sản phải được thể hiện trước thời điểm phân chia di sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người thừa kế có quyền từ chối nhận di sản, trừ trường hợp việc từ chối nhằm trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối với người khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc từ chối nhận di sản phải được lập thành văn bản và gửi đến người quản lý di sản, những người thừa kế khác, người được giao nhiệm vụ phân chia di sản để biết."
+    },
+    {
+      "clause_number": "3",
+      "content": "Việc từ chối nhận di sản phải được thể hiện trước thời điểm phân chia di sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san",
+    "thua_ke"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "phân chia di sản",
+    "thừa kế",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ef5a7a33381f86d1018484c535287c5c9d3d87bf8652abcc579c10553fa9023c"
+}

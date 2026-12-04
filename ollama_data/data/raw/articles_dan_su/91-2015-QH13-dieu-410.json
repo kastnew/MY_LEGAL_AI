@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-410",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "410",
+  "article_title": "Thực hiện hợp đồng song vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Trong hợp đồng song vụ, khi các bên đã thoả thuận thời hạn thực hiện nghĩa vụ thì mỗi bên phải thực hiện nghĩa vụ của mình khi đến hạn; không được hoãn thực hiện với lý do bên kia chưa thực hiện nghĩa vụ đối với mình, trừ trường hợp quy định tại Điều 411 và Điều 413 của Bộ luật này.\n2. Trường hợp các bên không thoả thuận bên nào thực hiện nghĩa vụ trước thì các bên phải đồng thời thực hiện nghĩa vụ đối với nhau; nếu nghĩa vụ không thể thực hiện đồng thời thì nghĩa vụ nào khi thực hiện mất nhiều thời gian hơn thì nghĩa vụ đó phải được thực hiện trước.",
+  "content_html": "<p>1. Trong hợp đồng song vụ, khi các bên đã thoả thuận thời hạn thực hiện nghĩa vụ thì mỗi bên phải thực hiện nghĩa vụ của mình khi đến hạn; không được hoãn thực hiện với lý do bên kia chưa thực hiện nghĩa vụ đối với mình, trừ trường hợp quy định tại Điều 411 và Điều 413 của Bộ luật này.</p><p>2. Trường hợp các bên không thoả thuận bên nào thực hiện nghĩa vụ trước thì các bên phải đồng thời thực hiện nghĩa vụ đối với nhau; nếu nghĩa vụ không thể thực hiện đồng thời thì nghĩa vụ nào khi thực hiện mất nhiều thời gian hơn thì nghĩa vụ đó phải được thực hiện trước.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trong hợp đồng song vụ, khi các bên đã thoả thuận thời hạn thực hiện nghĩa vụ thì mỗi bên phải thực hiện nghĩa vụ của mình khi đến hạn; không được hoãn thực hiện với lý do bên kia chưa thực hiện nghĩa vụ đối với mình, trừ trường hợp quy định tại Điều 411 và Điều 413 của Bộ luật này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp các bên không thoả thuận bên nào thực hiện nghĩa vụ trước thì các bên phải đồng thời thực hiện nghĩa vụ đối với nhau; nếu nghĩa vụ không thể thực hiện đồng thời thì nghĩa vụ nào khi thực hiện mất nhiều thời gian hơn thì nghĩa vụ đó phải được thực hiện trước."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-411",
+    "91-2015-QH13-dieu-413"
+  ],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:45190a97be3bde3b863aa9224dd592419e2f199b7256c2768e61c33de1c0018c"
+}

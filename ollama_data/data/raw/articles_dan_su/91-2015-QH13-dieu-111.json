@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-111",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "111",
+  "article_title": "Vật chia được và vật không chia được",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Vii",
+  "chapter_title": "Tài Sản",
+  "section": null,
+  "section_title": null,
+  "content": "1. Vật chia được là vật khi bị phân chia vẫn giữ nguyên tính chất và tính năng sử dụng ban đầu.\n2. Vật không chia được là vật khi bị phân chia thì không giữ nguyên được tính chất và tính năng sử dụng ban đầu. Khi cần phân chia vật không chia được thì phải trị giá thành tiền để chia.",
+  "content_html": "<p>1. Vật chia được là vật khi bị phân chia vẫn giữ nguyên tính chất và tính năng sử dụng ban đầu.</p><p>2. Vật không chia được là vật khi bị phân chia thì không giữ nguyên được tính chất và tính năng sử dụng ban đầu. Khi cần phân chia vật không chia được thì phải trị giá thành tiền để chia.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Vật chia được là vật khi bị phân chia vẫn giữ nguyên tính chất và tính năng sử dụng ban đầu."
+    },
+    {
+      "clause_number": "2",
+      "content": "Vật không chia được là vật khi bị phân chia thì không giữ nguyên được tính chất và tính năng sử dụng ban đầu. Khi cần phân chia vật không chia được thì phải trị giá thành tiền để chia."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:9b12ece85ca85ceb2df32f75ae081606ffc9e12bf25cebf8b07b243cbf30ac97"
+}

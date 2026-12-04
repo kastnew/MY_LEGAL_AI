@@ -1,0 +1,53 @@
+{
+  "id": "45-2019-QH14-dieu-102",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "102",
+  "article_title": "Khấu trừ tiền lương",
+  "chapter": "Chương VI",
+  "chapter_title": "Tiền lương",
+  "section": null,
+  "section_title": null,
+  "content": "1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này.\n2. Người lao động có quyền được biết lý do khấu trừ tiền lương của mình.\n3. Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân.",
+  "content_html": "<p>1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này.</p><p>2. Người lao động có quyền được biết lý do khấu trừ tiền lương của mình.</p><p>3. Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người lao động có quyền được biết lý do khấu trừ tiền lương của mình."
+    },
+    {
+      "clause_number": "3",
+      "content": "Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [
+    "45-2019-QH14-dieu-129"
+  ],
+  "tags": [
+    "bao_hiem_xa_hoi",
+    "lao_dong",
+    "tien_luong"
+  ],
+  "keywords": [
+    "bảo hiểm thất nghiệp",
+    "bảo hiểm xã hội",
+    "bảo hiểm y tế",
+    "bồi thường thiệt hại",
+    "tiền lương"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:cb09390c429214fd458926ea6e496236b73665a4ccdb487774514e2b0e7cff2f"
+}

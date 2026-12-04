@@ -1,0 +1,52 @@
+{
+  "id": "45-2019-QH14-dieu-120",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "120",
+  "article_title": "Hồ sơ đăng ký nội quy lao động",
+  "chapter": "Chương VIII",
+  "chapter_title": "Kỷ luật lao động, trách nhiệm vật chất",
+  "section": "Mục 1",
+  "section_title": "Kỷ luật lao động",
+  "content": "Hồ sơ đăng ký nội quy lao động bao gồm:\n1. Văn bản đề nghị đăng ký nội quy lao động;\n2. Nội quy lao động;\n3. Văn bản góp ý của tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở;\n4. Các văn bản của người sử dụng lao động có quy định liên quan đến kỷ luật lao động và trách nhiệm vật chất (nếu có).",
+  "content_html": "<p>Hồ sơ đăng ký nội quy lao động bao gồm:</p><p>1. Văn bản đề nghị đăng ký nội quy lao động;</p><p>2. Nội quy lao động;</p><p>3. Văn bản góp ý của tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở;</p><p>4. Các văn bản của người sử dụng lao động có quy định liên quan đến kỷ luật lao động và trách nhiệm vật chất (nếu có).</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Văn bản đề nghị đăng ký nội quy lao động;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Nội quy lao động;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Văn bản góp ý của tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Các văn bản của người sử dụng lao động có quy định liên quan đến kỷ luật lao động và trách nhiệm vật chất (nếu có)."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "ky_luat_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "kỷ luật lao động",
+    "trách nhiệm vật chất",
+    "tổ chức đại diện người lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:aa3dc05d3adcc69721364664a90bd66890a66886b97399c8a71d5c0e3db2924f"
+}

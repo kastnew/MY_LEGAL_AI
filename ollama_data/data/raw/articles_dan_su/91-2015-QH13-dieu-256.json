@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-256",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "256",
+  "article_title": "Chấm dứt quyền đối với bất động sản liền kề",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiv",
+  "chapter_title": "Quyền Khác Đối Với Tài Sản",
+  "section": "Mục 1",
+  "section_title": "Quyền Đối Với Bất Động Sản Liền Kề",
+  "content": "Quyền đối với bất động sản liền kề chấm dứt trong trường hợp sau đây:\n1. Bất động sản hưởng quyền và bất động sản chịu hưởng quyền thuộc quyền sở hữu của một người.\n2. Việc sử dụng, khai thác bất động sản không còn làm phát sinh nhu cầu hưởng quyền.\n3. Theo thỏa thuận của các bên.\n4. Trường hợp khác theo quy định của luật.",
+  "content_html": "<p>Quyền đối với bất động sản liền kề chấm dứt trong trường hợp sau đây:</p><p>1. Bất động sản hưởng quyền và bất động sản chịu hưởng quyền thuộc quyền sở hữu của một người.</p><p>2. Việc sử dụng, khai thác bất động sản không còn làm phát sinh nhu cầu hưởng quyền.</p><p>3. Theo thỏa thuận của các bên.</p><p>4. Trường hợp khác theo quy định của luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bất động sản hưởng quyền và bất động sản chịu hưởng quyền thuộc quyền sở hữu của một người."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc sử dụng, khai thác bất động sản không còn làm phát sinh nhu cầu hưởng quyền."
+    },
+    {
+      "clause_number": "3",
+      "content": "Theo thỏa thuận của các bên."
+    },
+    {
+      "clause_number": "4",
+      "content": "Trường hợp khác theo quy định của luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "bất động sản",
+    "quyền khác đối với tài sản",
+    "quyền sở hữu",
+    "quyền đối với bất động sản liền kề",
+    "sử dụng",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f56686bead53f03ff37d97ed3244f2b3dfbc013fbca67b4fb438f669be0963e8"
+}

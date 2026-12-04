@@ -1,0 +1,61 @@
+{
+  "id": "91-2015-QH13-dieu-60",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "60",
+  "article_title": "Thay đổi người giám hộ",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 4",
+  "section_title": "Giám Hộ",
+  "content": "1. Người giám hộ được thay đổi trong trường hợp sau đây:\na) Người giám hộ không còn đủ các điều kiện quy định tại Điều 49, Điều 50 của Bộ luật này;\nb) Người giám hộ là cá nhân chết hoặc bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự, có khó khăn trong nhận thức, làm chủ hành vi, mất năng lực hành vi dân sự, mất tích; pháp nhân làm giám hộ chấm dứt tồn tại;\nc) Người giám hộ vi phạm nghiêm trọng nghĩa vụ giám hộ;\nd) Người giám hộ đề nghị được thay đổi và có người khác nhận làm giám hộ.\n2. Trường hợp thay đổi người giám hộ đương nhiên thì những người được quy định tại Điều 52 và Điều 53 của Bộ luật này là người giám hộ đương nhiên; nếu không có người giám hộ đương nhiên thì việc cử, chỉ định người giám hộ được thực hiện theo quy định tại Điều 54 của Bộ luật này.\n3. Thủ tục thay đổi người giám hộ được thực hiện theo quy định của pháp luật về hộ tịch.",
+  "content_html": "<p>1. Người giám hộ được thay đổi trong trường hợp sau đây:</p><p>a) Người giám hộ không còn đủ các điều kiện quy định tại Điều 49, Điều 50 của Bộ luật này;</p><p>b) Người giám hộ là cá nhân chết hoặc bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự, có khó khăn trong nhận thức, làm chủ hành vi, mất năng lực hành vi dân sự, mất tích; pháp nhân làm giám hộ chấm dứt tồn tại;</p><p>c) Người giám hộ vi phạm nghiêm trọng nghĩa vụ giám hộ;</p><p>d) Người giám hộ đề nghị được thay đổi và có người khác nhận làm giám hộ.</p><p>2. Trường hợp thay đổi người giám hộ đương nhiên thì những người được quy định tại Điều 52 và Điều 53 của Bộ luật này là người giám hộ đương nhiên; nếu không có người giám hộ đương nhiên thì việc cử, chỉ định người giám hộ được thực hiện theo quy định tại Điều 54 của Bộ luật này.</p><p>3. Thủ tục thay đổi người giám hộ được thực hiện theo quy định của pháp luật về hộ tịch.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người giám hộ được thay đổi trong trường hợp sau đây:\na) Người giám hộ không còn đủ các điều kiện quy định tại Điều 49, Điều 50 của Bộ luật này;\nb) Người giám hộ là cá nhân chết hoặc bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự, có khó khăn trong nhận thức, làm chủ hành vi, mất năng lực hành vi dân sự, mất tích; pháp nhân làm giám hộ chấm dứt tồn tại;\nc) Người giám hộ vi phạm nghiêm trọng nghĩa vụ giám hộ;\nd) Người giám hộ đề nghị được thay đổi và có người khác nhận làm giám hộ."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp thay đổi người giám hộ đương nhiên thì những người được quy định tại Điều 52 và Điều 53 của Bộ luật này là người giám hộ đương nhiên; nếu không có người giám hộ đương nhiên thì việc cử, chỉ định người giám hộ được thực hiện theo quy định tại Điều 54 của Bộ luật này."
+    },
+    {
+      "clause_number": "3",
+      "content": "Thủ tục thay đổi người giám hộ được thực hiện theo quy định của pháp luật về hộ tịch."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-49",
+    "91-2015-QH13-dieu-50",
+    "91-2015-QH13-dieu-52",
+    "91-2015-QH13-dieu-53",
+    "91-2015-QH13-dieu-54"
+  ],
+  "tags": [
+    "dan_su",
+    "giam_ho",
+    "nghia_vu_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giám hộ",
+    "mất tích",
+    "nghĩa vụ",
+    "người giám hộ",
+    "năng lực hành vi",
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f4fe4f90ec69345f4a855eb6181c2c0c8683ddf4a8b1ac14ec99ad48245b43f3"
+}

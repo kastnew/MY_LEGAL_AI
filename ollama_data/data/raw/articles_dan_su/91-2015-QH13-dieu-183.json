@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-183",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "183",
+  "article_title": "Chiếm hữu công khai",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xii",
+  "chapter_title": "Chiếm Hữu",
+  "section": null,
+  "section_title": null,
+  "content": "1. Chiếm hữu công khai là việc chiếm hữu được thực hiện một cách minh bạch, không giấu giếm; tài sản đang chiếm hữu được sử dụng theo tính năng, công dụng và được người chiếm hữu bảo quản, giữ gìn như tài sản của chính mình.\n2. Việc chiếm hữu không công khai không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu được quy định tại Điều 184 của Bộ luật này.",
+  "content_html": "<p>1. Chiếm hữu công khai là việc chiếm hữu được thực hiện một cách minh bạch, không giấu giếm; tài sản đang chiếm hữu được sử dụng theo tính năng, công dụng và được người chiếm hữu bảo quản, giữ gìn như tài sản của chính mình.</p><p>2. Việc chiếm hữu không công khai không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu được quy định tại Điều 184 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chiếm hữu công khai là việc chiếm hữu được thực hiện một cách minh bạch, không giấu giếm; tài sản đang chiếm hữu được sử dụng theo tính năng, công dụng và được người chiếm hữu bảo quản, giữ gìn như tài sản của chính mình."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc chiếm hữu không công khai không được coi là căn cứ để suy đoán về tình trạng và quyền của người chiếm hữu được quy định tại Điều 184 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-184"
+  ],
+  "tags": [
+    "chiem_huu",
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "chiếm hữu",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:bf836fa3271d6b27f746d3fa1800c9c5f9876ef7b8e37938edbeb8e8928727ce"
+}

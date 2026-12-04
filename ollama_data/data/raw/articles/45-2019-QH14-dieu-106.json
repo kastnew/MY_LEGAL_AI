@@ -1,0 +1,35 @@
+{
+  "id": "45-2019-QH14-dieu-106",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "106",
+  "article_title": "Giờ làm việc ban đêm",
+  "chapter": "Chương VII",
+  "chapter_title": "Thời giờ làm việc, thời giờ nghỉ ngơi",
+  "section": "Mục 1",
+  "section_title": "Thời giờ làm việc",
+  "content": "Giờ làm việc ban đêm được tính từ 22 giờ đến 06 giờ sáng ngày hôm sau.",
+  "content_html": "<p>Giờ làm việc ban đêm được tính từ 22 giờ đến 06 giờ sáng ngày hôm sau.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Giờ làm việc ban đêm được tính từ 22 giờ đến 06 giờ sáng ngày hôm sau."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:3e7d56d97d4f2e634be85ccb15de24287bc3bc1d21cf1d47c8ea7f806c055ab6"
+}

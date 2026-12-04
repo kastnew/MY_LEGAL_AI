@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-532",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "532",
+  "article_title": "Giao tài sản cho bên vận chuyển",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Bên thuê vận chuyển có nghĩa vụ giao tài sản cho bên vận chuyển đúng thời hạn, địa điểm và đóng gói theo đúng quy cách đã thoả thuận; phải chịu chi phí xếp, dỡ tài sản lên phương tiện vận chuyển, trừ trường hợp có thoả thuận khác.\n2. Trường hợp bên thuê vận chuyển giao tài sản không đúng thời hạn, địa điểm đã thoả thuận thì phải thanh toán chi phí chờ đợi và tiền vận chuyển tài sản đến địa điểm đã thoả thuận trong hợp đồng cho bên vận chuyển.\nTrường hợp bên vận chuyển chậm tiếp nhận tài sản tại địa điểm đã thỏa thuận thì phải chịu chi phí phát sinh do việc chậm tiếp nhận.",
+  "content_html": "<p>1. Bên thuê vận chuyển có nghĩa vụ giao tài sản cho bên vận chuyển đúng thời hạn, địa điểm và đóng gói theo đúng quy cách đã thoả thuận; phải chịu chi phí xếp, dỡ tài sản lên phương tiện vận chuyển, trừ trường hợp có thoả thuận khác.</p><p>2. Trường hợp bên thuê vận chuyển giao tài sản không đúng thời hạn, địa điểm đã thoả thuận thì phải thanh toán chi phí chờ đợi và tiền vận chuyển tài sản đến địa điểm đã thoả thuận trong hợp đồng cho bên vận chuyển.</p><p>Trường hợp bên vận chuyển chậm tiếp nhận tài sản tại địa điểm đã thỏa thuận thì phải chịu chi phí phát sinh do việc chậm tiếp nhận.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên thuê vận chuyển có nghĩa vụ giao tài sản cho bên vận chuyển đúng thời hạn, địa điểm và đóng gói theo đúng quy cách đã thoả thuận; phải chịu chi phí xếp, dỡ tài sản lên phương tiện vận chuyển, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp bên thuê vận chuyển giao tài sản không đúng thời hạn, địa điểm đã thoả thuận thì phải thanh toán chi phí chờ đợi và tiền vận chuyển tài sản đến địa điểm đã thoả thuận trong hợp đồng cho bên vận chuyển.\nTrường hợp bên vận chuyển chậm tiếp nhận tài sản tại địa điểm đã thỏa thuận thì phải chịu chi phí phát sinh do việc chậm tiếp nhận."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:2f2456a94c7dad42b732fd2e3dd6d9aebd4ffe7fcfb40d5d224bc5502944e0d6"
+}

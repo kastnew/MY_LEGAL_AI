@@ -1,0 +1,64 @@
+{
+  "id": "91-2015-QH13-dieu-546",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "546",
+  "article_title": "Nghĩa vụ của bên nhận gia công",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 11",
+  "section_title": "Hợp Đồng Gia Công",
+  "content": "1. Bảo quản nguyên vật liệu do bên đặt gia công cung cấp.\n2. Báo cho bên đặt gia công biết để đổi nguyên vật liệu khác, nếu nguyên vật liệu không bảo đảm chất lượng; từ chối thực hiện gia công, nếu biết hoặc phải biết việc sử dụng nguyên vật liệu có thể tạo ra sản phẩm nguy hại cho xã hội.\n3. Giao sản phẩm cho bên đặt gia công đúng số lượng, chất lượng, phương thức, thời hạn và địa điểm đã thoả thuận.\n4. Giữ bí mật thông tin về quy trình gia công và sản phẩm tạo ra.\n5. Chịu trách nhiệm về chất lượng sản phẩm, trừ trường hợp sản phẩm không bảo đảm chất lượng do nguyên vật liệu mà bên đặt gia công cung cấp hoặc do sự chỉ dẫn không hợp lý của bên đặt gia công.\n6. Hoàn trả nguyên vật liệu còn lại cho bên đặt gia công sau khi hoàn thành hợp đồng.",
+  "content_html": "<p>1. Bảo quản nguyên vật liệu do bên đặt gia công cung cấp.</p><p>2. Báo cho bên đặt gia công biết để đổi nguyên vật liệu khác, nếu nguyên vật liệu không bảo đảm chất lượng; từ chối thực hiện gia công, nếu biết hoặc phải biết việc sử dụng nguyên vật liệu có thể tạo ra sản phẩm nguy hại cho xã hội.</p><p>3. Giao sản phẩm cho bên đặt gia công đúng số lượng, chất lượng, phương thức, thời hạn và địa điểm đã thoả thuận.</p><p>4. Giữ bí mật thông tin về quy trình gia công và sản phẩm tạo ra.</p><p>5. Chịu trách nhiệm về chất lượng sản phẩm, trừ trường hợp sản phẩm không bảo đảm chất lượng do nguyên vật liệu mà bên đặt gia công cung cấp hoặc do sự chỉ dẫn không hợp lý của bên đặt gia công.</p><p>6. Hoàn trả nguyên vật liệu còn lại cho bên đặt gia công sau khi hoàn thành hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bảo quản nguyên vật liệu do bên đặt gia công cung cấp."
+    },
+    {
+      "clause_number": "2",
+      "content": "Báo cho bên đặt gia công biết để đổi nguyên vật liệu khác, nếu nguyên vật liệu không bảo đảm chất lượng; từ chối thực hiện gia công, nếu biết hoặc phải biết việc sử dụng nguyên vật liệu có thể tạo ra sản phẩm nguy hại cho xã hội."
+    },
+    {
+      "clause_number": "3",
+      "content": "Giao sản phẩm cho bên đặt gia công đúng số lượng, chất lượng, phương thức, thời hạn và địa điểm đã thoả thuận."
+    },
+    {
+      "clause_number": "4",
+      "content": "Giữ bí mật thông tin về quy trình gia công và sản phẩm tạo ra."
+    },
+    {
+      "clause_number": "5",
+      "content": "Chịu trách nhiệm về chất lượng sản phẩm, trừ trường hợp sản phẩm không bảo đảm chất lượng do nguyên vật liệu mà bên đặt gia công cung cấp hoặc do sự chỉ dẫn không hợp lý của bên đặt gia công."
+    },
+    {
+      "clause_number": "6",
+      "content": "Hoàn trả nguyên vật liệu còn lại cho bên đặt gia công sau khi hoàn thành hợp đồng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "sử dụng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:9c77dc1cece24e851ce798f4f0b0e6b245bf6f31b6712d3bad29cba192f85202"
+}

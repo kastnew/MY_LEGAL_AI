@@ -1,0 +1,40 @@
+{
+  "id": "91-2015-QH13-dieu-118",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "118",
+  "article_title": "Mục đích của giao dịch dân sự",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Viii",
+  "chapter_title": "Giao Dịch Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "Mục đích của giao dịch dân sự là lợi ích mà chủ thể mong muốn đạt được khi xác lập giao dịch đó.",
+  "content_html": "<p>Mục đích của giao dịch dân sự là lợi ích mà chủ thể mong muốn đạt được khi xác lập giao dịch đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Mục đích của giao dịch dân sự là lợi ích mà chủ thể mong muốn đạt được khi xác lập giao dịch đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su"
+  ],
+  "keywords": [
+    "giao dịch dân sự"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:8f62ba222b3a4c872cff2846d30f6004b7de640573ca62fc4b24d28ebed43fa8"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-377",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "377",
+  "article_title": "Chấm dứt nghĩa vụ do được thay thế bằng nghĩa vụ khác",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "1. Trường hợp các bên thoả thuận thay thế nghĩa vụ ban đầu bằng nghĩa vụ khác thì nghĩa vụ ban đầu chấm dứt.\n2. Nghĩa vụ cũng chấm dứt, nếu bên có quyền đã tiếp nhận tài sản hoặc công việc khác thay thế cho tài sản hoặc công việc đã thoả thuận trước.\n3. Trường hợp nghĩa vụ là nghĩa vụ cấp dưỡng, bồi thường thiệt hại do xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín và các nghĩa vụ khác gắn liền với nhân thân không thể chuyển cho người khác được thì không được thay thế bằng nghĩa vụ khác.",
+  "content_html": "<p>1. Trường hợp các bên thoả thuận thay thế nghĩa vụ ban đầu bằng nghĩa vụ khác thì nghĩa vụ ban đầu chấm dứt.</p><p>2. Nghĩa vụ cũng chấm dứt, nếu bên có quyền đã tiếp nhận tài sản hoặc công việc khác thay thế cho tài sản hoặc công việc đã thoả thuận trước.</p><p>3. Trường hợp nghĩa vụ là nghĩa vụ cấp dưỡng, bồi thường thiệt hại do xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín và các nghĩa vụ khác gắn liền với nhân thân không thể chuyển cho người khác được thì không được thay thế bằng nghĩa vụ khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp các bên thoả thuận thay thế nghĩa vụ ban đầu bằng nghĩa vụ khác thì nghĩa vụ ban đầu chấm dứt."
+    },
+    {
+      "clause_number": "2",
+      "content": "Nghĩa vụ cũng chấm dứt, nếu bên có quyền đã tiếp nhận tài sản hoặc công việc khác thay thế cho tài sản hoặc công việc đã thoả thuận trước."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp nghĩa vụ là nghĩa vụ cấp dưỡng, bồi thường thiệt hại do xâm phạm tính mạng, sức khoẻ, danh dự, nhân phẩm, uy tín và các nghĩa vụ khác gắn liền với nhân thân không thể chuyển cho người khác được thì không được thay thế bằng nghĩa vụ khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_nhan_than",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "danh dự, nhân phẩm",
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:fd3977a6cdc152cfa653380990b1029ced13530348ab1ed720f425f2a8752cb5"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-67",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "67",
+  "article_title": "Quyền của người quản lý tài sản của người vắng mặt tại nơi cư trú",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 5",
+  "section_title": "Thông Báo Tìm Kiếm Người Vắng Mặt Tại Nơi Cư Trú, Tuyên Bố Mất Tích, Tuyên Bố Chết",
+  "content": "1. Quản lý tài sản của người vắng mặt.\n2. Trích một phần tài sản của người vắng mặt để thực hiện nghĩa vụ cấp dưỡng, nghĩa vụ thanh toán nợ đến hạn, nghĩa vụ tài chính khác của người vắng mặt.\n3. Được thanh toán các chi phí cần thiết trong việc quản lý tài sản của người vắng mặt.",
+  "content_html": "<p>1. Quản lý tài sản của người vắng mặt.</p><p>2. Trích một phần tài sản của người vắng mặt để thực hiện nghĩa vụ cấp dưỡng, nghĩa vụ thanh toán nợ đến hạn, nghĩa vụ tài chính khác của người vắng mặt.</p><p>3. Được thanh toán các chi phí cần thiết trong việc quản lý tài sản của người vắng mặt.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quản lý tài sản của người vắng mặt."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trích một phần tài sản của người vắng mặt để thực hiện nghĩa vụ cấp dưỡng, nghĩa vụ thanh toán nợ đến hạn, nghĩa vụ tài chính khác của người vắng mặt."
+    },
+    {
+      "clause_number": "3",
+      "content": "Được thanh toán các chi phí cần thiết trong việc quản lý tài sản của người vắng mặt."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "nơi cư trú",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5af001b408718a67abe61e85a16b4eee43e1ea1f841803775d8b5ea660d1d755"
+}

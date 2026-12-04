@@ -1,0 +1,44 @@
+{
+  "id": "45-2019-QH14-dieu-49",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "49",
+  "article_title": "Hợp đồng lao động vô hiệu",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 3",
+  "section_title": "Chấm dứt hợp đồng lao động",
+  "content": "1. Hợp đồng lao động vô hiệu toàn bộ trong trường hợp sau đây:\na) Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;\nb) Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;\nc) Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm.\n2. Hợp đồng lao động vô hiệu từng phần khi nội dung của phần đó vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại của hợp đồng.",
+  "content_html": "<p>1. Hợp đồng lao động vô hiệu toàn bộ trong trường hợp sau đây:</p><p>a) Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;</p><p>b) Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;</p><p>c) Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm.</p><p>2. Hợp đồng lao động vô hiệu từng phần khi nội dung của phần đó vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại của hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng lao động vô hiệu toàn bộ trong trường hợp sau đây:\na) Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật;\nb) Người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động quy định tại khoản 1 Điều 15 của Bộ luật này;\nc) Công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm."
+    },
+    {
+      "clause_number": "2",
+      "content": "Hợp đồng lao động vô hiệu từng phần khi nội dung của phần đó vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại của hợp đồng."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [
+    "45-2019-QH14-dieu-15"
+  ],
+  "tags": [
+    "hop_dong_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "hợp đồng lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:e3a597b43b2045ba324e0ddeeb4f9e2872436065dd836e63f6a4c17ecfa6844e"
+}

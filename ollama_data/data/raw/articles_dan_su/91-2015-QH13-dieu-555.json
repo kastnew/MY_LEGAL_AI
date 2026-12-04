@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-555",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "555",
+  "article_title": "Nghĩa vụ của bên gửi tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 12",
+  "section_title": "Hợp Đồng Gửi Giữ Tài Sản",
+  "content": "1. Khi giao tài sản phải báo ngay cho bên giữ biết tình trạng tài sản và biện pháp bảo quản thích hợp đối với tài sản gửi giữ; nếu không báo mà tài sản gửi giữ bị tiêu hủy hoặc hư hỏng do không được bảo quản thích hợp thì bên gửi phải tự chịu; nếu gây thiệt hại thì phải bồi thường.\n2. Phải trả đủ tiền công, đúng thời hạn và đúng phương thức đã thoả thuận.",
+  "content_html": "<p>1. Khi giao tài sản phải báo ngay cho bên giữ biết tình trạng tài sản và biện pháp bảo quản thích hợp đối với tài sản gửi giữ; nếu không báo mà tài sản gửi giữ bị tiêu hủy hoặc hư hỏng do không được bảo quản thích hợp thì bên gửi phải tự chịu; nếu gây thiệt hại thì phải bồi thường.</p><p>2. Phải trả đủ tiền công, đúng thời hạn và đúng phương thức đã thoả thuận.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi giao tài sản phải báo ngay cho bên giữ biết tình trạng tài sản và biện pháp bảo quản thích hợp đối với tài sản gửi giữ; nếu không báo mà tài sản gửi giữ bị tiêu hủy hoặc hư hỏng do không được bảo quản thích hợp thì bên gửi phải tự chịu; nếu gây thiệt hại thì phải bồi thường."
+    },
+    {
+      "clause_number": "2",
+      "content": "Phải trả đủ tiền công, đúng thời hạn và đúng phương thức đã thoả thuận."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:56adbc4e431db7628b2105763bbfb936f8252a08675c8c8c1ed80d966b32640c"
+}

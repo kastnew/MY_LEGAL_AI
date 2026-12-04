@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-562",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "562",
+  "article_title": "Hợp đồng uỷ quyền",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 13",
+  "section_title": "Hợp Đồng Ủy Quyền",
+  "content": "Hợp đồng uỷ quyền là sự thỏa thuận giữa các bên, theo đó bên được uỷ quyền có nghĩa vụ thực hiện công việc nhân danh bên uỷ quyền, bên uỷ quyền chỉ phải trả thù lao nếu có thoả thuận hoặc pháp luật có quy định.",
+  "content_html": "<p>Hợp đồng uỷ quyền là sự thỏa thuận giữa các bên, theo đó bên được uỷ quyền có nghĩa vụ thực hiện công việc nhân danh bên uỷ quyền, bên uỷ quyền chỉ phải trả thù lao nếu có thoả thuận hoặc pháp luật có quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng uỷ quyền là sự thỏa thuận giữa các bên, theo đó bên được uỷ quyền có nghĩa vụ thực hiện công việc nhân danh bên uỷ quyền, bên uỷ quyền chỉ phải trả thù lao nếu có thoả thuận hoặc pháp luật có quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:6564ae1727ff6dcea9b404d530cb55cae6caaf10d3ce9567390b93b8e3e6d5d9"
+}

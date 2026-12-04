@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-518",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "518",
+  "article_title": "Quyền của bên cung ứng dịch vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 9",
+  "section_title": "Hợp Đồng Dịch Vụ",
+  "content": "1. Yêu cầu bên sử dụng dịch vụ cung cấp thông tin, tài liệu và phương tiện để thực hiện công việc.\n2. Được thay đổi điều kiện dịch vụ vì lợi ích của bên sử dụng dịch vụ mà không nhất thiết phải chờ ý kiến của bên sử dụng dịch vụ, nếu việc chờ ý kiến sẽ gây thiệt hại cho bên sử dụng dịch vụ, nhưng phải báo ngay cho bên sử dụng dịch vụ.\n3. Yêu cầu bên sử dụng dịch vụ trả tiền dịch vụ.",
+  "content_html": "<p>1. Yêu cầu bên sử dụng dịch vụ cung cấp thông tin, tài liệu và phương tiện để thực hiện công việc.</p><p>2. Được thay đổi điều kiện dịch vụ vì lợi ích của bên sử dụng dịch vụ mà không nhất thiết phải chờ ý kiến của bên sử dụng dịch vụ, nếu việc chờ ý kiến sẽ gây thiệt hại cho bên sử dụng dịch vụ, nhưng phải báo ngay cho bên sử dụng dịch vụ.</p><p>3. Yêu cầu bên sử dụng dịch vụ trả tiền dịch vụ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bên sử dụng dịch vụ cung cấp thông tin, tài liệu và phương tiện để thực hiện công việc."
+    },
+    {
+      "clause_number": "2",
+      "content": "Được thay đổi điều kiện dịch vụ vì lợi ích của bên sử dụng dịch vụ mà không nhất thiết phải chờ ý kiến của bên sử dụng dịch vụ, nếu việc chờ ý kiến sẽ gây thiệt hại cho bên sử dụng dịch vụ, nhưng phải báo ngay cho bên sử dụng dịch vụ."
+    },
+    {
+      "clause_number": "3",
+      "content": "Yêu cầu bên sử dụng dịch vụ trả tiền dịch vụ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "sử dụng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:19c597334f69b17495397ae208934a7b727a4a9325e38f92ad739a239fbc4971"
+}

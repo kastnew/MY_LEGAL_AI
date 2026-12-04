@@ -1,0 +1,73 @@
+{
+  "id": "91-2015-QH13-dieu-237",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "237",
+  "article_title": "Căn cứ chấm dứt quyền sở hữu",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiii",
+  "chapter_title": "Quyền Sở Hữu",
+  "section": "Mục 3",
+  "section_title": "Xác Lập, Chấm Dứt Quyền Sở Hữu",
+  "content": "Quyền sở hữu chấm dứt trong trường hợp sau đây:\n1. Chủ sở hữu chuyển quyền sở hữu của mình cho người khác;\n2. Chủ sở hữu từ bỏ quyền sở hữu của mình;\n3. Tài sản đã được tiêu dùng hoặc bị tiêu huỷ;\n4. Tài sản bị xử lý để thực hiện nghĩa vụ của chủ sở hữu;\n5. Tài sản bị trưng mua;\n6. Tài sản bị tịch thu;\n7. Tài sản đã được xác lập quyền sở hữu cho người khác theo quy định của Bộ luật này;\n8. Trường hợp khác do luật quy định.",
+  "content_html": "<p>Quyền sở hữu chấm dứt trong trường hợp sau đây:</p><p>1. Chủ sở hữu chuyển quyền sở hữu của mình cho người khác;</p><p>2. Chủ sở hữu từ bỏ quyền sở hữu của mình;</p><p>3. Tài sản đã được tiêu dùng hoặc bị tiêu huỷ;</p><p>4. Tài sản bị xử lý để thực hiện nghĩa vụ của chủ sở hữu;</p><p>5. Tài sản bị trưng mua;</p><p>6. Tài sản bị tịch thu;</p><p>7. Tài sản đã được xác lập quyền sở hữu cho người khác theo quy định của Bộ luật này;</p><p>8. Trường hợp khác do luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chủ sở hữu chuyển quyền sở hữu của mình cho người khác;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Chủ sở hữu từ bỏ quyền sở hữu của mình;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Tài sản đã được tiêu dùng hoặc bị tiêu huỷ;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Tài sản bị xử lý để thực hiện nghĩa vụ của chủ sở hữu;"
+    },
+    {
+      "clause_number": "5",
+      "content": "Tài sản bị trưng mua;"
+    },
+    {
+      "clause_number": "6",
+      "content": "Tài sản bị tịch thu;"
+    },
+    {
+      "clause_number": "7",
+      "content": "Tài sản đã được xác lập quyền sở hữu cho người khác theo quy định của Bộ luật này;"
+    },
+    {
+      "clause_number": "8",
+      "content": "Trường hợp khác do luật quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "quyền sở hữu",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:016842559d1b511d7a8da3ac7a2471a51b043c4c36148ed881fa3096c1e767a2"
+}

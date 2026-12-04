@@ -1,0 +1,60 @@
+{
+  "id": "91-2015-QH13-dieu-578",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "578",
+  "article_title": "Chấm dứt thực hiện công việc không có ủy quyền",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xviii",
+  "chapter_title": "Thực Hiện Công Việc Không Có Uỷ Quyền",
+  "section": null,
+  "section_title": null,
+  "content": "Việc thực hiện công việc không có ủy quyền chấm dứt trong trường hợp sau đây:\n1. Theo yêu cầu của người có công việc được thực hiện.\n2. Người có công việc được thực hiện, người thừa kế hoặc người đại diện của người có công việc được thực hiện tiếp nhận công việc.\n3. Người thực hiện công việc không có ủy quyền không thể tiếp tục thực hiện công việc theo quy định tại khoản 5 Điều 575 của Bộ luật này.\n4. Người thực hiện công việc không có ủy quyền chết, nếu là cá nhân hoặc chấm dứt tồn tại, nếu là pháp nhân.",
+  "content_html": "<p>Việc thực hiện công việc không có ủy quyền chấm dứt trong trường hợp sau đây:</p><p>1. Theo yêu cầu của người có công việc được thực hiện.</p><p>2. Người có công việc được thực hiện, người thừa kế hoặc người đại diện của người có công việc được thực hiện tiếp nhận công việc.</p><p>3. Người thực hiện công việc không có ủy quyền không thể tiếp tục thực hiện công việc theo quy định tại khoản 5 Điều 575 của Bộ luật này.</p><p>4. Người thực hiện công việc không có ủy quyền chết, nếu là cá nhân hoặc chấm dứt tồn tại, nếu là pháp nhân.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Theo yêu cầu của người có công việc được thực hiện."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người có công việc được thực hiện, người thừa kế hoặc người đại diện của người có công việc được thực hiện tiếp nhận công việc."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người thực hiện công việc không có ủy quyền không thể tiếp tục thực hiện công việc theo quy định tại khoản 5 Điều 575 của Bộ luật này."
+    },
+    {
+      "clause_number": "4",
+      "content": "Người thực hiện công việc không có ủy quyền chết, nếu là cá nhân hoặc chấm dứt tồn tại, nếu là pháp nhân."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-575"
+  ],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "hop_dong_uy_quyen",
+    "phap_nhan",
+    "thua_ke"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "thừa kế",
+    "thực hiện công việc không có ủy quyền",
+    "đại diện"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:56e1ec06cc57d66d4c417eb82b1b91a59a02747adfb3346fd9770b872e89789b"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-352",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "352",
+  "article_title": "Trách nhiệm tiếp tục thực hiện nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "Khi bên có nghĩa vụ thực hiện không đúng nghĩa vụ của mình thì bên có quyền được yêu cầu bên có nghĩa vụ tiếp tục thực hiện nghĩa vụ.",
+  "content_html": "<p>Khi bên có nghĩa vụ thực hiện không đúng nghĩa vụ của mình thì bên có quyền được yêu cầu bên có nghĩa vụ tiếp tục thực hiện nghĩa vụ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi bên có nghĩa vụ thực hiện không đúng nghĩa vụ của mình thì bên có quyền được yêu cầu bên có nghĩa vụ tiếp tục thực hiện nghĩa vụ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f7deff7beb7d38dd08119d2b819bdef261539bbd410ff25486245a72083508d6"
+}

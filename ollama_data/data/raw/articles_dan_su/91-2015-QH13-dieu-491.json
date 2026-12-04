@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-491",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "491",
+  "article_title": "Hưởng hoa lợi, chịu thiệt hại về gia súc thuê khoán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "Trong thời hạn thuê khoán gia súc, bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại về gia súc thuê khoán do sự kiện bất khả kháng, trừ trường hợp có thoả thuận khác.",
+  "content_html": "<p>Trong thời hạn thuê khoán gia súc, bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại về gia súc thuê khoán do sự kiện bất khả kháng, trừ trường hợp có thoả thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trong thời hạn thuê khoán gia súc, bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại về gia súc thuê khoán do sự kiện bất khả kháng, trừ trường hợp có thoả thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d9337a37bf7e37646f278be5d314e4fb4c08f0909521d78db9afabae21372882"
+}

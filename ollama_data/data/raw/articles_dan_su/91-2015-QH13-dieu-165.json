@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-165",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "165",
+  "article_title": "Chiếm hữu có căn cứ pháp luật",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xi",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Bảo Vệ Quyền Sở Hữu, Quyền Khác Đối Với Tài Sản",
+  "content": "1. Chiếm hữu có căn cứ pháp luật là việc chiếm hữu tài sản trong trường hợp sau đây:\na) Chủ sở hữu chiếm hữu tài sản;\nb) Người được chủ sở hữu ủy quyền quản lý tài sản;\nc) Người được chuyển giao quyền chiếm hữu thông qua giao dịch dân sự phù hợp với quy định của pháp luật;\nd) Người phát hiện và giữ tài sản vô chủ, tài sản không xác định được ai là chủ sở hữu, tài sản bị đánh rơi, bị bỏ quên, bị chôn, giấu, bị vùi lấp, chìm đắm phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;\nđ) Người phát hiện và giữ gia súc, gia cầm, vật nuôi dưới nước bị thất lạc phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;\ne) Trường hợp khác do pháp luật quy định.\n2. Việc chiếm hữu tài sản không phù hợp với quy định tại khoản 1 Điều này là chiếm hữu không có căn cứ pháp luật.",
+  "content_html": "<p>1. Chiếm hữu có căn cứ pháp luật là việc chiếm hữu tài sản trong trường hợp sau đây:</p><p>a) Chủ sở hữu chiếm hữu tài sản;</p><p>b) Người được chủ sở hữu ủy quyền quản lý tài sản;</p><p>c) Người được chuyển giao quyền chiếm hữu thông qua giao dịch dân sự phù hợp với quy định của pháp luật;</p><p>d) Người phát hiện và giữ tài sản vô chủ, tài sản không xác định được ai là chủ sở hữu, tài sản bị đánh rơi, bị bỏ quên, bị chôn, giấu, bị vùi lấp, chìm đắm phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;</p><p>đ) Người phát hiện và giữ gia súc, gia cầm, vật nuôi dưới nước bị thất lạc phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;</p><p>e) Trường hợp khác do pháp luật quy định.</p><p>2. Việc chiếm hữu tài sản không phù hợp với quy định tại khoản 1 Điều này là chiếm hữu không có căn cứ pháp luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chiếm hữu có căn cứ pháp luật là việc chiếm hữu tài sản trong trường hợp sau đây:\na) Chủ sở hữu chiếm hữu tài sản;\nb) Người được chủ sở hữu ủy quyền quản lý tài sản;\nc) Người được chuyển giao quyền chiếm hữu thông qua giao dịch dân sự phù hợp với quy định của pháp luật;\nd) Người phát hiện và giữ tài sản vô chủ, tài sản không xác định được ai là chủ sở hữu, tài sản bị đánh rơi, bị bỏ quên, bị chôn, giấu, bị vùi lấp, chìm đắm phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;\nđ) Người phát hiện và giữ gia súc, gia cầm, vật nuôi dưới nước bị thất lạc phù hợp với điều kiện theo quy định của Bộ luật này, quy định khác của pháp luật có liên quan;\ne) Trường hợp khác do pháp luật quy định."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc chiếm hữu tài sản không phù hợp với quy định tại khoản 1 Điều này là chiếm hữu không có căn cứ pháp luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "chiem_huu",
+    "dan_su",
+    "giao_dich_dan_su",
+    "hop_dong_uy_quyen",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "chiếm hữu",
+    "giao dịch dân sự",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:592224bd7ada457d9b08bf6ebee83a2d96ba78c7f55cf6237f248045679c65e6"
+}

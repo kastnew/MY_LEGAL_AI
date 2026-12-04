@@ -1,0 +1,61 @@
+{
+  "id": "91-2015-QH13-dieu-312",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "312",
+  "article_title": "Quyền của bên cầm cố",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Yêu cầu bên nhận cầm cố chấm dứt việc sử dụng tài sản cầm cố trong trường hợp quy định tại khoản 3 Điều 314 của Bộ luật này nếu do sử dụng mà tài sản cầm cố có nguy cơ bị mất giá trị hoặc giảm sút giá trị.\n2. Yêu cầu bên nhận cầm cố trả lại tài sản cầm cố và giấy tờ liên quan, nếu có khi nghĩa vụ được bảo đảm bằng cầm cố chấm dứt.\n3. Yêu cầu bên nhận cầm cố bồi thường thiệt hại xảy ra đối với tài sản cầm cố.\n4. Được bán, thay thế, trao đổi, tặng cho tài sản cầm cố nếu được bên nhận cầm cố đồng ý hoặc theo quy định của luật.",
+  "content_html": "<p>1. Yêu cầu bên nhận cầm cố chấm dứt việc sử dụng tài sản cầm cố trong trường hợp quy định tại khoản 3 Điều 314 của Bộ luật này nếu do sử dụng mà tài sản cầm cố có nguy cơ bị mất giá trị hoặc giảm sút giá trị.</p><p>2. Yêu cầu bên nhận cầm cố trả lại tài sản cầm cố và giấy tờ liên quan, nếu có khi nghĩa vụ được bảo đảm bằng cầm cố chấm dứt.</p><p>3. Yêu cầu bên nhận cầm cố bồi thường thiệt hại xảy ra đối với tài sản cầm cố.</p><p>4. Được bán, thay thế, trao đổi, tặng cho tài sản cầm cố nếu được bên nhận cầm cố đồng ý hoặc theo quy định của luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bên nhận cầm cố chấm dứt việc sử dụng tài sản cầm cố trong trường hợp quy định tại khoản 3 Điều 314 của Bộ luật này nếu do sử dụng mà tài sản cầm cố có nguy cơ bị mất giá trị hoặc giảm sút giá trị."
+    },
+    {
+      "clause_number": "2",
+      "content": "Yêu cầu bên nhận cầm cố trả lại tài sản cầm cố và giấy tờ liên quan, nếu có khi nghĩa vụ được bảo đảm bằng cầm cố chấm dứt."
+    },
+    {
+      "clause_number": "3",
+      "content": "Yêu cầu bên nhận cầm cố bồi thường thiệt hại xảy ra đối với tài sản cầm cố."
+    },
+    {
+      "clause_number": "4",
+      "content": "Được bán, thay thế, trao đổi, tặng cho tài sản cầm cố nếu được bên nhận cầm cố đồng ý hoặc theo quy định của luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-314"
+  ],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "cam_co",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "cầm cố",
+    "nghĩa vụ",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:a649ba5d31026aec29f3fbf08cbb752ff5acdab9ee10105cb77cd7479d9cd4c1"
+}

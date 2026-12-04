@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-522",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "522",
+  "article_title": "Hợp đồng vận chuyển hành khách",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "Hợp đồng vận chuyển hành khách là sự thỏa thuận giữa các bên, theo đó bên vận chuyển chuyên chở hành khách, hành lý đến địa điểm đã định theo thoả thuận, hành khách phải thanh toán cước phí vận chuyển.",
+  "content_html": "<p>Hợp đồng vận chuyển hành khách là sự thỏa thuận giữa các bên, theo đó bên vận chuyển chuyên chở hành khách, hành lý đến địa điểm đã định theo thoả thuận, hành khách phải thanh toán cước phí vận chuyển.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng vận chuyển hành khách là sự thỏa thuận giữa các bên, theo đó bên vận chuyển chuyên chở hành khách, hành lý đến địa điểm đã định theo thoả thuận, hành khách phải thanh toán cước phí vận chuyển."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "hợp đồng vận chuyển"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:9fbf15fc0bcb93c179168c0f78decd26c1f87b46fd69efdc47dfbea25837c165"
+}

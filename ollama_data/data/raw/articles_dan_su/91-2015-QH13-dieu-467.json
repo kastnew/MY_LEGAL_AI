@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-467",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "467",
+  "article_title": "Sử dụng tài sản vay",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 4",
+  "section_title": "Hợp Đồng Vay Tài Sản",
+  "content": "Các bên có thể thoả thuận về việc tài sản vay phải được sử dụng đúng mục đích vay. Bên cho vay có quyền kiểm tra việc sử dụng tài sản và có quyền đòi lại tài sản vay trước thời hạn nếu đã nhắc nhở mà bên vay vẫn sử dụng tài sản trái mục đích.",
+  "content_html": "<p>Các bên có thể thoả thuận về việc tài sản vay phải được sử dụng đúng mục đích vay. Bên cho vay có quyền kiểm tra việc sử dụng tài sản và có quyền đòi lại tài sản vay trước thời hạn nếu đã nhắc nhở mà bên vay vẫn sử dụng tài sản trái mục đích.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Các bên có thể thoả thuận về việc tài sản vay phải được sử dụng đúng mục đích vay. Bên cho vay có quyền kiểm tra việc sử dụng tài sản và có quyền đòi lại tài sản vay trước thời hạn nếu đã nhắc nhở mà bên vay vẫn sử dụng tài sản trái mục đích."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_vay",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "sử dụng",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:129399c520cf3ebc11d2909a8a95a967ad848ace8c45d5fb8e3d0d750a0e61d3"
+}

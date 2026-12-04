@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-605",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "605",
+  "article_title": "Bồi thường thiệt hại do nhà cửa, công trình xây dựng khác gây ra",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xx",
+  "chapter_title": "Trách Nhiệm Bồi Thường Thiệt Hại Ngoài Hợp Đồng",
+  "section": "Mục 3",
+  "section_title": "Bồi Thường Thiệt Hại Trong Một Số Trường Hợp Cụ Thể",
+  "content": "Chủ sở hữu, người chiếm hữu, người được giao quản lý, sử dụng nhà cửa, công trình xây dựng khác phải bồi thường thiệt hại do nhà cửa, công trình xây dựng khác đó gây thiệt hại cho người khác.\nKhi người thi công có lỗi trong việc để nhà cửa, công trình xây dựng khác gây thiệt hại thì phải liên đới bồi thường.",
+  "content_html": "<p>Chủ sở hữu, người chiếm hữu, người được giao quản lý, sử dụng nhà cửa, công trình xây dựng khác phải bồi thường thiệt hại do nhà cửa, công trình xây dựng khác đó gây thiệt hại cho người khác.</p><p>Khi người thi công có lỗi trong việc để nhà cửa, công trình xây dựng khác gây thiệt hại thì phải liên đới bồi thường.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chủ sở hữu, người chiếm hữu, người được giao quản lý, sử dụng nhà cửa, công trình xây dựng khác phải bồi thường thiệt hại do nhà cửa, công trình xây dựng khác đó gây thiệt hại cho người khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Khi người thi công có lỗi trong việc để nhà cửa, công trình xây dựng khác gây thiệt hại thì phải liên đới bồi thường."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "chiem_huu",
+    "dan_su",
+    "hop_dong_dan_su",
+    "quyen_so_huu"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "bồi thường thiệt hại ngoài hợp đồng",
+    "chiếm hữu",
+    "hợp đồng",
+    "sử dụng",
+    "trách nhiệm bồi thường"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:a70ed5b86487f21ef3d7dfe0fb144ddf1ea6628efe315c826af0fcbd199c390e"
+}

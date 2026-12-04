@@ -1,0 +1,58 @@
+{
+  "id": "91-2015-QH13-dieu-141",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "141",
+  "article_title": "Phạm vi đại diện",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Ix",
+  "chapter_title": "Đại Diện",
+  "section": null,
+  "section_title": null,
+  "content": "1. Người đại diện chỉ được xác lập, thực hiện giao dịch dân sự trong phạm vi đại diện theo căn cứ sau đây:\na) Quyết định của cơ quan có thẩm quyền;\nb) Điều lệ của pháp nhân;\nc) Nội dung ủy quyền;\nd) Quy định khác của pháp luật.\n2. Trường hợp không xác định được cụ thể phạm vi đại diện theo quy định tại khoản 1 Điều này thì người đại diện theo pháp luật có quyền xác lập, thực hiện mọi giao dịch dân sự vì lợi ích của người được đại diện, trừ trường hợp pháp luật có quy định khác.\n3. Một cá nhân, pháp nhân có thể đại diện cho nhiều cá nhân hoặc pháp nhân khác nhau nhưng không được nhân danh người được đại diện để xác lập, thực hiện giao dịch dân sự với chính mình hoặc với bên thứ ba mà mình cũng là người đại diện của người đó, trừ trường hợp pháp luật có quy định khác.\n4. Người đại diện phải thông báo cho bên giao dịch biết về phạm vi đại diện của mình.",
+  "content_html": "<p>1. Người đại diện chỉ được xác lập, thực hiện giao dịch dân sự trong phạm vi đại diện theo căn cứ sau đây:</p><p>a) Quyết định của cơ quan có thẩm quyền;</p><p>b) Điều lệ của pháp nhân;</p><p>c) Nội dung ủy quyền;</p><p>d) Quy định khác của pháp luật.</p><p>2. Trường hợp không xác định được cụ thể phạm vi đại diện theo quy định tại khoản 1 Điều này thì người đại diện theo pháp luật có quyền xác lập, thực hiện mọi giao dịch dân sự vì lợi ích của người được đại diện, trừ trường hợp pháp luật có quy định khác.</p><p>3. Một cá nhân, pháp nhân có thể đại diện cho nhiều cá nhân hoặc pháp nhân khác nhau nhưng không được nhân danh người được đại diện để xác lập, thực hiện giao dịch dân sự với chính mình hoặc với bên thứ ba mà mình cũng là người đại diện của người đó, trừ trường hợp pháp luật có quy định khác.</p><p>4. Người đại diện phải thông báo cho bên giao dịch biết về phạm vi đại diện của mình.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người đại diện chỉ được xác lập, thực hiện giao dịch dân sự trong phạm vi đại diện theo căn cứ sau đây:\na) Quyết định của cơ quan có thẩm quyền;\nb) Điều lệ của pháp nhân;\nc) Nội dung ủy quyền;\nd) Quy định khác của pháp luật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp không xác định được cụ thể phạm vi đại diện theo quy định tại khoản 1 Điều này thì người đại diện theo pháp luật có quyền xác lập, thực hiện mọi giao dịch dân sự vì lợi ích của người được đại diện, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Một cá nhân, pháp nhân có thể đại diện cho nhiều cá nhân hoặc pháp nhân khác nhau nhưng không được nhân danh người được đại diện để xác lập, thực hiện giao dịch dân sự với chính mình hoặc với bên thứ ba mà mình cũng là người đại diện của người đó, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "4",
+      "content": "Người đại diện phải thông báo cho bên giao dịch biết về phạm vi đại diện của mình."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "giao_dich_dan_su",
+    "hop_dong_uy_quyen",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "pháp nhân",
+    "đại diện",
+    "đại diện theo pháp luật"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5e96a8c0b8ef845ba59cb1fe0a469ddaf7607e37d07e0ed1c166390884aacb3c"
+}

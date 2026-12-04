@@ -1,0 +1,44 @@
+{
+  "id": "45-2019-QH14-dieu-191",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "191",
+  "article_title": "Thẩm quyền giải quyết tranh chấp lao động tập thể về quyền",
+  "chapter": "Chương XIV",
+  "chapter_title": "Giải quyết tranh chấp lao động",
+  "section": "Mục 3",
+  "section_title": "Thẩm quyền và trình tự giải quyết tranh chấp lao động tập thể về quyền",
+  "content": "1. Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động tập thể về quyền bao gồm:\na) Hòa giải viên lao động;\nb) Hội đồng trọng tài lao động;\nc) Tòa án nhân dân.\n2. Tranh chấp lao động tập thể về quyền phải được giải quyết thông qua thủ tục hòa giải của hòa giải viên lao động trước khi yêu cầu Hội đồng trọng tài lao động hoặc Tòa án giải quyết.",
+  "content_html": "<p>1. Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động tập thể về quyền bao gồm:</p><p>a) Hòa giải viên lao động;</p><p>b) Hội đồng trọng tài lao động;</p><p>c) Tòa án nhân dân.</p><p>2. Tranh chấp lao động tập thể về quyền phải được giải quyết thông qua thủ tục hòa giải của hòa giải viên lao động trước khi yêu cầu Hội đồng trọng tài lao động hoặc Tòa án giải quyết.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động tập thể về quyền bao gồm:\na) Hòa giải viên lao động;\nb) Hội đồng trọng tài lao động;\nc) Tòa án nhân dân."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tranh chấp lao động tập thể về quyền phải được giải quyết thông qua thủ tục hòa giải của hòa giải viên lao động trước khi yêu cầu Hội đồng trọng tài lao động hoặc Tòa án giải quyết."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong",
+    "tranh_chap_lao_dong"
+  ],
+  "keywords": [
+    "hòa giải viên lao động",
+    "hội đồng trọng tài lao động",
+    "tranh chấp lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:998438a8600b3c671996b3728f5021cd70f2a05508547cbbad80a9abd89be68e"
+}

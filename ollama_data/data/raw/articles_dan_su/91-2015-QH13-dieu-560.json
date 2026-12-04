@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-560",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "560",
+  "article_title": "Chậm giao, chậm nhận tài sản gửi giữ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 12",
+  "section_title": "Hợp Đồng Gửi Giữ Tài Sản",
+  "content": "Trường hợp bên giữ chậm giao tài sản thì không được yêu cầu bên gửi trả tiền công và thanh toán các chi phí về bảo quản, kể từ thời điểm chậm giao và phải chịu rủi ro đối với tài sản trong thời gian chậm giao tài sản. Trường hợp bên gửi chậm nhận tài sản thì phải thanh toán các chi phí về bảo quản và tiền công cho bên nhận giữ tài sản trong thời gian chậm nhận.",
+  "content_html": "<p>Trường hợp bên giữ chậm giao tài sản thì không được yêu cầu bên gửi trả tiền công và thanh toán các chi phí về bảo quản, kể từ thời điểm chậm giao và phải chịu rủi ro đối với tài sản trong thời gian chậm giao tài sản. Trường hợp bên gửi chậm nhận tài sản thì phải thanh toán các chi phí về bảo quản và tiền công cho bên nhận giữ tài sản trong thời gian chậm nhận.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên giữ chậm giao tài sản thì không được yêu cầu bên gửi trả tiền công và thanh toán các chi phí về bảo quản, kể từ thời điểm chậm giao và phải chịu rủi ro đối với tài sản trong thời gian chậm giao tài sản. Trường hợp bên gửi chậm nhận tài sản thì phải thanh toán các chi phí về bảo quản và tiền công cho bên nhận giữ tài sản trong thời gian chậm nhận."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b3070be74e1792b487e70c77cb8d97b10b02771ef893d1b764aa7b0dccc8e757"
+}

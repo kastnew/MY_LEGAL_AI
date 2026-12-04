@@ -1,0 +1,35 @@
+{
+  "id": "45-2019-QH14-dieu-218",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "218",
+  "article_title": "Miễn, giảm thủ tục đối với trường hợp sử dụng dưới 10 lao động",
+  "chapter": "Chương XVII",
+  "chapter_title": "Điều khoản thi hành",
+  "section": null,
+  "section_title": null,
+  "content": "Người sử dụng lao động sử dụng dưới 10 người lao động thực hiện quy định của Bộ luật này nhưng được miễn, giảm một số thủ tục theo quy định của Chính phủ.",
+  "content_html": "<p>Người sử dụng lao động sử dụng dưới 10 người lao động thực hiện quy định của Bộ luật này nhưng được miễn, giảm một số thủ tục theo quy định của Chính phủ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người sử dụng lao động sử dụng dưới 10 người lao động thực hiện quy định của Bộ luật này nhưng được miễn, giảm một số thủ tục theo quy định của Chính phủ."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:9d648c870d5dacfd36045ef78447a9fae5fe97aad15e82a42b2c73cc6df6fb35"
+}

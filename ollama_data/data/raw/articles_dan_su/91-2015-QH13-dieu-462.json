@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-462",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "462",
+  "article_title": "Tặng cho tài sản có điều kiện",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 3",
+  "section_title": "Hợp Đồng Tặng Cho Tài Sản",
+  "content": "1. Bên tặng cho có thể yêu cầu bên được tặng cho thực hiện một hoặc nhiều nghĩa vụ trước hoặc sau khi tặng cho. Điều kiện tặng cho không được vi phạm điều cấm của luật, không trái đạo đức xã hội.\n2. Trường hợp phải thực hiện nghĩa vụ trước khi tặng cho, nếu bên được tặng cho đã hoàn thành nghĩa vụ mà bên tặng cho không giao tài sản thì bên tặng cho phải thanh toán nghĩa vụ mà bên được tặng cho đã thực hiện.\n3. Trường hợp phải thực hiện nghĩa vụ sau khi tặng cho mà bên được tặng cho không thực hiện thì bên tặng cho có quyền đòi lại tài sản và yêu cầu bồi thường thiệt hại.",
+  "content_html": "<p>1. Bên tặng cho có thể yêu cầu bên được tặng cho thực hiện một hoặc nhiều nghĩa vụ trước hoặc sau khi tặng cho. Điều kiện tặng cho không được vi phạm điều cấm của luật, không trái đạo đức xã hội.</p><p>2. Trường hợp phải thực hiện nghĩa vụ trước khi tặng cho, nếu bên được tặng cho đã hoàn thành nghĩa vụ mà bên tặng cho không giao tài sản thì bên tặng cho phải thanh toán nghĩa vụ mà bên được tặng cho đã thực hiện.</p><p>3. Trường hợp phải thực hiện nghĩa vụ sau khi tặng cho mà bên được tặng cho không thực hiện thì bên tặng cho có quyền đòi lại tài sản và yêu cầu bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên tặng cho có thể yêu cầu bên được tặng cho thực hiện một hoặc nhiều nghĩa vụ trước hoặc sau khi tặng cho. Điều kiện tặng cho không được vi phạm điều cấm của luật, không trái đạo đức xã hội."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp phải thực hiện nghĩa vụ trước khi tặng cho, nếu bên được tặng cho đã hoàn thành nghĩa vụ mà bên tặng cho không giao tài sản thì bên tặng cho phải thanh toán nghĩa vụ mà bên được tặng cho đã thực hiện."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp phải thực hiện nghĩa vụ sau khi tặng cho mà bên được tặng cho không thực hiện thì bên tặng cho có quyền đòi lại tài sản và yêu cầu bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1b0f83280e4fd93d988a55e4c3ea9bc244a44fd34dc9c0cd7289cafe31bf84f1"
+}

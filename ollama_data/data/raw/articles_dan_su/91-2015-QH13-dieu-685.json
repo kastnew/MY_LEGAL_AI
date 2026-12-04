@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-685",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "685",
+  "article_title": "Nghĩa vụ hoàn trả do chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ pháp luật",
+  "part": "Phần Thứ Năm",
+  "part_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Dân Sự Có Yếu Tố Nước Ngoài",
+  "chapter": "Chương Xxvii",
+  "chapter_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Tài Sản, Quan Hệ Nhân Thân",
+  "section": null,
+  "section_title": null,
+  "content": "Nghĩa vụ hoàn trả do chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ pháp luật được xác định theo pháp luật của nước nơi thực hiện việc chiếm hữu, sử dụng tài sản hoặc nơi phát sinh lợi ích được hưởng mà không có căn cứ pháp luật.",
+  "content_html": "<p>Nghĩa vụ hoàn trả do chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ pháp luật được xác định theo pháp luật của nước nơi thực hiện việc chiếm hữu, sử dụng tài sản hoặc nơi phát sinh lợi ích được hưởng mà không có căn cứ pháp luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ hoàn trả do chiếm hữu, sử dụng, được lợi về tài sản không có căn cứ pháp luật được xác định theo pháp luật của nước nơi thực hiện việc chiếm hữu, sử dụng tài sản hoặc nơi phát sinh lợi ích được hưởng mà không có căn cứ pháp luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "chiem_huu",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_nhan_than",
+    "tai_san"
+  ],
+  "keywords": [
+    "chiếm hữu",
+    "nghĩa vụ",
+    "sử dụng",
+    "tài sản",
+    "được lợi về tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:647fb0a3545d760fe7c6a639dcfb4880f07a17768e97a1f695efcb286c8ad9f5"
+}

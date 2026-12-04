@@ -1,0 +1,38 @@
+{
+  "id": "45-2019-QH14-dieu-132",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "132",
+  "article_title": "Tuân thủ pháp luật về an toàn, vệ sinh lao động",
+  "chapter": "Chương IX",
+  "chapter_title": "An toàn, vệ sinh lao động",
+  "section": null,
+  "section_title": null,
+  "content": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động.",
+  "content_html": "<p>Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người sử dụng lao động, người lao động và cơ quan, tổ chức, cá nhân có liên quan đến lao động, sản xuất, kinh doanh phải thực hiện quy định của pháp luật về an toàn, vệ sinh lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "an_toan_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "vệ sinh lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:b6a6983c0cfa65d8e9c2f7528ff84335eeee4670d4fc4cb85b02d6fa776bc38b"
+}

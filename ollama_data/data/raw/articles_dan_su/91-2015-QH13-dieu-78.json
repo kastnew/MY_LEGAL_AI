@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-78",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "78",
+  "article_title": "Tên gọi của pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Pháp nhân phải có tên gọi bằng tiếng Việt.\n2. Tên gọi của pháp nhân phải thể hiện rõ loại hình tổ chức của pháp nhân và phân biệt với các pháp nhân khác trong cùng một lĩnh vực hoạt động.\n3. Pháp nhân phải sử dụng tên gọi của mình trong giao dịch dân sự.\n4. Tên gọi của pháp nhân được pháp luật công nhận và bảo vệ.",
+  "content_html": "<p>1. Pháp nhân phải có tên gọi bằng tiếng Việt.</p><p>2. Tên gọi của pháp nhân phải thể hiện rõ loại hình tổ chức của pháp nhân và phân biệt với các pháp nhân khác trong cùng một lĩnh vực hoạt động.</p><p>3. Pháp nhân phải sử dụng tên gọi của mình trong giao dịch dân sự.</p><p>4. Tên gọi của pháp nhân được pháp luật công nhận và bảo vệ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Pháp nhân phải có tên gọi bằng tiếng Việt."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tên gọi của pháp nhân phải thể hiện rõ loại hình tổ chức của pháp nhân và phân biệt với các pháp nhân khác trong cùng một lĩnh vực hoạt động."
+    },
+    {
+      "clause_number": "3",
+      "content": "Pháp nhân phải sử dụng tên gọi của mình trong giao dịch dân sự."
+    },
+    {
+      "clause_number": "4",
+      "content": "Tên gọi của pháp nhân được pháp luật công nhận và bảo vệ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "pháp nhân",
+    "sử dụng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1ed6c787373ce11e290ff8ad0d7def8d0c82da526bfa89895256889bc782ca06"
+}

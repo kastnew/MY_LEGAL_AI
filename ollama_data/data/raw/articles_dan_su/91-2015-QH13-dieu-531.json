@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-531",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "531",
+  "article_title": "Hình thức hợp đồng vận chuyển tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Hợp đồng vận chuyển tài sản được giao kết bằng văn bản, bằng lời nói hoặc được xác lập bằng hành vi cụ thể.\n2. Vận đơn hoặc chứng từ vận chuyển tương đương khác là bằng chứng của việc giao kết hợp đồng giữa các bên.",
+  "content_html": "<p>1. Hợp đồng vận chuyển tài sản được giao kết bằng văn bản, bằng lời nói hoặc được xác lập bằng hành vi cụ thể.</p><p>2. Vận đơn hoặc chứng từ vận chuyển tương đương khác là bằng chứng của việc giao kết hợp đồng giữa các bên.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng vận chuyển tài sản được giao kết bằng văn bản, bằng lời nói hoặc được xác lập bằng hành vi cụ thể."
+    },
+    {
+      "clause_number": "2",
+      "content": "Vận đơn hoặc chứng từ vận chuyển tương đương khác là bằng chứng của việc giao kết hợp đồng giữa các bên."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "hợp đồng vận chuyển",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:cc2868a5f98fff270b1b3120402a34db4ed06732a682b4f840c14865429b1b06"
+}

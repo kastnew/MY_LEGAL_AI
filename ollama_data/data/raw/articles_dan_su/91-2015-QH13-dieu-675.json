@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-675",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "675",
+  "article_title": "Xác định cá nhân mất tích hoặc chết",
+  "part": "Phần Thứ Năm",
+  "part_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Dân Sự Có Yếu Tố Nước Ngoài",
+  "chapter": "Chương Xxvi",
+  "chapter_title": "Pháp Luật Áp Dụng Đối Với Cá Nhân, Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Việc xác định một cá nhân mất tích hoặc chết tuân theo pháp luật của nước mà người đó có quốc tịch vào thời điểm trước khi có tin tức cuối cùng về người đó, trừ trường hợp quy định tại khoản 2 Điều này.\n2. Việc xác định tại Việt Nam một cá nhân mất tích hoặc chết theo pháp luật Việt Nam.",
+  "content_html": "<p>1. Việc xác định một cá nhân mất tích hoặc chết tuân theo pháp luật của nước mà người đó có quốc tịch vào thời điểm trước khi có tin tức cuối cùng về người đó, trừ trường hợp quy định tại khoản 2 Điều này.</p><p>2. Việc xác định tại Việt Nam một cá nhân mất tích hoặc chết theo pháp luật Việt Nam.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Việc xác định một cá nhân mất tích hoặc chết tuân theo pháp luật của nước mà người đó có quốc tịch vào thời điểm trước khi có tin tức cuối cùng về người đó, trừ trường hợp quy định tại khoản 2 Điều này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc xác định tại Việt Nam một cá nhân mất tích hoặc chết theo pháp luật Việt Nam."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "mất tích",
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:04f8679610a897bddf4c4ca11922c6b384f99f94fbeb4e72eca2ac8f5c487094"
+}

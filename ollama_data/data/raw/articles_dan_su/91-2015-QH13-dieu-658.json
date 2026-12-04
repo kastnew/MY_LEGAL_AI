@@ -1,0 +1,85 @@
+{
+  "id": "91-2015-QH13-dieu-658",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "658",
+  "article_title": "Thứ tự ưu tiên thanh toán",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxiv",
+  "chapter_title": "Thanh Toán Và Phân Chia Di Sản",
+  "section": null,
+  "section_title": null,
+  "content": "Các nghĩa vụ tài sản và các khoản chi phí liên quan đến thừa kế được thanh toán theo thứ tự sau đây:\n1. Chi phí hợp lý theo tập quán cho việc mai táng.\n2. Tiền cấp dưỡng còn thiếu.\n3. Chi phí cho việc bảo quản di sản.\n4. Tiền trợ cấp cho người sống nương nhờ.\n5. Tiền công lao động.\n6. Tiền bồi thường thiệt hại.\n7. Thuế và các khoản phải nộp khác vào ngân sách nhà nước.\n8. Các khoản nợ khác đối với cá nhân, pháp nhân.\n9. Tiền phạt.\n10. Các chi phí khác.",
+  "content_html": "<p>Các nghĩa vụ tài sản và các khoản chi phí liên quan đến thừa kế được thanh toán theo thứ tự sau đây:</p><p>1. Chi phí hợp lý theo tập quán cho việc mai táng.</p><p>2. Tiền cấp dưỡng còn thiếu.</p><p>3. Chi phí cho việc bảo quản di sản.</p><p>4. Tiền trợ cấp cho người sống nương nhờ.</p><p>5. Tiền công lao động.</p><p>6. Tiền bồi thường thiệt hại.</p><p>7. Thuế và các khoản phải nộp khác vào ngân sách nhà nước.</p><p>8. Các khoản nợ khác đối với cá nhân, pháp nhân.</p><p>9. Tiền phạt.</p><p>10. Các chi phí khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chi phí hợp lý theo tập quán cho việc mai táng."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tiền cấp dưỡng còn thiếu."
+    },
+    {
+      "clause_number": "3",
+      "content": "Chi phí cho việc bảo quản di sản."
+    },
+    {
+      "clause_number": "4",
+      "content": "Tiền trợ cấp cho người sống nương nhờ."
+    },
+    {
+      "clause_number": "5",
+      "content": "Tiền công lao động."
+    },
+    {
+      "clause_number": "6",
+      "content": "Tiền bồi thường thiệt hại."
+    },
+    {
+      "clause_number": "7",
+      "content": "Thuế và các khoản phải nộp khác vào ngân sách nhà nước."
+    },
+    {
+      "clause_number": "8",
+      "content": "Các khoản nợ khác đối với cá nhân, pháp nhân."
+    },
+    {
+      "clause_number": "9",
+      "content": "Tiền phạt."
+    },
+    {
+      "clause_number": "10",
+      "content": "Các chi phí khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "phap_nhan",
+    "tai_san",
+    "thua_ke"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "nghĩa vụ",
+    "pháp nhân",
+    "phân chia di sản",
+    "thừa kế",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:80378782add84d082fa99ffa0090e114994d048d45bcba229475584ed5294e30"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-31",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "31",
+  "article_title": "Quyền đối với quốc tịch",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 2",
+  "section_title": "Quyền Nhân Thân",
+  "content": "1. Cá nhân có quyền có quốc tịch.\n2. Việc xác định, thay đổi, nhập, thôi, trở lại quốc tịch Việt Nam do Luật quốc tịch Việt Nam quy định.\n3. Quyền của người không quốc tịch cư trú, sinh sống trên lãnh thổ Việt Nam được bảo đảm theo luật.",
+  "content_html": "<p>1. Cá nhân có quyền có quốc tịch.</p><p>2. Việc xác định, thay đổi, nhập, thôi, trở lại quốc tịch Việt Nam do Luật quốc tịch Việt Nam quy định.</p><p>3. Quyền của người không quốc tịch cư trú, sinh sống trên lãnh thổ Việt Nam được bảo đảm theo luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cá nhân có quyền có quốc tịch."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc xác định, thay đổi, nhập, thôi, trở lại quốc tịch Việt Nam do Luật quốc tịch Việt Nam quy định."
+    },
+    {
+      "clause_number": "3",
+      "content": "Quyền của người không quốc tịch cư trú, sinh sống trên lãnh thổ Việt Nam được bảo đảm theo luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:2a3d1ce3d993df51658f87b9a502a80a1389aef89423636d20701de89238a9d9"
+}

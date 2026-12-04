@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-633",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "633",
+  "article_title": "Di chúc bằng văn bản không có người làm chứng",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "Người lập di chúc phải tự viết và ký vào bản di chúc. Việc lập di chúc bằng văn bản không có người làm chứng phải tuân theo quy định tại Điều 631 của Bộ luật này.",
+  "content_html": "<p>Người lập di chúc phải tự viết và ký vào bản di chúc. Việc lập di chúc bằng văn bản không có người làm chứng phải tuân theo quy định tại Điều 631 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người lập di chúc phải tự viết và ký vào bản di chúc. Việc lập di chúc bằng văn bản không có người làm chứng phải tuân theo quy định tại Điều 631 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-631"
+  ],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "thừa kế",
+    "thừa kế theo di chúc"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:cc0a48087cd15da7174d297d1913c5a8d6d9a8486b83f7b5800e876f7d2f8de6"
+}

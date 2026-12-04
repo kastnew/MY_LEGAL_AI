@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-347",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "347",
+  "article_title": "Xác lập cầm giữ tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Cầm giữ tài sản phát sinh từ thời điểm đến hạn thực hiện nghĩa vụ mà bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ.\n2. Cầm giữ tài sản phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm bên cầm giữ chiếm giữ tài sản.",
+  "content_html": "<p>1. Cầm giữ tài sản phát sinh từ thời điểm đến hạn thực hiện nghĩa vụ mà bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ.</p><p>2. Cầm giữ tài sản phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm bên cầm giữ chiếm giữ tài sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cầm giữ tài sản phát sinh từ thời điểm đến hạn thực hiện nghĩa vụ mà bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ."
+    },
+    {
+      "clause_number": "2",
+      "content": "Cầm giữ tài sản phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm bên cầm giữ chiếm giữ tài sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:25ba165f82c8bf64bf9d348655bcbbb6c2045db626e3023805a236c7f9d31a0c"
+}

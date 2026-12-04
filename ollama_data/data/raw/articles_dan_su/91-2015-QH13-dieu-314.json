@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-314",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "314",
+  "article_title": "Quyền của bên nhận cầm cố",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Yêu cầu người đang chiếm hữu, sử dụng trái pháp luật tài sản cầm cố trả lại tài sản đó.\n2. Xử lý tài sản cầm cố theo phương thức đã thoả thuận hoặc theo quy định của pháp luật.\n3. Được cho thuê, cho mượn, khai thác công dụng tài sản cầm cố và hưởng hoa lợi, lợi tức từ tài sản cầm cố, nếu có thoả thuận.\n4. Được thanh toán chi phí hợp lý bảo quản tài sản cầm cố khi trả lại tài sản cho bên cầm cố.",
+  "content_html": "<p>1. Yêu cầu người đang chiếm hữu, sử dụng trái pháp luật tài sản cầm cố trả lại tài sản đó.</p><p>2. Xử lý tài sản cầm cố theo phương thức đã thoả thuận hoặc theo quy định của pháp luật.</p><p>3. Được cho thuê, cho mượn, khai thác công dụng tài sản cầm cố và hưởng hoa lợi, lợi tức từ tài sản cầm cố, nếu có thoả thuận.</p><p>4. Được thanh toán chi phí hợp lý bảo quản tài sản cầm cố khi trả lại tài sản cho bên cầm cố.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu người đang chiếm hữu, sử dụng trái pháp luật tài sản cầm cố trả lại tài sản đó."
+    },
+    {
+      "clause_number": "2",
+      "content": "Xử lý tài sản cầm cố theo phương thức đã thoả thuận hoặc theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "3",
+      "content": "Được cho thuê, cho mượn, khai thác công dụng tài sản cầm cố và hưởng hoa lợi, lợi tức từ tài sản cầm cố, nếu có thoả thuận."
+    },
+    {
+      "clause_number": "4",
+      "content": "Được thanh toán chi phí hợp lý bảo quản tài sản cầm cố khi trả lại tài sản cho bên cầm cố."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cam_co",
+    "chiem_huu",
+    "dan_su",
+    "hop_dong_thue",
+    "tai_san"
+  ],
+  "keywords": [
+    "chiếm hữu",
+    "cầm cố",
+    "hoa lợi, lợi tức",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0fe62528bd58ab2920fbbcbf5b742660fadf2803e668a747c8e321a69406553e"
+}

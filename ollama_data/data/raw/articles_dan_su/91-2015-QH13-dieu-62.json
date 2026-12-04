@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-62",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "62",
+  "article_title": "Chấm dứt việc giám hộ",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 4",
+  "section_title": "Giám Hộ",
+  "content": "1. Việc giám hộ chấm dứt trong trường hợp sau đây:\na) Người được giám hộ đã có năng lực hành vi dân sự đầy đủ;\nb) Người được giám hộ chết;\nc) Cha, mẹ của người được giám hộ là người chưa thành niên đã có đủ điều kiện để thực hiện quyền, nghĩa vụ của mình;\nd) Người được giám hộ được nhận làm con nuôi.\n2. Thủ tục chấm dứt việc giám hộ thực hiện theo quy định của pháp luật về hộ tịch.",
+  "content_html": "<p>1. Việc giám hộ chấm dứt trong trường hợp sau đây:</p><p>a) Người được giám hộ đã có năng lực hành vi dân sự đầy đủ;</p><p>b) Người được giám hộ chết;</p><p>c) Cha, mẹ của người được giám hộ là người chưa thành niên đã có đủ điều kiện để thực hiện quyền, nghĩa vụ của mình;</p><p>d) Người được giám hộ được nhận làm con nuôi.</p><p>2. Thủ tục chấm dứt việc giám hộ thực hiện theo quy định của pháp luật về hộ tịch.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Việc giám hộ chấm dứt trong trường hợp sau đây:\na) Người được giám hộ đã có năng lực hành vi dân sự đầy đủ;\nb) Người được giám hộ chết;\nc) Cha, mẹ của người được giám hộ là người chưa thành niên đã có đủ điều kiện để thực hiện quyền, nghĩa vụ của mình;\nd) Người được giám hộ được nhận làm con nuôi."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thủ tục chấm dứt việc giám hộ thực hiện theo quy định của pháp luật về hộ tịch."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giam_ho",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "giám hộ",
+    "nghĩa vụ",
+    "năng lực hành vi"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:4760e9b680fa5afe3a9cf22e9d39fd88f60edca41f13fd8fdc3452b330a2d417"
+}

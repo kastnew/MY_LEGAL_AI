@@ -1,0 +1,40 @@
+{
+  "id": "91-2015-QH13-dieu-373",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "373",
+  "article_title": "Hoàn thành nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "Nghĩa vụ được hoàn thành khi bên có nghĩa vụ đã thực hiện toàn bộ nghĩa vụ hoặc thực hiện một phần nghĩa vụ nhưng phần còn lại được bên có quyền cho miễn thực hiện.",
+  "content_html": "<p>Nghĩa vụ được hoàn thành khi bên có nghĩa vụ đã thực hiện toàn bộ nghĩa vụ hoặc thực hiện một phần nghĩa vụ nhưng phần còn lại được bên có quyền cho miễn thực hiện.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ được hoàn thành khi bên có nghĩa vụ đã thực hiện toàn bộ nghĩa vụ hoặc thực hiện một phần nghĩa vụ nhưng phần còn lại được bên có quyền cho miễn thực hiện."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:680efc26706f7d85791fca72bae1b160b5a1df8fe70517d26c2e3d905d760061"
+}

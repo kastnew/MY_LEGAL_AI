@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-93",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "93",
+  "article_title": "Giải thể pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Pháp nhân giải thể trong trường hợp sau đây:\na) Theo quy định của điều lệ;\nb) Theo quyết định của cơ quan nhà nước có thẩm quyền;\nc) Hết thời hạn hoạt động được ghi trong điều lệ hoặc trong quyết định của cơ quan nhà nước có thẩm quyền;\nd) Trường hợp khác theo quy định của pháp luật.\n2. Trước khi giải thể, pháp nhân phải thực hiện đầy đủ các nghĩa vụ về tài sản.",
+  "content_html": "<p>1. Pháp nhân giải thể trong trường hợp sau đây:</p><p>a) Theo quy định của điều lệ;</p><p>b) Theo quyết định của cơ quan nhà nước có thẩm quyền;</p><p>c) Hết thời hạn hoạt động được ghi trong điều lệ hoặc trong quyết định của cơ quan nhà nước có thẩm quyền;</p><p>d) Trường hợp khác theo quy định của pháp luật.</p><p>2. Trước khi giải thể, pháp nhân phải thực hiện đầy đủ các nghĩa vụ về tài sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Pháp nhân giải thể trong trường hợp sau đây:\na) Theo quy định của điều lệ;\nb) Theo quyết định của cơ quan nhà nước có thẩm quyền;\nc) Hết thời hạn hoạt động được ghi trong điều lệ hoặc trong quyết định của cơ quan nhà nước có thẩm quyền;\nd) Trường hợp khác theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trước khi giải thể, pháp nhân phải thực hiện đầy đủ các nghĩa vụ về tài sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "phap_nhan",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "pháp nhân",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:dd1627f112390a69c1ea5d2e338fa464cc92c40244b88a6f50278613e0609fae"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-128",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "128",
+  "article_title": "Giao dịch dân sự vô hiệu do người xác lập không nhận thức và làm chủ được hành vi của mình",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Viii",
+  "chapter_title": "Giao Dịch Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu.",
+  "content_html": "<p>Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người có năng lực hành vi dân sự nhưng đã xác lập giao dịch vào đúng thời điểm không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố giao dịch dân sự đó là vô hiệu."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "giao dịch dân sự vô hiệu",
+    "năng lực hành vi"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:bad8219941073cf0033898a6caee1e28189b650ed090ab8dc30662fef17f8720"
+}

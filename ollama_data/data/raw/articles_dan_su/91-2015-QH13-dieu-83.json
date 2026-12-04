@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-83",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "83",
+  "article_title": "Cơ cấu tổ chức của pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Pháp nhân phải có cơ quan điều hành. Tổ chức, nhiệm vụ và quyền hạn của cơ quan điều hành của pháp nhân được quy định trong điều lệ của pháp nhân hoặc trong quyết định thành lập pháp nhân.\n2. Pháp nhân có cơ quan khác theo quyết định của pháp nhân hoặc theo quy định của pháp luật.",
+  "content_html": "<p>1. Pháp nhân phải có cơ quan điều hành. Tổ chức, nhiệm vụ và quyền hạn của cơ quan điều hành của pháp nhân được quy định trong điều lệ của pháp nhân hoặc trong quyết định thành lập pháp nhân.</p><p>2. Pháp nhân có cơ quan khác theo quyết định của pháp nhân hoặc theo quy định của pháp luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Pháp nhân phải có cơ quan điều hành. Tổ chức, nhiệm vụ và quyền hạn của cơ quan điều hành của pháp nhân được quy định trong điều lệ của pháp nhân hoặc trong quyết định thành lập pháp nhân."
+    },
+    {
+      "clause_number": "2",
+      "content": "Pháp nhân có cơ quan khác theo quyết định của pháp nhân hoặc theo quy định của pháp luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:34bedf70a336e088e0091c49adfaa6192b82e9cb8548b7e657e1d7d378c9071f"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-485",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "485",
+  "article_title": "Thời hạn thuê khoán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "Thời hạn thuê khoán do các bên thoả thuận. Trường hợp không có thỏa thuận hoặc có thỏa thuận nhưng không rõ ràng thì thời hạn thuê khoán được xác định theo chu kỳ sản xuất, kinh doanh phù hợp với tính chất của đối tượng thuê khoán.",
+  "content_html": "<p>Thời hạn thuê khoán do các bên thoả thuận. Trường hợp không có thỏa thuận hoặc có thỏa thuận nhưng không rõ ràng thì thời hạn thuê khoán được xác định theo chu kỳ sản xuất, kinh doanh phù hợp với tính chất của đối tượng thuê khoán.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thời hạn thuê khoán do các bên thoả thuận. Trường hợp không có thỏa thuận hoặc có thỏa thuận nhưng không rõ ràng thì thời hạn thuê khoán được xác định theo chu kỳ sản xuất, kinh doanh phù hợp với tính chất của đối tượng thuê khoán."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:70f752abf890e20c3f45fc039f21ee03d2d7c6c80a307e2783f4a437d90edfcd"
+}

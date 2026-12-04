@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-223",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "223",
+  "article_title": "Xác lập quyền sở hữu theo hợp đồng",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiii",
+  "chapter_title": "Quyền Sở Hữu",
+  "section": "Mục 3",
+  "section_title": "Xác Lập, Chấm Dứt Quyền Sở Hữu",
+  "content": "Người được giao tài sản thông qua hợp đồng mua bán, tặng cho, trao đổi, cho vay hoặc hợp đồng chuyển quyền sở hữu khác theo quy định của pháp luật thì có quyền sở hữu tài sản đó.",
+  "content_html": "<p>Người được giao tài sản thông qua hợp đồng mua bán, tặng cho, trao đổi, cho vay hoặc hợp đồng chuyển quyền sở hữu khác theo quy định của pháp luật thì có quyền sở hữu tài sản đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người được giao tài sản thông qua hợp đồng mua bán, tặng cho, trao đổi, cho vay hoặc hợp đồng chuyển quyền sở hữu khác theo quy định của pháp luật thì có quyền sở hữu tài sản đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_mua_ban",
+    "hop_dong_vay",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "quyền sở hữu",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1e3c3089e761f63f8b70b2c49331856ab92fa4ab7632274aa35a1f53d839d33d"
+}

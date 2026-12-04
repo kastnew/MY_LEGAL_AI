@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-286",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "286",
+  "article_title": "Thực hiện nghĩa vụ thay thế được",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Thực Hiện Nghĩa Vụ",
+  "content": "Nghĩa vụ thay thế được là nghĩa vụ mà bên có nghĩa vụ không thực hiện được nghĩa vụ ban đầu thì có thể thực hiện một nghĩa vụ khác đã được bên có quyền chấp nhận để thay thế nghĩa vụ đó.",
+  "content_html": "<p>Nghĩa vụ thay thế được là nghĩa vụ mà bên có nghĩa vụ không thực hiện được nghĩa vụ ban đầu thì có thể thực hiện một nghĩa vụ khác đã được bên có quyền chấp nhận để thay thế nghĩa vụ đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ thay thế được là nghĩa vụ mà bên có nghĩa vụ không thực hiện được nghĩa vụ ban đầu thì có thể thực hiện một nghĩa vụ khác đã được bên có quyền chấp nhận để thay thế nghĩa vụ đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0962da713711ce61b678fd63d929a548b551337e48a32b32e8702984ec419cf7"
+}

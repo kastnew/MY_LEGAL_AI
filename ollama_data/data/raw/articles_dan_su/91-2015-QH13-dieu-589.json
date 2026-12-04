@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-589",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "589",
+  "article_title": "Thiệt hại do tài sản bị xâm phạm",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xx",
+  "chapter_title": "Trách Nhiệm Bồi Thường Thiệt Hại Ngoài Hợp Đồng",
+  "section": "Mục 2",
+  "section_title": "Xác Định Thiệt Hại",
+  "content": "Thiệt hại do tài sản bị xâm phạm bao gồm:\n1. Tài sản bị mất, bị huỷ hoại hoặc bị hư hỏng;\n2. Lợi ích gắn liền với việc sử dụng, khai thác tài sản bị mất, bị giảm sút;\n3. Chi phí hợp lý để ngăn chặn, hạn chế và khắc phục thiệt hại;\n4. Thiệt hại khác do luật quy định.",
+  "content_html": "<p>Thiệt hại do tài sản bị xâm phạm bao gồm:</p><p>1. Tài sản bị mất, bị huỷ hoại hoặc bị hư hỏng;</p><p>2. Lợi ích gắn liền với việc sử dụng, khai thác tài sản bị mất, bị giảm sút;</p><p>3. Chi phí hợp lý để ngăn chặn, hạn chế và khắc phục thiệt hại;</p><p>4. Thiệt hại khác do luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tài sản bị mất, bị huỷ hoại hoặc bị hư hỏng;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Lợi ích gắn liền với việc sử dụng, khai thác tài sản bị mất, bị giảm sút;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Chi phí hợp lý để ngăn chặn, hạn chế và khắc phục thiệt hại;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Thiệt hại khác do luật quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "bồi thường thiệt hại ngoài hợp đồng",
+    "hợp đồng",
+    "sử dụng",
+    "trách nhiệm bồi thường",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:0e44d0a8ef7384b1efc03f8ffb45691ecdfcf907dadefdcb509a2b12a272224e"
+}

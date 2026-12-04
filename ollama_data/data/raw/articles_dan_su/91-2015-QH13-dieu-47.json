@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-47",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "47",
+  "article_title": "Người được giám hộ",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 4",
+  "section_title": "Giám Hộ",
+  "content": "1. Người được giám hộ bao gồm:\na) Người chưa thành niên không còn cha, mẹ hoặc không xác định được cha, mẹ;\nb) Người chưa thành niên có cha, mẹ nhưng cha, mẹ đều mất năng lực hành vi dân sự; cha, mẹ đều có khó khăn trong nhận thức, làm chủ hành vi; cha, mẹ đều bị hạn chế năng lực hành vi dân sự; cha, mẹ đều bị Tòa án tuyên bố hạn chế quyền đối với con; cha, mẹ đều không có điều kiện chăm sóc, giáo dục con và có yêu cầu người giám hộ;\nc) Người mất năng lực hành vi dân sự;\nd) Người có khó khăn trong nhận thức, làm chủ hành vi.\n2. Một người chỉ có thể được một người giám hộ, trừ trường hợp cha, mẹ cùng giám hộ cho con hoặc ông, bà cùng giám hộ cho cháu.",
+  "content_html": "<p>1. Người được giám hộ bao gồm:</p><p>a) Người chưa thành niên không còn cha, mẹ hoặc không xác định được cha, mẹ;</p><p>b) Người chưa thành niên có cha, mẹ nhưng cha, mẹ đều mất năng lực hành vi dân sự; cha, mẹ đều có khó khăn trong nhận thức, làm chủ hành vi; cha, mẹ đều bị hạn chế năng lực hành vi dân sự; cha, mẹ đều bị Tòa án tuyên bố hạn chế quyền đối với con; cha, mẹ đều không có điều kiện chăm sóc, giáo dục con và có yêu cầu người giám hộ;</p><p>c) Người mất năng lực hành vi dân sự;</p><p>d) Người có khó khăn trong nhận thức, làm chủ hành vi.</p><p>2. Một người chỉ có thể được một người giám hộ, trừ trường hợp cha, mẹ cùng giám hộ cho con hoặc ông, bà cùng giám hộ cho cháu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người được giám hộ bao gồm:\na) Người chưa thành niên không còn cha, mẹ hoặc không xác định được cha, mẹ;\nb) Người chưa thành niên có cha, mẹ nhưng cha, mẹ đều mất năng lực hành vi dân sự; cha, mẹ đều có khó khăn trong nhận thức, làm chủ hành vi; cha, mẹ đều bị hạn chế năng lực hành vi dân sự; cha, mẹ đều bị Tòa án tuyên bố hạn chế quyền đối với con; cha, mẹ đều không có điều kiện chăm sóc, giáo dục con và có yêu cầu người giám hộ;\nc) Người mất năng lực hành vi dân sự;\nd) Người có khó khăn trong nhận thức, làm chủ hành vi."
+    },
+    {
+      "clause_number": "2",
+      "content": "Một người chỉ có thể được một người giám hộ, trừ trường hợp cha, mẹ cùng giám hộ cho con hoặc ông, bà cùng giám hộ cho cháu."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giam_ho"
+  ],
+  "keywords": [
+    "giám hộ",
+    "người giám hộ",
+    "năng lực hành vi"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:10302d97d4afb2f87ee1eb6c7ded591b1d8cabb4ab724b77178debec3bc069bc"
+}

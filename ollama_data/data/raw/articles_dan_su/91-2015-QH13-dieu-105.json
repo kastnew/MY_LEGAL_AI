@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-105",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "105",
+  "article_title": "Tài sản",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Vii",
+  "chapter_title": "Tài Sản",
+  "section": null,
+  "section_title": null,
+  "content": "1. Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản.\n2. Tài sản bao gồm bất động sản và động sản. Bất động sản và động sản có thể là tài sản hiện có và tài sản hình thành trong tương lai.",
+  "content_html": "<p>1. Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản.</p><p>2. Tài sản bao gồm bất động sản và động sản. Bất động sản và động sản có thể là tài sản hiện có và tài sản hình thành trong tương lai.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tài sản bao gồm bất động sản và động sản. Bất động sản và động sản có thể là tài sản hiện có và tài sản hình thành trong tương lai."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bất động sản",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:e17c23c611575c447c0cca853acccf1d9f4c1dea8a8f0eb7aa4d9150557f50f2"
+}

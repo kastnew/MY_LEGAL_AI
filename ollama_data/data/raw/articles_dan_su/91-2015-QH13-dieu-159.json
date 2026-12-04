@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-159",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "159",
+  "article_title": "Quyền khác đối với tài sản",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xi",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 1",
+  "section_title": "Nguyên Tắc Xác Lập, Thực Hiện Quyền Sở Hữu, Quyền Khác Đối Với Tài Sản",
+  "content": "1. Quyền khác đối với tài sản là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác.\n2. Quyền khác đối với tài sản bao gồm:\na) Quyền đối với bất động sản liền kề;\nb) Quyền hưởng dụng;\nc) Quyền bề mặt.",
+  "content_html": "<p>1. Quyền khác đối với tài sản là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác.</p><p>2. Quyền khác đối với tài sản bao gồm:</p><p>a) Quyền đối với bất động sản liền kề;</p><p>b) Quyền hưởng dụng;</p><p>c) Quyền bề mặt.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quyền khác đối với tài sản là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Quyền khác đối với tài sản bao gồm:\na) Quyền đối với bất động sản liền kề;\nb) Quyền hưởng dụng;\nc) Quyền bề mặt."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_be_mat",
+    "quyen_huong_dung",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "bất động sản",
+    "quyền bề mặt",
+    "quyền hưởng dụng",
+    "quyền khác đối với tài sản",
+    "quyền sở hữu",
+    "quyền đối với bất động sản liền kề",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:9b416be10bebbeed8f1ff126ff037d91c4bbd86765a93ce1da78d3b251b537b9"
+}

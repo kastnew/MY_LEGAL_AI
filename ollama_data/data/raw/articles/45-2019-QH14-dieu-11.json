@@ -1,0 +1,41 @@
+{
+  "id": "45-2019-QH14-dieu-11",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "11",
+  "article_title": "Tuyển dụng lao động",
+  "chapter": "Chương II",
+  "chapter_title": "Việc làm, tuyển dụng và quản lý lao động",
+  "section": null,
+  "section_title": null,
+  "content": "1. Người sử dụng lao động có quyền trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp hoạt động cho thuê lại lao động để tuyển dụng lao động theo nhu cầu của người sử dụng lao động.\n2. Người lao động không phải trả chi phí cho việc tuyển dụng lao động.",
+  "content_html": "<p>1. Người sử dụng lao động có quyền trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp hoạt động cho thuê lại lao động để tuyển dụng lao động theo nhu cầu của người sử dụng lao động.</p><p>2. Người lao động không phải trả chi phí cho việc tuyển dụng lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người sử dụng lao động có quyền trực tiếp hoặc thông qua tổ chức dịch vụ việc làm, doanh nghiệp hoạt động cho thuê lại lao động để tuyển dụng lao động theo nhu cầu của người sử dụng lao động."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người lao động không phải trả chi phí cho việc tuyển dụng lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong"
+  ],
+  "keywords": [
+    "cho thuê lại lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:1136f904edc0f820d97213ad41501d26da3cff3cb2a93238f3ecdf6e1b01bf03"
+}

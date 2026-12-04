@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-525",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "525",
+  "article_title": "Quyền của bên vận chuyển",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Yêu cầu hành khách trả đủ cước phí vận chuyển hành khách, cước phí vận chuyển hành lý mang theo người vượt quá mức quy định.\n2. Từ chối chuyên chở hành khách trong trường hợp sau đây:\na) Hành khách không chấp hành quy định của bên vận chuyển hoặc có hành vi làm mất trật tự công cộng, cản trở công việc của bên vận chuyển, đe dọa đến tính mạng, sức khoẻ, tài sản của người khác hoặc có hành vi khác không bảo đảm an toàn trong hành trình; trong trường hợp này, hành khách không được trả lại cước phí vận chuyển và phải chịu phạt vi phạm, nếu điều lệ vận chuyển có quy định;\nb) Do tình trạng sức khoẻ của hành khách mà bên vận chuyển thấy rõ rằng việc vận chuyển sẽ gây nguy hiểm cho chính hành khách đó hoặc người khác trong hành trình;\nc) Để ngăn ngừa dịch bệnh lây lan.",
+  "content_html": "<p>1. Yêu cầu hành khách trả đủ cước phí vận chuyển hành khách, cước phí vận chuyển hành lý mang theo người vượt quá mức quy định.</p><p>2. Từ chối chuyên chở hành khách trong trường hợp sau đây:</p><p>a) Hành khách không chấp hành quy định của bên vận chuyển hoặc có hành vi làm mất trật tự công cộng, cản trở công việc của bên vận chuyển, đe dọa đến tính mạng, sức khoẻ, tài sản của người khác hoặc có hành vi khác không bảo đảm an toàn trong hành trình; trong trường hợp này, hành khách không được trả lại cước phí vận chuyển và phải chịu phạt vi phạm, nếu điều lệ vận chuyển có quy định;</p><p>b) Do tình trạng sức khoẻ của hành khách mà bên vận chuyển thấy rõ rằng việc vận chuyển sẽ gây nguy hiểm cho chính hành khách đó hoặc người khác trong hành trình;</p><p>c) Để ngăn ngừa dịch bệnh lây lan.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu hành khách trả đủ cước phí vận chuyển hành khách, cước phí vận chuyển hành lý mang theo người vượt quá mức quy định."
+    },
+    {
+      "clause_number": "2",
+      "content": "Từ chối chuyên chở hành khách trong trường hợp sau đây:\na) Hành khách không chấp hành quy định của bên vận chuyển hoặc có hành vi làm mất trật tự công cộng, cản trở công việc của bên vận chuyển, đe dọa đến tính mạng, sức khoẻ, tài sản của người khác hoặc có hành vi khác không bảo đảm an toàn trong hành trình; trong trường hợp này, hành khách không được trả lại cước phí vận chuyển và phải chịu phạt vi phạm, nếu điều lệ vận chuyển có quy định;\nb) Do tình trạng sức khoẻ của hành khách mà bên vận chuyển thấy rõ rằng việc vận chuyển sẽ gây nguy hiểm cho chính hành khách đó hoặc người khác trong hành trình;\nc) Để ngăn ngừa dịch bệnh lây lan."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:15a01480ae2278e08d7c1ed43faffc4e19e83ef789cee65cea76c98d47afb41b"
+}

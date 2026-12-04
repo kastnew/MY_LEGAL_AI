@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-495",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "495",
+  "article_title": "Đối tượng của hợp đồng mượn tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 6",
+  "section_title": "Hợp Đồng Mượn Tài Sản",
+  "content": "Tất cả những tài sản không tiêu hao đều có thể là đối tượng của hợp đồng mượn tài sản.",
+  "content_html": "<p>Tất cả những tài sản không tiêu hao đều có thể là đối tượng của hợp đồng mượn tài sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tất cả những tài sản không tiêu hao đều có thể là đối tượng của hợp đồng mượn tài sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "hợp đồng mượn tài sản",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:7fa9725addfd524a02236c3bde88508376b5a2fbe0c63c60d66e172cc14b4dce"
+}

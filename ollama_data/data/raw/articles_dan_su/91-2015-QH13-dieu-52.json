@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-52",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "52",
+  "article_title": "Người giám hộ đương nhiên của người chưa thành niên",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 4",
+  "section_title": "Giám Hộ",
+  "content": "Người giám hộ đương nhiên của người chưa thành niên quy định tại điểm a và điểm b khoản 1 Điều 47 của Bộ luật này được xác định theo thứ tự sau đây:\n1. Anh ruột là anh cả hoặc chị ruột là chị cả là người giám hộ; nếu anh cả hoặc chị cả không có đủ điều kiện làm người giám hộ thì anh ruột hoặc chị ruột tiếp theo là người giám hộ, trừ trường hợp có thỏa thuận anh ruột hoặc chị ruột khác làm người giám hộ;\n2. Trường hợp không có người giám hộ quy định tại khoản 1 Điều này thì ông nội, bà nội, ông ngoại, bà ngoại là người giám hộ hoặc những người này thỏa thuận cử một hoặc một số người trong số họ làm người giám hộ;\n3. Trường hợp không có người giám hộ quy định tại khoản 1 và khoản 2 Điều này thì bác ruột, chú ruột, cậu ruột, cô ruột hoặc dì ruột là người giám hộ.",
+  "content_html": "<p>Người giám hộ đương nhiên của người chưa thành niên quy định tại điểm a và điểm b khoản 1 Điều 47 của Bộ luật này được xác định theo thứ tự sau đây:</p><p>1. Anh ruột là anh cả hoặc chị ruột là chị cả là người giám hộ; nếu anh cả hoặc chị cả không có đủ điều kiện làm người giám hộ thì anh ruột hoặc chị ruột tiếp theo là người giám hộ, trừ trường hợp có thỏa thuận anh ruột hoặc chị ruột khác làm người giám hộ;</p><p>2. Trường hợp không có người giám hộ quy định tại khoản 1 Điều này thì ông nội, bà nội, ông ngoại, bà ngoại là người giám hộ hoặc những người này thỏa thuận cử một hoặc một số người trong số họ làm người giám hộ;</p><p>3. Trường hợp không có người giám hộ quy định tại khoản 1 và khoản 2 Điều này thì bác ruột, chú ruột, cậu ruột, cô ruột hoặc dì ruột là người giám hộ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Anh ruột là anh cả hoặc chị ruột là chị cả là người giám hộ; nếu anh cả hoặc chị cả không có đủ điều kiện làm người giám hộ thì anh ruột hoặc chị ruột tiếp theo là người giám hộ, trừ trường hợp có thỏa thuận anh ruột hoặc chị ruột khác làm người giám hộ;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp không có người giám hộ quy định tại khoản 1 Điều này thì ông nội, bà nội, ông ngoại, bà ngoại là người giám hộ hoặc những người này thỏa thuận cử một hoặc một số người trong số họ làm người giám hộ;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp không có người giám hộ quy định tại khoản 1 và khoản 2 Điều này thì bác ruột, chú ruột, cậu ruột, cô ruột hoặc dì ruột là người giám hộ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-47"
+  ],
+  "tags": [
+    "dan_su",
+    "giam_ho"
+  ],
+  "keywords": [
+    "giám hộ",
+    "người giám hộ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:4f009409ee78bb3aba1dffef17b27378c52cfa6c9318245eac4cfc971203a89f"
+}

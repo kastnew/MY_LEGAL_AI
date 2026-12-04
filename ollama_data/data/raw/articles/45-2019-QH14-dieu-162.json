@@ -1,0 +1,52 @@
+{
+  "id": "45-2019-QH14-dieu-162",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "162",
+  "article_title": "Hợp đồng lao động đối với lao động là người giúp việc gia đình",
+  "chapter": "Chương XI",
+  "chapter_title": "Những quy định riêng đối với lao động chưa thành niên và một số lao động khác",
+  "section": "Mục 5",
+  "section_title": "Lao động là người giúp việc gia đình",
+  "content": "1. Người sử dụng lao động phải giao kết hợp đồng lao động bằng văn bản với lao động là người giúp việc gia đình.\n2. Thời hạn của hợp đồng lao động đối với lao động là người giúp việc gia đình do hai bên thỏa thuận. Một bên có quyền đơn phương chấm dứt hợp đồng lao động bất kỳ khi nào nhưng phải báo trước ít nhất 15 ngày.\n3. Hai bên thỏa thuận trong hợp đồng lao động về hình thức trả lương, kỳ hạn trả lương, thời giờ làm việc hằng ngày, chỗ ở.",
+  "content_html": "<p>1. Người sử dụng lao động phải giao kết hợp đồng lao động bằng văn bản với lao động là người giúp việc gia đình.</p><p>2. Thời hạn của hợp đồng lao động đối với lao động là người giúp việc gia đình do hai bên thỏa thuận. Một bên có quyền đơn phương chấm dứt hợp đồng lao động bất kỳ khi nào nhưng phải báo trước ít nhất 15 ngày.</p><p>3. Hai bên thỏa thuận trong hợp đồng lao động về hình thức trả lương, kỳ hạn trả lương, thời giờ làm việc hằng ngày, chỗ ở.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người sử dụng lao động phải giao kết hợp đồng lao động bằng văn bản với lao động là người giúp việc gia đình."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thời hạn của hợp đồng lao động đối với lao động là người giúp việc gia đình do hai bên thỏa thuận. Một bên có quyền đơn phương chấm dứt hợp đồng lao động bất kỳ khi nào nhưng phải báo trước ít nhất 15 ngày."
+    },
+    {
+      "clause_number": "3",
+      "content": "Hai bên thỏa thuận trong hợp đồng lao động về hình thức trả lương, kỳ hạn trả lương, thời giờ làm việc hằng ngày, chỗ ở."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cham_dut_hop_dong",
+    "don_phuong_cham_dut",
+    "hop_dong_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "chấm dứt hợp đồng",
+    "hợp đồng lao động",
+    "người giúp việc gia đình",
+    "thời giờ làm việc",
+    "đơn phương chấm dứt"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:bb0d6935dd7d5049b6d06cb5f46fd038f0b33fe3a18b8ed69af0c51b64beaec0"
+}

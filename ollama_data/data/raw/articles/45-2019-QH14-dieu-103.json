@@ -1,0 +1,41 @@
+{
+  "id": "45-2019-QH14-dieu-103",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "103",
+  "article_title": "Chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+  "chapter": "Chương VI",
+  "chapter_title": "Tiền lương",
+  "section": null,
+  "section_title": null,
+  "content": "Chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp và các chế độ khuyến khích đối với người lao động được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy định của người sử dụng lao động.",
+  "content_html": "<p>Chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp và các chế độ khuyến khích đối với người lao động được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy định của người sử dụng lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp và các chế độ khuyến khích đối với người lao động được thỏa thuận trong hợp đồng lao động, thỏa ước lao động tập thể hoặc quy định của người sử dụng lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "hop_dong_lao_dong",
+    "lao_dong",
+    "thoa_uoc_lao_dong",
+    "tro_cap"
+  ],
+  "keywords": [
+    "hợp đồng lao động",
+    "thỏa ước lao động tập thể"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:2197fd97d09277ee958f14726c68fd43d5bb37e0955361f45cb4b5ae1fceb0ff"
+}

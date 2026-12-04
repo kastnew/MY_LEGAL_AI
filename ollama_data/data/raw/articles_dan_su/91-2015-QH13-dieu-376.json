@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-376",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "376",
+  "article_title": "Chấm dứt nghĩa vụ do được miễn thực hiện nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "1. Nghĩa vụ chấm dứt khi bên có quyền miễn việc thực hiện nghĩa vụ cho bên có nghĩa vụ, trừ trường hợp pháp luật có quy định khác.\n2. Khi nghĩa vụ có biện pháp bảo đảm được miễn thì biện pháp bảo đảm cũng chấm dứt.",
+  "content_html": "<p>1. Nghĩa vụ chấm dứt khi bên có quyền miễn việc thực hiện nghĩa vụ cho bên có nghĩa vụ, trừ trường hợp pháp luật có quy định khác.</p><p>2. Khi nghĩa vụ có biện pháp bảo đảm được miễn thì biện pháp bảo đảm cũng chấm dứt.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ chấm dứt khi bên có quyền miễn việc thực hiện nghĩa vụ cho bên có nghĩa vụ, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Khi nghĩa vụ có biện pháp bảo đảm được miễn thì biện pháp bảo đảm cũng chấm dứt."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:848689fae1426b1fc85036b6cdc07f594e7b4d36943cd4d6924ed7a41d257d93"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-294",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "294",
+  "article_title": "Bảo đảm thực hiện nghĩa vụ trong tương lai",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Trường hợp bảo đảm thực hiện nghĩa vụ trong tương lai, các bên có quyền thỏa thuận cụ thể về phạm vi nghĩa vụ được bảo đảm và thời hạn thực hiện nghĩa vụ được bảo đảm, trừ trường hợp pháp luật có quy định khác.\n2. Khi nghĩa vụ trong tương lai được hình thành, các bên không phải xác lập lại biện pháp bảo đảm đối với nghĩa vụ đó.",
+  "content_html": "<p>1. Trường hợp bảo đảm thực hiện nghĩa vụ trong tương lai, các bên có quyền thỏa thuận cụ thể về phạm vi nghĩa vụ được bảo đảm và thời hạn thực hiện nghĩa vụ được bảo đảm, trừ trường hợp pháp luật có quy định khác.</p><p>2. Khi nghĩa vụ trong tương lai được hình thành, các bên không phải xác lập lại biện pháp bảo đảm đối với nghĩa vụ đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bảo đảm thực hiện nghĩa vụ trong tương lai, các bên có quyền thỏa thuận cụ thể về phạm vi nghĩa vụ được bảo đảm và thời hạn thực hiện nghĩa vụ được bảo đảm, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Khi nghĩa vụ trong tương lai được hình thành, các bên không phải xác lập lại biện pháp bảo đảm đối với nghĩa vụ đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bảo đảm thực hiện nghĩa vụ",
+    "nghĩa vụ",
+    "thời hạn",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:a47715dd5e8828535636ab97bea8cb79787d1a2c87cb9c0dc0c6730ec5f42b76"
+}

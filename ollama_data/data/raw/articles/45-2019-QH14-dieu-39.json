@@ -1,0 +1,42 @@
+{
+  "id": "45-2019-QH14-dieu-39",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "39",
+  "article_title": "Đơn phương chấm dứt hợp đồng lao động trái pháp luật",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 3",
+  "section_title": "Chấm dứt hợp đồng lao động",
+  "content": "Đơn phương chấm dứt hợp đồng lao động trái pháp luật là trường hợp chấm dứt hợp đồng lao động không đúng quy định tại các điều 35, 36 và 37 của Bộ luật này.",
+  "content_html": "<p>Đơn phương chấm dứt hợp đồng lao động trái pháp luật là trường hợp chấm dứt hợp đồng lao động không đúng quy định tại các điều 35, 36 và 37 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Đơn phương chấm dứt hợp đồng lao động trái pháp luật là trường hợp chấm dứt hợp đồng lao động không đúng quy định tại các điều 35, 36 và 37 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cham_dut_hop_dong",
+    "don_phuong_cham_dut",
+    "hop_dong_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "chấm dứt hợp đồng",
+    "hợp đồng lao động",
+    "đơn phương chấm dứt"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:5ff8edb71208fd8eb18e24248587d132a9d349120c6cba1d4175d80d738d63e1"
+}

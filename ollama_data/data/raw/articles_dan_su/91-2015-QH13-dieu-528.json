@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-528",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "528",
+  "article_title": "Trách nhiệm bồi thường thiệt hại",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Trường hợp tính mạng, sức khoẻ và hành lý của hành khách bị thiệt hại thì bên vận chuyển phải bồi thường theo quy định của pháp luật.\n2. Bên vận chuyển không phải bồi thường thiệt hại về tính mạng, sức khoẻ và hành lý của hành khách nếu thiệt hại xảy ra hoàn toàn do lỗi của hành khách, trừ trường hợp pháp luật có quy định khác.\n3. Trường hợp hành khách vi phạm điều kiện vận chuyển đã thoả thuận, quy định của điều lệ vận chuyển mà gây thiệt hại cho bên vận chuyển hoặc người thứ ba thì phải bồi thường.",
+  "content_html": "<p>1. Trường hợp tính mạng, sức khoẻ và hành lý của hành khách bị thiệt hại thì bên vận chuyển phải bồi thường theo quy định của pháp luật.</p><p>2. Bên vận chuyển không phải bồi thường thiệt hại về tính mạng, sức khoẻ và hành lý của hành khách nếu thiệt hại xảy ra hoàn toàn do lỗi của hành khách, trừ trường hợp pháp luật có quy định khác.</p><p>3. Trường hợp hành khách vi phạm điều kiện vận chuyển đã thoả thuận, quy định của điều lệ vận chuyển mà gây thiệt hại cho bên vận chuyển hoặc người thứ ba thì phải bồi thường.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp tính mạng, sức khoẻ và hành lý của hành khách bị thiệt hại thì bên vận chuyển phải bồi thường theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên vận chuyển không phải bồi thường thiệt hại về tính mạng, sức khoẻ và hành lý của hành khách nếu thiệt hại xảy ra hoàn toàn do lỗi của hành khách, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp hành khách vi phạm điều kiện vận chuyển đã thoả thuận, quy định của điều lệ vận chuyển mà gây thiệt hại cho bên vận chuyển hoặc người thứ ba thì phải bồi thường."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "trách nhiệm bồi thường"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:94b6e49c20b66b8add2ba79992adfcffedf3915e9fb21fb47a4df4e2eb64cf69"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "91-2015-QH13-dieu-456",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "456",
+  "article_title": "Thanh toán giá trị chênh lệch",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 2",
+  "section_title": "Hợp Đồng Trao Đổi Tài Sản",
+  "content": "Trường hợp tài sản trao đổi chênh lệch về giá trị thì các bên phải thanh toán cho nhau phần chênh lệch đó, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác.",
+  "content_html": "<p>Trường hợp tài sản trao đổi chênh lệch về giá trị thì các bên phải thanh toán cho nhau phần chênh lệch đó, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp tài sản trao đổi chênh lệch về giá trị thì các bên phải thanh toán cho nhau phần chênh lệch đó, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d2bd0e2001f6fde2cae792af3dbdf7963dc5d3f302491893adb08467acb8ec0d"
+}

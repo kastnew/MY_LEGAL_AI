@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-642",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "642",
+  "article_title": "Di chúc bị thất lạc, hư hại",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "1. Kể từ thời điểm mở thừa kế, nếu bản di chúc bị thất lạc hoặc bị hư hại đến mức không thể hiện được đầy đủ ý chí của người lập di chúc và cũng không có bằng chứng nào chứng minh được ý nguyện đích thực của người lập di chúc thì coi như không có di chúc và áp dụng các quy định về thừa kế theo pháp luật.\n2. Trường hợp di sản chưa chia mà tìm thấy di chúc thì di sản được chia theo di chúc.\n3. Trong thời hiệu yêu cầu chia di sản, trường hợp di sản đã chia mà tìm thấy di chúc thì phải chia lại theo di chúc nếu người thừa kế theo di chúc yêu cầu.",
+  "content_html": "<p>1. Kể từ thời điểm mở thừa kế, nếu bản di chúc bị thất lạc hoặc bị hư hại đến mức không thể hiện được đầy đủ ý chí của người lập di chúc và cũng không có bằng chứng nào chứng minh được ý nguyện đích thực của người lập di chúc thì coi như không có di chúc và áp dụng các quy định về thừa kế theo pháp luật.</p><p>2. Trường hợp di sản chưa chia mà tìm thấy di chúc thì di sản được chia theo di chúc.</p><p>3. Trong thời hiệu yêu cầu chia di sản, trường hợp di sản đã chia mà tìm thấy di chúc thì phải chia lại theo di chúc nếu người thừa kế theo di chúc yêu cầu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Kể từ thời điểm mở thừa kế, nếu bản di chúc bị thất lạc hoặc bị hư hại đến mức không thể hiện được đầy đủ ý chí của người lập di chúc và cũng không có bằng chứng nào chứng minh được ý nguyện đích thực của người lập di chúc thì coi như không có di chúc và áp dụng các quy định về thừa kế theo pháp luật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp di sản chưa chia mà tìm thấy di chúc thì di sản được chia theo di chúc."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trong thời hiệu yêu cầu chia di sản, trường hợp di sản đã chia mà tìm thấy di chúc thì phải chia lại theo di chúc nếu người thừa kế theo di chúc yêu cầu."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "thoi_hieu",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "thời hiệu",
+    "thừa kế",
+    "thừa kế theo di chúc",
+    "thừa kế theo pháp luật"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:abfe6335c2b9ad7cdc5cda2c1d671fb29662c94eaa6b8397e5bf4be159ca1a7e"
+}

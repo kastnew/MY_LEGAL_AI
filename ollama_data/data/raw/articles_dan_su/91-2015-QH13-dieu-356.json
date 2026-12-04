@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-356",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "356",
+  "article_title": "Trách nhiệm do không thực hiện nghĩa vụ giao vật",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 4",
+  "section_title": "Trách Nhiệm Dân Sự",
+  "content": "1. Trường hợp nghĩa vụ giao vật đặc định không được thực hiện thì bên bị vi phạm có quyền yêu cầu bên vi phạm phải giao đúng vật đó; nếu vật không còn hoặc bị hư hỏng thì phải thanh toán giá trị của vật.\n2. Trường hợp nghĩa vụ giao vật cùng loại không được thực hiện thì bên bị vi phạm có quyền yêu cầu bên vi phạm phải giao vật cùng loại khác; nếu không có vật cùng loại khác thay thế thì phải thanh toán giá trị của vật.\n3. Trường hợp việc vi phạm nghĩa vụ quy định tại khoản 1 và khoản 2 Điều này mà gây thiệt hại cho bên bị vi phạm thì bên vi phạm phải bồi thường thiệt hại.",
+  "content_html": "<p>1. Trường hợp nghĩa vụ giao vật đặc định không được thực hiện thì bên bị vi phạm có quyền yêu cầu bên vi phạm phải giao đúng vật đó; nếu vật không còn hoặc bị hư hỏng thì phải thanh toán giá trị của vật.</p><p>2. Trường hợp nghĩa vụ giao vật cùng loại không được thực hiện thì bên bị vi phạm có quyền yêu cầu bên vi phạm phải giao vật cùng loại khác; nếu không có vật cùng loại khác thay thế thì phải thanh toán giá trị của vật.</p><p>3. Trường hợp việc vi phạm nghĩa vụ quy định tại khoản 1 và khoản 2 Điều này mà gây thiệt hại cho bên bị vi phạm thì bên vi phạm phải bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp nghĩa vụ giao vật đặc định không được thực hiện thì bên bị vi phạm có quyền yêu cầu bên vi phạm phải giao đúng vật đó; nếu vật không còn hoặc bị hư hỏng thì phải thanh toán giá trị của vật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp nghĩa vụ giao vật cùng loại không được thực hiện thì bên bị vi phạm có quyền yêu cầu bên vi phạm phải giao vật cùng loại khác; nếu không có vật cùng loại khác thay thế thì phải thanh toán giá trị của vật."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp việc vi phạm nghĩa vụ quy định tại khoản 1 và khoản 2 Điều này mà gây thiệt hại cho bên bị vi phạm thì bên vi phạm phải bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:12b821dc059835e8164f5fdababe30c55cf737e2ff5ef7672e1d65e5169d75fc"
+}

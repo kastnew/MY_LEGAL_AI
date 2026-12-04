@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-635",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "635",
+  "article_title": "Di chúc có công chứng hoặc chứng thực",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "Người lập di chúc có thể yêu cầu công chứng hoặc chứng thực bản di chúc.",
+  "content_html": "<p>Người lập di chúc có thể yêu cầu công chứng hoặc chứng thực bản di chúc.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người lập di chúc có thể yêu cầu công chứng hoặc chứng thực bản di chúc."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "thừa kế",
+    "thừa kế theo di chúc"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:da30311e1c945e16d883e0a238ed8e0ed2f188456fd84f3b90202f8a7e6ebcc2"
+}

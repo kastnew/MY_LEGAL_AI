@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-493",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "493",
+  "article_title": "Trả lại tài sản thuê khoán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "Khi chấm dứt hợp đồng thuê khoán, bên thuê khoán phải trả lại tài sản thuê khoán ở tình trạng phù hợp với mức độ khấu hao đã thoả thuận; nếu làm mất giá trị hoặc giảm sút giá trị của tài sản thuê khoán thì phải bồi thường thiệt hại.",
+  "content_html": "<p>Khi chấm dứt hợp đồng thuê khoán, bên thuê khoán phải trả lại tài sản thuê khoán ở tình trạng phù hợp với mức độ khấu hao đã thoả thuận; nếu làm mất giá trị hoặc giảm sút giá trị của tài sản thuê khoán thì phải bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi chấm dứt hợp đồng thuê khoán, bên thuê khoán phải trả lại tài sản thuê khoán ở tình trạng phù hợp với mức độ khấu hao đã thoả thuận; nếu làm mất giá trị hoặc giảm sút giá trị của tài sản thuê khoán thì phải bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:e0cccae2dfa9ee3f1544fdec102105f59de6a50c01c9502ead259cd6905fd0f3"
+}

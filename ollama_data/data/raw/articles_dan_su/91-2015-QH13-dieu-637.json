@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-637",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "637",
+  "article_title": "Người không được công chứng, chứng thực di chúc",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "Công chứng viên, người có thẩm quyền của Uỷ ban nhân dân cấp xã không được công chứng, chứng thực đối với di chúc nếu thuộc một trong các trường hợp sau đây:\n1. Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc.\n2. Người có cha, mẹ, vợ hoặc chồng, con là người thừa kế theo di chúc hoặc theo pháp luật.\n3. Người có quyền, nghĩa vụ về tài sản liên quan tới nội dung di chúc.",
+  "content_html": "<p>Công chứng viên, người có thẩm quyền của Uỷ ban nhân dân cấp xã không được công chứng, chứng thực đối với di chúc nếu thuộc một trong các trường hợp sau đây:</p><p>1. Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc.</p><p>2. Người có cha, mẹ, vợ hoặc chồng, con là người thừa kế theo di chúc hoặc theo pháp luật.</p><p>3. Người có quyền, nghĩa vụ về tài sản liên quan tới nội dung di chúc.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người có cha, mẹ, vợ hoặc chồng, con là người thừa kế theo di chúc hoặc theo pháp luật."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người có quyền, nghĩa vụ về tài sản liên quan tới nội dung di chúc."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "nghia_vu_dan_su",
+    "tai_san",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "nghĩa vụ",
+    "thừa kế",
+    "thừa kế theo di chúc",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:59fbaa9396d265d1f841041e01417eebc521079c5d3e4a232e614465a8c4fa94"
+}

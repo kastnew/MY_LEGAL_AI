@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-501",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "501",
+  "article_title": "Nội dung của hợp đồng về quyền sử dụng đất",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng Về Quyền Sử Dụng Đất",
+  "content": "1. Quy định chung về hợp đồng và nội dung của hợp đồng thông dụng có liên quan trong Bộ luật này cũng được áp dụng với hợp đồng về quyền sử dụng đất, trừ trường hợp pháp luật có quy định khác.\n2. Nội dung của hợp đồng về quyền sử dụng đất không được trái với quy định về mục đích sử dụng, thời hạn sử dụng đất, quy hoạch, kế hoạch sử dụng đất và các quyền, nghĩa vụ khác theo quy định của pháp luật về đất đai và quy định khác của pháp luật có liên quan.",
+  "content_html": "<p>1. Quy định chung về hợp đồng và nội dung của hợp đồng thông dụng có liên quan trong Bộ luật này cũng được áp dụng với hợp đồng về quyền sử dụng đất, trừ trường hợp pháp luật có quy định khác.</p><p>2. Nội dung của hợp đồng về quyền sử dụng đất không được trái với quy định về mục đích sử dụng, thời hạn sử dụng đất, quy hoạch, kế hoạch sử dụng đất và các quyền, nghĩa vụ khác theo quy định của pháp luật về đất đai và quy định khác của pháp luật có liên quan.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quy định chung về hợp đồng và nội dung của hợp đồng thông dụng có liên quan trong Bộ luật này cũng được áp dụng với hợp đồng về quyền sử dụng đất, trừ trường hợp pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Nội dung của hợp đồng về quyền sử dụng đất không được trái với quy định về mục đích sử dụng, thời hạn sử dụng đất, quy hoạch, kế hoạch sử dụng đất và các quyền, nghĩa vụ khác theo quy định của pháp luật về đất đai và quy định khác của pháp luật có liên quan."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "hợp đồng về quyền sử dụng đất",
+    "nghĩa vụ",
+    "sử dụng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:20f7607a3bc8f393b79331798e6643fdf7b8e6bb44a250788c5b5e2acf26b898"
+}

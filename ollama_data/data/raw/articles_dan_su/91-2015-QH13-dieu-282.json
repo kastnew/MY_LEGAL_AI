@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-282",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "282",
+  "article_title": "Thực hiện nghĩa vụ theo định kỳ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Thực Hiện Nghĩa Vụ",
+  "content": "Nghĩa vụ được thực hiện theo định kỳ theo thoả thuận, theo quy định của pháp luật hoặc quyết định của cơ quan có thẩm quyền.\nViệc chậm thực hiện nghĩa vụ theo từng kỳ cũng bị coi là chậm thực hiện nghĩa vụ.",
+  "content_html": "<p>Nghĩa vụ được thực hiện theo định kỳ theo thoả thuận, theo quy định của pháp luật hoặc quyết định của cơ quan có thẩm quyền.</p><p>Việc chậm thực hiện nghĩa vụ theo từng kỳ cũng bị coi là chậm thực hiện nghĩa vụ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ được thực hiện theo định kỳ theo thoả thuận, theo quy định của pháp luật hoặc quyết định của cơ quan có thẩm quyền."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc chậm thực hiện nghĩa vụ theo từng kỳ cũng bị coi là chậm thực hiện nghĩa vụ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c2c84d54dc3b927a8fef1df5765217702d72fe9d9e65d450606aee5ecca77c82"
+}

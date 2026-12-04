@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-298",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "298",
+  "article_title": "Đăng ký biện pháp bảo đảm",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Biện pháp bảo đảm được đăng ký theo thoả thuận hoặc theo quy định của luật.\nViệc đăng ký là điều kiện để giao dịch bảo đảm có hiệu lực chỉ trong trường hợp luật có quy định.\n2. Trường hợp được đăng ký thì biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm đăng ký.\n3. Việc đăng ký biện pháp bảo đảm được thực hiện theo quy định của pháp luật về đăng ký biện pháp bảo đảm.",
+  "content_html": "<p>1. Biện pháp bảo đảm được đăng ký theo thoả thuận hoặc theo quy định của luật.</p><p>Việc đăng ký là điều kiện để giao dịch bảo đảm có hiệu lực chỉ trong trường hợp luật có quy định.</p><p>2. Trường hợp được đăng ký thì biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm đăng ký.</p><p>3. Việc đăng ký biện pháp bảo đảm được thực hiện theo quy định của pháp luật về đăng ký biện pháp bảo đảm.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Biện pháp bảo đảm được đăng ký theo thoả thuận hoặc theo quy định của luật.\nViệc đăng ký là điều kiện để giao dịch bảo đảm có hiệu lực chỉ trong trường hợp luật có quy định."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp được đăng ký thì biện pháp bảo đảm phát sinh hiệu lực đối kháng với người thứ ba kể từ thời điểm đăng ký."
+    },
+    {
+      "clause_number": "3",
+      "content": "Việc đăng ký biện pháp bảo đảm được thực hiện theo quy định của pháp luật về đăng ký biện pháp bảo đảm."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:01db5136cf6457cc1711d23e4bf6259d267f86649c35410ada9e63874eb10db7"
+}

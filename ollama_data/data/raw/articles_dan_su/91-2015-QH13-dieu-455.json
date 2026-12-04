@@ -1,0 +1,68 @@
+{
+  "id": "91-2015-QH13-dieu-455",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "455",
+  "article_title": "Hợp đồng trao đổi tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 2",
+  "section_title": "Hợp Đồng Trao Đổi Tài Sản",
+  "content": "1. Hợp đồng trao đổi tài sản là sự thoả thuận giữa các bên, theo đó các bên giao tài sản và chuyển quyền sở hữu đối với tài sản cho nhau.\n2. Hợp đồng trao đổi tài sản phải được lập thành văn bản, có công chứng, chứng thực hoặc đăng ký, nếu pháp luật có quy định.\n3. Trường hợp một bên trao đổi cho bên kia tài sản không thuộc quyền sở hữu của mình hoặc không được chủ sở hữu ủy quyền thì bên kia có quyền hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại.\n4. Mỗi bên đều được coi là người bán đối với tài sản giao cho bên kia và là người mua đối với tài sản nhận về. Các quy định về hợp đồng mua bán từ Điều 430 đến Điều 439, từ Điều 441 đến Điều 449 và Điều 454 của Bộ luật này cũng được áp dụng đối với hợp đồng trao đổi tài sản.",
+  "content_html": "<p>1. Hợp đồng trao đổi tài sản là sự thoả thuận giữa các bên, theo đó các bên giao tài sản và chuyển quyền sở hữu đối với tài sản cho nhau.</p><p>2. Hợp đồng trao đổi tài sản phải được lập thành văn bản, có công chứng, chứng thực hoặc đăng ký, nếu pháp luật có quy định.</p><p>3. Trường hợp một bên trao đổi cho bên kia tài sản không thuộc quyền sở hữu của mình hoặc không được chủ sở hữu ủy quyền thì bên kia có quyền hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại.</p><p>4. Mỗi bên đều được coi là người bán đối với tài sản giao cho bên kia và là người mua đối với tài sản nhận về. Các quy định về hợp đồng mua bán từ Điều 430 đến Điều 439, từ Điều 441 đến Điều 449 và Điều 454 của Bộ luật này cũng được áp dụng đối với hợp đồng trao đổi tài sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Hợp đồng trao đổi tài sản là sự thoả thuận giữa các bên, theo đó các bên giao tài sản và chuyển quyền sở hữu đối với tài sản cho nhau."
+    },
+    {
+      "clause_number": "2",
+      "content": "Hợp đồng trao đổi tài sản phải được lập thành văn bản, có công chứng, chứng thực hoặc đăng ký, nếu pháp luật có quy định."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp một bên trao đổi cho bên kia tài sản không thuộc quyền sở hữu của mình hoặc không được chủ sở hữu ủy quyền thì bên kia có quyền hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại."
+    },
+    {
+      "clause_number": "4",
+      "content": "Mỗi bên đều được coi là người bán đối với tài sản giao cho bên kia và là người mua đối với tài sản nhận về. Các quy định về hợp đồng mua bán từ Điều 430 đến Điều 439, từ Điều 441 đến Điều 449 và Điều 454 của Bộ luật này cũng được áp dụng đối với hợp đồng trao đổi tài sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-430",
+    "91-2015-QH13-dieu-439",
+    "91-2015-QH13-dieu-441",
+    "91-2015-QH13-dieu-449",
+    "91-2015-QH13-dieu-454"
+  ],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_mua_ban",
+    "hop_dong_uy_quyen",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "hợp đồng trao đổi tài sản",
+    "hủy bỏ hợp đồng",
+    "quyền sở hữu",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:8af2860a443ba5381f52e8e23cc39e2ce18d0374a813d00312b69142c26eefde"
+}

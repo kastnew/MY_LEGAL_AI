@@ -1,0 +1,41 @@
+{
+  "id": "91-2015-QH13-dieu-689",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "689",
+  "article_title": "Hiệu lực thi hành",
+  "part": "Phần Thứ Sáu",
+  "part_title": "Điều Khoản Thi Hành",
+  "chapter": null,
+  "chapter_title": null,
+  "section": null,
+  "section_title": null,
+  "content": "Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2017.\nBộ luật dân sự số 33/2005/QH11 hết hiệu lực kể từ ngày Bộ luật này có hiệu lực.",
+  "content_html": "<p>Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2017.</p><p>Bộ luật dân sự số 33/2005/QH11 hết hiệu lực kể từ ngày Bộ luật này có hiệu lực.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2017."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bộ luật dân sự số 33/2005/QH11 hết hiệu lực kể từ ngày Bộ luật này có hiệu lực."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su"
+  ],
+  "keywords": [],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:9a9aada7577986650ff376cf4320eb22ccf2633c43908edee736559a514c6c7c"
+}

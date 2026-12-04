@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-445",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "445",
+  "article_title": "Bảo đảm chất lượng vật mua bán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 1",
+  "section_title": "Hợp Đồng Mua Bán Tài Sản",
+  "content": "1. Bên bán phải bảo đảm giá trị sử dụng hoặc các đặc tính của vật mua bán; nếu sau khi mua mà bên mua phát hiện khuyết tật làm mất giá trị hoặc giảm sút giá trị sử dụng của vật đã mua thì phải báo ngay cho bên bán khi phát hiện ra khuyết tật và có quyền yêu cầu bên bán sửa chữa, đổi vật có khuyết tật lấy vật khác, giảm giá và bồi thường thiệt hại, trừ trường hợp có thoả thuận khác.\n2. Bên bán phải bảo đảm vật bán phù hợp với sự mô tả trên bao bì, nhãn hiệu hàng hoá hoặc phù hợp với mẫu mà bên mua đã lựa chọn.\n3. Bên bán không chịu trách nhiệm về khuyết tật của vật trong trường hợp sau đây:\na) Khuyết tật mà bên mua đã biết hoặc phải biết khi mua;\nb) Vật bán đấu giá, vật bán ở cửa hàng đồ cũ;\nc) Bên mua có lỗi gây ra khuyết tật của vật.",
+  "content_html": "<p>1. Bên bán phải bảo đảm giá trị sử dụng hoặc các đặc tính của vật mua bán; nếu sau khi mua mà bên mua phát hiện khuyết tật làm mất giá trị hoặc giảm sút giá trị sử dụng của vật đã mua thì phải báo ngay cho bên bán khi phát hiện ra khuyết tật và có quyền yêu cầu bên bán sửa chữa, đổi vật có khuyết tật lấy vật khác, giảm giá và bồi thường thiệt hại, trừ trường hợp có thoả thuận khác.</p><p>2. Bên bán phải bảo đảm vật bán phù hợp với sự mô tả trên bao bì, nhãn hiệu hàng hoá hoặc phù hợp với mẫu mà bên mua đã lựa chọn.</p><p>3. Bên bán không chịu trách nhiệm về khuyết tật của vật trong trường hợp sau đây:</p><p>a) Khuyết tật mà bên mua đã biết hoặc phải biết khi mua;</p><p>b) Vật bán đấu giá, vật bán ở cửa hàng đồ cũ;</p><p>c) Bên mua có lỗi gây ra khuyết tật của vật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên bán phải bảo đảm giá trị sử dụng hoặc các đặc tính của vật mua bán; nếu sau khi mua mà bên mua phát hiện khuyết tật làm mất giá trị hoặc giảm sút giá trị sử dụng của vật đã mua thì phải báo ngay cho bên bán khi phát hiện ra khuyết tật và có quyền yêu cầu bên bán sửa chữa, đổi vật có khuyết tật lấy vật khác, giảm giá và bồi thường thiệt hại, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên bán phải bảo đảm vật bán phù hợp với sự mô tả trên bao bì, nhãn hiệu hàng hoá hoặc phù hợp với mẫu mà bên mua đã lựa chọn."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bên bán không chịu trách nhiệm về khuyết tật của vật trong trường hợp sau đây:\na) Khuyết tật mà bên mua đã biết hoặc phải biết khi mua;\nb) Vật bán đấu giá, vật bán ở cửa hàng đồ cũ;\nc) Bên mua có lỗi gây ra khuyết tật của vật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_mua_ban"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "sử dụng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b2be827f95b9f63e4b5332071714af731056078a09afed21095a05899a28a881"
+}

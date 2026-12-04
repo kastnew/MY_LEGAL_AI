@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-212",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "212",
+  "article_title": "Sở hữu chung của các thành viên gia đình",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiii",
+  "chapter_title": "Quyền Sở Hữu",
+  "section": "Mục 2",
+  "section_title": "Hình Thức Sở Hữu",
+  "content": "1. Tài sản của các thành viên gia đình cùng sống chung gồm tài sản do các thành viên đóng góp, cùng nhau tạo lập nên và những tài sản khác được xác lập quyền sở hữu theo quy định của Bộ luật này và luật khác có liên quan.\n2. Việc chiếm hữu, sử dụng, định đoạt tài sản chung của các thành viên gia đình được thực hiện theo phương thức thỏa thuận. Trường hợp định đoạt tài sản là bất động sản, động sản có đăng ký, tài sản là nguồn thu nhập chủ yếu của gia đình phải có sự thỏa thuận của tất cả các thành viên gia đình là người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp luật có quy định khác.\nTrường hợp không có thỏa thuận thì áp dụng quy định về sở hữu chung theo phần được quy định tại Bộ luật này và luật khác có liên quan, trừ trường hợp quy định tại Điều 213 của Bộ luật này.",
+  "content_html": "<p>1. Tài sản của các thành viên gia đình cùng sống chung gồm tài sản do các thành viên đóng góp, cùng nhau tạo lập nên và những tài sản khác được xác lập quyền sở hữu theo quy định của Bộ luật này và luật khác có liên quan.</p><p>2. Việc chiếm hữu, sử dụng, định đoạt tài sản chung của các thành viên gia đình được thực hiện theo phương thức thỏa thuận. Trường hợp định đoạt tài sản là bất động sản, động sản có đăng ký, tài sản là nguồn thu nhập chủ yếu của gia đình phải có sự thỏa thuận của tất cả các thành viên gia đình là người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp luật có quy định khác.</p><p>Trường hợp không có thỏa thuận thì áp dụng quy định về sở hữu chung theo phần được quy định tại Bộ luật này và luật khác có liên quan, trừ trường hợp quy định tại Điều 213 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tài sản của các thành viên gia đình cùng sống chung gồm tài sản do các thành viên đóng góp, cùng nhau tạo lập nên và những tài sản khác được xác lập quyền sở hữu theo quy định của Bộ luật này và luật khác có liên quan."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc chiếm hữu, sử dụng, định đoạt tài sản chung của các thành viên gia đình được thực hiện theo phương thức thỏa thuận. Trường hợp định đoạt tài sản là bất động sản, động sản có đăng ký, tài sản là nguồn thu nhập chủ yếu của gia đình phải có sự thỏa thuận của tất cả các thành viên gia đình là người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp luật có quy định khác.\nTrường hợp không có thỏa thuận thì áp dụng quy định về sở hữu chung theo phần được quy định tại Bộ luật này và luật khác có liên quan, trừ trường hợp quy định tại Điều 213 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-213"
+  ],
+  "tags": [
+    "chiem_huu",
+    "dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "bất động sản",
+    "chiếm hữu",
+    "năng lực hành vi",
+    "quyền sở hữu",
+    "sử dụng",
+    "tài sản",
+    "định đoạt",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ade9fa441463409bfef80344fbb77bd0f7a14de021f5dab061ce3dde0d3a3fdf"
+}

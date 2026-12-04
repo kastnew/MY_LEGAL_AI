@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-595",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "595",
+  "article_title": "Bồi thường thiệt hại trong trường hợp vượt quá yêu cầu của tình thế cấp thiết",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xx",
+  "chapter_title": "Trách Nhiệm Bồi Thường Thiệt Hại Ngoài Hợp Đồng",
+  "section": "Mục 3",
+  "section_title": "Bồi Thường Thiệt Hại Trong Một Số Trường Hợp Cụ Thể",
+  "content": "1. Trường hợp thiệt hại xảy ra do vượt quá yêu cầu của tình thế cấp thiết thì người gây thiệt hại phải bồi thường phần thiệt hại xảy ra do vượt quá yêu cầu của tình thế cấp thiết cho người bị thiệt hại.\n2. Người đã gây ra tình thế cấp thiết dẫn đến thiệt hại xảy ra thì phải bồi thường cho người bị thiệt hại.",
+  "content_html": "<p>1. Trường hợp thiệt hại xảy ra do vượt quá yêu cầu của tình thế cấp thiết thì người gây thiệt hại phải bồi thường phần thiệt hại xảy ra do vượt quá yêu cầu của tình thế cấp thiết cho người bị thiệt hại.</p><p>2. Người đã gây ra tình thế cấp thiết dẫn đến thiệt hại xảy ra thì phải bồi thường cho người bị thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp thiệt hại xảy ra do vượt quá yêu cầu của tình thế cấp thiết thì người gây thiệt hại phải bồi thường phần thiệt hại xảy ra do vượt quá yêu cầu của tình thế cấp thiết cho người bị thiệt hại."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người đã gây ra tình thế cấp thiết dẫn đến thiệt hại xảy ra thì phải bồi thường cho người bị thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "bồi thường thiệt hại ngoài hợp đồng",
+    "hợp đồng",
+    "trách nhiệm bồi thường"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:dda002ebe49b7ca0d99b00c895d976a3beab039d2550482fe4ae1ac96a8d5a76"
+}

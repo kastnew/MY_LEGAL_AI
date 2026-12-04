@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-557",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "557",
+  "article_title": "Nghĩa vụ của bên giữ tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 12",
+  "section_title": "Hợp Đồng Gửi Giữ Tài Sản",
+  "content": "1. Bảo quản tài sản theo đúng thoả thuận, trả lại tài sản cho bên gửi theo đúng tình trạng như khi nhận giữ.\n2. Chỉ được thay đổi cách bảo quản tài sản nếu việc thay đổi là cần thiết nhằm bảo quản tốt hơn tài sản đó, nhưng phải báo ngay cho bên gửi biết về việc thay đổi.\n3. Thông báo kịp thời cho bên gửi biết về nguy cơ hư hỏng, tiêu hủy tài sản do tính chất của tài sản đó và yêu cầu bên gửi cho biết cách giải quyết trong một thời hạn; nếu hết thời hạn đó mà bên gửi không trả lời thì bên giữ có quyền thực hiện các biện pháp cần thiết để bảo quản và yêu cầu bên gửi thanh toán chi phí.\n4. Phải bồi thường thiệt hại, nếu làm mất, hư hỏng tài sản gửi giữ, trừ trường hợp bất khả kháng.",
+  "content_html": "<p>1. Bảo quản tài sản theo đúng thoả thuận, trả lại tài sản cho bên gửi theo đúng tình trạng như khi nhận giữ.</p><p>2. Chỉ được thay đổi cách bảo quản tài sản nếu việc thay đổi là cần thiết nhằm bảo quản tốt hơn tài sản đó, nhưng phải báo ngay cho bên gửi biết về việc thay đổi.</p><p>3. Thông báo kịp thời cho bên gửi biết về nguy cơ hư hỏng, tiêu hủy tài sản do tính chất của tài sản đó và yêu cầu bên gửi cho biết cách giải quyết trong một thời hạn; nếu hết thời hạn đó mà bên gửi không trả lời thì bên giữ có quyền thực hiện các biện pháp cần thiết để bảo quản và yêu cầu bên gửi thanh toán chi phí.</p><p>4. Phải bồi thường thiệt hại, nếu làm mất, hư hỏng tài sản gửi giữ, trừ trường hợp bất khả kháng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bảo quản tài sản theo đúng thoả thuận, trả lại tài sản cho bên gửi theo đúng tình trạng như khi nhận giữ."
+    },
+    {
+      "clause_number": "2",
+      "content": "Chỉ được thay đổi cách bảo quản tài sản nếu việc thay đổi là cần thiết nhằm bảo quản tốt hơn tài sản đó, nhưng phải báo ngay cho bên gửi biết về việc thay đổi."
+    },
+    {
+      "clause_number": "3",
+      "content": "Thông báo kịp thời cho bên gửi biết về nguy cơ hư hỏng, tiêu hủy tài sản do tính chất của tài sản đó và yêu cầu bên gửi cho biết cách giải quyết trong một thời hạn; nếu hết thời hạn đó mà bên gửi không trả lời thì bên giữ có quyền thực hiện các biện pháp cần thiết để bảo quản và yêu cầu bên gửi thanh toán chi phí."
+    },
+    {
+      "clause_number": "4",
+      "content": "Phải bồi thường thiệt hại, nếu làm mất, hư hỏng tài sản gửi giữ, trừ trường hợp bất khả kháng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:bbc61487620243d6e28ffebbc6fbb630fe31e305f468f7ed6101fc90cc724178"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-421",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "421",
+  "article_title": "Sửa đổi hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Các bên có thể thoả thuận sửa đổi hợp đồng.\n2. Hợp đồng có thể được sửa đổi theo quy định tại Điều 420 của Bộ luật này.\n3. Hợp đồng sửa đổi phải tuân theo hình thức của hợp đồng ban đầu.",
+  "content_html": "<p>1. Các bên có thể thoả thuận sửa đổi hợp đồng.</p><p>2. Hợp đồng có thể được sửa đổi theo quy định tại Điều 420 của Bộ luật này.</p><p>3. Hợp đồng sửa đổi phải tuân theo hình thức của hợp đồng ban đầu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Các bên có thể thoả thuận sửa đổi hợp đồng."
+    },
+    {
+      "clause_number": "2",
+      "content": "Hợp đồng có thể được sửa đổi theo quy định tại Điều 420 của Bộ luật này."
+    },
+    {
+      "clause_number": "3",
+      "content": "Hợp đồng sửa đổi phải tuân theo hình thức của hợp đồng ban đầu."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-420"
+  ],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:3abe74e9af2029b6fc15d867523d797003ac17dd480f12ed23fdde01595ee442"
+}

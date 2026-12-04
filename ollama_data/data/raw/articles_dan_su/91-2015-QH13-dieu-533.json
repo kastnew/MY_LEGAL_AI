@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-533",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "533",
+  "article_title": "Cước phí vận chuyển",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Mức cước phí vận chuyển do các bên thoả thuận; nếu pháp luật có quy định về mức cước phí vận chuyển thì áp dụng mức cước phí đó.\n2. Bên thuê vận chuyển phải thanh toán đủ cước phí vận chuyển sau khi tài sản được chuyển lên phương tiện vận chuyển, trừ trường hợp có thoả thuận khác.",
+  "content_html": "<p>1. Mức cước phí vận chuyển do các bên thoả thuận; nếu pháp luật có quy định về mức cước phí vận chuyển thì áp dụng mức cước phí đó.</p><p>2. Bên thuê vận chuyển phải thanh toán đủ cước phí vận chuyển sau khi tài sản được chuyển lên phương tiện vận chuyển, trừ trường hợp có thoả thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Mức cước phí vận chuyển do các bên thoả thuận; nếu pháp luật có quy định về mức cước phí vận chuyển thì áp dụng mức cước phí đó."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên thuê vận chuyển phải thanh toán đủ cước phí vận chuyển sau khi tài sản được chuyển lên phương tiện vận chuyển, trừ trường hợp có thoả thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c6f34c3dbe7152beeb288c0ec4505374bf5e4168f494e75e30337842bbc93806"
+}

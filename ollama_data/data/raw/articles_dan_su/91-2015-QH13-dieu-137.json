@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-137",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "137",
+  "article_title": "Đại diện theo pháp luật của pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Ix",
+  "chapter_title": "Đại Diện",
+  "section": null,
+  "section_title": null,
+  "content": "1. Người đại diện theo pháp luật của pháp nhân bao gồm:\na) Người được pháp nhân chỉ định theo điều lệ;\nb) Người có thẩm quyền đại diện theo quy định của pháp luật;\nc) Người do Tòa án chỉ định trong quá trình tố tụng tại Tòa án.\n2. Một pháp nhân có thể có nhiều người đại diện theo pháp luật và mỗi người đại diện có quyền đại diện cho pháp nhân theo quy định tại Điều 140 và Điều 141 của Bộ luật này.",
+  "content_html": "<p>1. Người đại diện theo pháp luật của pháp nhân bao gồm:</p><p>a) Người được pháp nhân chỉ định theo điều lệ;</p><p>b) Người có thẩm quyền đại diện theo quy định của pháp luật;</p><p>c) Người do Tòa án chỉ định trong quá trình tố tụng tại Tòa án.</p><p>2. Một pháp nhân có thể có nhiều người đại diện theo pháp luật và mỗi người đại diện có quyền đại diện cho pháp nhân theo quy định tại Điều 140 và Điều 141 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người đại diện theo pháp luật của pháp nhân bao gồm:\na) Người được pháp nhân chỉ định theo điều lệ;\nb) Người có thẩm quyền đại diện theo quy định của pháp luật;\nc) Người do Tòa án chỉ định trong quá trình tố tụng tại Tòa án."
+    },
+    {
+      "clause_number": "2",
+      "content": "Một pháp nhân có thể có nhiều người đại diện theo pháp luật và mỗi người đại diện có quyền đại diện cho pháp nhân theo quy định tại Điều 140 và Điều 141 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-140",
+    "91-2015-QH13-dieu-141"
+  ],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "đại diện",
+    "đại diện theo pháp luật"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:1481ad658d23aaedb777d03ecc926526ba566a83524e27b1c673ab49aa945643"
+}

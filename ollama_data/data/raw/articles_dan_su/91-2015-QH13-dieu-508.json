@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-508",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "508",
+  "article_title": "Xác lập, thực hiện giao dịch dân sự",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 8",
+  "section_title": "Hợp Đồng Hợp Tác",
+  "content": "1. Trường hợp các thành viên hợp tác cử người đại diện thì người này là người đại diện trong xác lập, thực hiện giao dịch dân sự.\n2. Trường hợp các thành viên hợp tác không cử ra người đại diện thì các thành viên hợp tác phải cùng tham gia xác lập, thực hiện giao dịch dân sự, trừ trường hợp có thỏa thuận khác.\n3. Giao dịch dân sự do chủ thể quy định tại khoản 1 và khoản 2 Điều này xác lập, thực hiện làm phát sinh quyền, nghĩa vụ của tất cả thành viên hợp tác.",
+  "content_html": "<p>1. Trường hợp các thành viên hợp tác cử người đại diện thì người này là người đại diện trong xác lập, thực hiện giao dịch dân sự.</p><p>2. Trường hợp các thành viên hợp tác không cử ra người đại diện thì các thành viên hợp tác phải cùng tham gia xác lập, thực hiện giao dịch dân sự, trừ trường hợp có thỏa thuận khác.</p><p>3. Giao dịch dân sự do chủ thể quy định tại khoản 1 và khoản 2 Điều này xác lập, thực hiện làm phát sinh quyền, nghĩa vụ của tất cả thành viên hợp tác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp các thành viên hợp tác cử người đại diện thì người này là người đại diện trong xác lập, thực hiện giao dịch dân sự."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp các thành viên hợp tác không cử ra người đại diện thì các thành viên hợp tác phải cùng tham gia xác lập, thực hiện giao dịch dân sự, trừ trường hợp có thỏa thuận khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Giao dịch dân sự do chủ thể quy định tại khoản 1 và khoản 2 Điều này xác lập, thực hiện làm phát sinh quyền, nghĩa vụ của tất cả thành viên hợp tác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "giao_dich_dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "hợp đồng",
+    "nghĩa vụ",
+    "đại diện"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:506f54086d5fcab6144467737701f6ca64374a682eb94e4ad7ece093056e4195"
+}

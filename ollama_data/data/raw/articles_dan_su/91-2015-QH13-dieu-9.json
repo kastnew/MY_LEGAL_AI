@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-9",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "9",
+  "article_title": "Thực hiện quyền dân sự",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Ii",
+  "chapter_title": "Xác Lập, Thực Hiện Và Bảo Vệ Quyền Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "1. Cá nhân, pháp nhân thực hiện quyền dân sự theo ý chí của mình, không được trái với quy định tại Điều 3 và Điều 10 của Bộ luật này.\n2. Việc cá nhân, pháp nhân không thực hiện quyền dân sự của mình không phải là căn cứ làm chấm dứt quyền, trừ trường hợp luật có quy định khác.",
+  "content_html": "<p>1. Cá nhân, pháp nhân thực hiện quyền dân sự theo ý chí của mình, không được trái với quy định tại Điều 3 và Điều 10 của Bộ luật này.</p><p>2. Việc cá nhân, pháp nhân không thực hiện quyền dân sự của mình không phải là căn cứ làm chấm dứt quyền, trừ trường hợp luật có quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cá nhân, pháp nhân thực hiện quyền dân sự theo ý chí của mình, không được trái với quy định tại Điều 3 và Điều 10 của Bộ luật này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc cá nhân, pháp nhân không thực hiện quyền dân sự của mình không phải là căn cứ làm chấm dứt quyền, trừ trường hợp luật có quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-10",
+    "91-2015-QH13-dieu-3"
+  ],
+  "tags": [
+    "dan_su",
+    "phap_nhan",
+    "quyen_dan_su"
+  ],
+  "keywords": [
+    "bảo vệ quyền dân sự",
+    "pháp nhân",
+    "quyền dân sự"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c4c2933853faf13a367be889432089c629a666f1171ed08f8d1b385b8d56e46f"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-135",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "135",
+  "article_title": "Căn cứ xác lập quyền đại diện",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Ix",
+  "chapter_title": "Đại Diện",
+  "section": null,
+  "section_title": null,
+  "content": "Quyền đại diện được xác lập theo ủy quyền giữa người được đại diện và người đại diện (sau đây gọi là đại diện theo ủy quyền); theo quyết định của cơ quan nhà nước có thẩm quyền, theo điều lệ của pháp nhân hoặc theo quy định của pháp luật (sau đây gọi chung là đại diện theo pháp luật).",
+  "content_html": "<p>Quyền đại diện được xác lập theo ủy quyền giữa người được đại diện và người đại diện (sau đây gọi là đại diện theo ủy quyền); theo quyết định của cơ quan nhà nước có thẩm quyền, theo điều lệ của pháp nhân hoặc theo quy định của pháp luật (sau đây gọi chung là đại diện theo pháp luật).</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quyền đại diện được xác lập theo ủy quyền giữa người được đại diện và người đại diện (sau đây gọi là đại diện theo ủy quyền); theo quyết định của cơ quan nhà nước có thẩm quyền, theo điều lệ của pháp nhân hoặc theo quy định của pháp luật (sau đây gọi chung là đại diện theo pháp luật)."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "hop_dong_uy_quyen",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "đại diện",
+    "đại diện theo pháp luật",
+    "đại diện theo ủy quyền"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c9294b284777d70a53fba5a15ae29ac0133fb03d0bcdf1ecef91ae93a1f34fd3"
+}

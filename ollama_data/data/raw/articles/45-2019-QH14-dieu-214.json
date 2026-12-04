@@ -1,0 +1,55 @@
+{
+  "id": "45-2019-QH14-dieu-214",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "214",
+  "article_title": "Nội dung thanh tra lao động",
+  "chapter": "Chương XVI",
+  "chapter_title": "Thanh tra lao động, xử lý vi phạm pháp luật về lao động",
+  "section": null,
+  "section_title": null,
+  "content": "1. Thanh tra việc chấp hành quy định của pháp luật về lao động.\n2. Điều tra tai nạn lao động và vi phạm an toàn, vệ sinh lao động.\n3. Tham gia hướng dẫn áp dụng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động, an toàn, vệ sinh lao động.\n4. Giải quyết khiếu nại, tố cáo về lao động theo quy định của pháp luật.\n5. Xử lý theo thẩm quyền và kiến nghị cơ quan có thẩm quyền xử lý vi phạm pháp luật về lao động.",
+  "content_html": "<p>1. Thanh tra việc chấp hành quy định của pháp luật về lao động.</p><p>2. Điều tra tai nạn lao động và vi phạm an toàn, vệ sinh lao động.</p><p>3. Tham gia hướng dẫn áp dụng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động, an toàn, vệ sinh lao động.</p><p>4. Giải quyết khiếu nại, tố cáo về lao động theo quy định của pháp luật.</p><p>5. Xử lý theo thẩm quyền và kiến nghị cơ quan có thẩm quyền xử lý vi phạm pháp luật về lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thanh tra việc chấp hành quy định của pháp luật về lao động."
+    },
+    {
+      "clause_number": "2",
+      "content": "Điều tra tai nạn lao động và vi phạm an toàn, vệ sinh lao động."
+    },
+    {
+      "clause_number": "3",
+      "content": "Tham gia hướng dẫn áp dụng hệ thống tiêu chuẩn, quy chuẩn kỹ thuật về điều kiện lao động, an toàn, vệ sinh lao động."
+    },
+    {
+      "clause_number": "4",
+      "content": "Giải quyết khiếu nại, tố cáo về lao động theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "5",
+      "content": "Xử lý theo thẩm quyền và kiến nghị cơ quan có thẩm quyền xử lý vi phạm pháp luật về lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "an_toan_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "tai nạn lao động",
+    "vệ sinh lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:279891dd01ce8574e75f6609ed7a6011b6880ddc4043cf2593b0863f24ee3ff4"
+}

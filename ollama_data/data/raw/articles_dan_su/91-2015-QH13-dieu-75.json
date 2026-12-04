@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-75",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "75",
+  "article_title": "Pháp nhân thương mại",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Pháp nhân thương mại là pháp nhân có mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên.\n2. Pháp nhân thương mại bao gồm doanh nghiệp và các tổ chức kinh tế khác.\n3. Việc thành lập, hoạt động và chấm dứt pháp nhân thương mại được thực hiện theo quy định của Bộ luật này, Luật doanh nghiệp và quy định khác của pháp luật có liên quan.",
+  "content_html": "<p>1. Pháp nhân thương mại là pháp nhân có mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên.</p><p>2. Pháp nhân thương mại bao gồm doanh nghiệp và các tổ chức kinh tế khác.</p><p>3. Việc thành lập, hoạt động và chấm dứt pháp nhân thương mại được thực hiện theo quy định của Bộ luật này, Luật doanh nghiệp và quy định khác của pháp luật có liên quan.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Pháp nhân thương mại là pháp nhân có mục tiêu chính là tìm kiếm lợi nhuận và lợi nhuận được chia cho các thành viên."
+    },
+    {
+      "clause_number": "2",
+      "content": "Pháp nhân thương mại bao gồm doanh nghiệp và các tổ chức kinh tế khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Việc thành lập, hoạt động và chấm dứt pháp nhân thương mại được thực hiện theo quy định của Bộ luật này, Luật doanh nghiệp và quy định khác của pháp luật có liên quan."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân",
+    "pháp nhân thương mại"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c00258911e4548721ca60cef9f1f94652045de3c665e6811d8f2ff9485b76618"
+}

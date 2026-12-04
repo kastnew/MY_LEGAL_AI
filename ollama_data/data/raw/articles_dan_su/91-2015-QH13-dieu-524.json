@@ -1,0 +1,58 @@
+{
+  "id": "91-2015-QH13-dieu-524",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "524",
+  "article_title": "Nghĩa vụ của bên vận chuyển",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Chuyên chở hành khách từ địa điểm xuất phát đến đúng địa điểm, đến đúng giờ, bằng phương tiện đã thoả thuận một cách an toàn, theo lộ trình; bảo đảm đủ chỗ cho hành khách và không chuyên chở vượt quá trọng tải.\n2. Mua bảo hiểm trách nhiệm dân sự đối với hành khách theo quy định của pháp luật.\n3. Bảo đảm thời gian xuất phát đã được thông báo hoặc theo thoả thuận.\n4. Chuyên chở hành lý và trả lại cho hành khách hoặc người có quyền nhận hành lý tại địa điểm thoả thuận theo đúng thời gian, lộ trình.\n5. Hoàn trả cho hành khách cước phí vận chuyển theo thoả thuận hoặc theo quy định của pháp luật.",
+  "content_html": "<p>1. Chuyên chở hành khách từ địa điểm xuất phát đến đúng địa điểm, đến đúng giờ, bằng phương tiện đã thoả thuận một cách an toàn, theo lộ trình; bảo đảm đủ chỗ cho hành khách và không chuyên chở vượt quá trọng tải.</p><p>2. Mua bảo hiểm trách nhiệm dân sự đối với hành khách theo quy định của pháp luật.</p><p>3. Bảo đảm thời gian xuất phát đã được thông báo hoặc theo thoả thuận.</p><p>4. Chuyên chở hành lý và trả lại cho hành khách hoặc người có quyền nhận hành lý tại địa điểm thoả thuận theo đúng thời gian, lộ trình.</p><p>5. Hoàn trả cho hành khách cước phí vận chuyển theo thoả thuận hoặc theo quy định của pháp luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chuyên chở hành khách từ địa điểm xuất phát đến đúng địa điểm, đến đúng giờ, bằng phương tiện đã thoả thuận một cách an toàn, theo lộ trình; bảo đảm đủ chỗ cho hành khách và không chuyên chở vượt quá trọng tải."
+    },
+    {
+      "clause_number": "2",
+      "content": "Mua bảo hiểm trách nhiệm dân sự đối với hành khách theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bảo đảm thời gian xuất phát đã được thông báo hoặc theo thoả thuận."
+    },
+    {
+      "clause_number": "4",
+      "content": "Chuyên chở hành lý và trả lại cho hành khách hoặc người có quyền nhận hành lý tại địa điểm thoả thuận theo đúng thời gian, lộ trình."
+    },
+    {
+      "clause_number": "5",
+      "content": "Hoàn trả cho hành khách cước phí vận chuyển theo thoả thuận hoặc theo quy định của pháp luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:dbbb7aa2e1690fcb4c36aa844997fc0e18de500c7f89a853fb472a104647af18"
+}

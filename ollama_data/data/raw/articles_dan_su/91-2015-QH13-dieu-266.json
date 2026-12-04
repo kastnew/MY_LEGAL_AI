@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-266",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "266",
+  "article_title": "Hoàn trả tài sản khi chấm dứt quyền hưởng dụng",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiv",
+  "chapter_title": "Quyền Khác Đối Với Tài Sản",
+  "section": "Mục 2",
+  "section_title": "Quyền Hưởng Dụng",
+  "content": "Tài sản là đối tượng của quyền hưởng dụng phải được hoàn trả cho chủ sở hữu khi chấm dứt quyền hưởng dụng, trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác.",
+  "content_html": "<p>Tài sản là đối tượng của quyền hưởng dụng phải được hoàn trả cho chủ sở hữu khi chấm dứt quyền hưởng dụng, trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tài sản là đối tượng của quyền hưởng dụng phải được hoàn trả cho chủ sở hữu khi chấm dứt quyền hưởng dụng, trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_huong_dung",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "quyền hưởng dụng",
+    "quyền khác đối với tài sản",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:49de1a4447b7c00426e05e19b92192f06a1ca7b210dd73c0dd1a59e6c7ce2a2a"
+}

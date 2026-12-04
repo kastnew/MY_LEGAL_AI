@@ -1,0 +1,59 @@
+{
+  "id": "91-2015-QH13-dieu-407",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "407",
+  "article_title": "Hợp đồng vô hiệu",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Quy định về giao dịch dân sự vô hiệu từ Điều 123 đến Điều 133 của Bộ luật này cũng được áp dụng đối với hợp đồng vô hiệu.\n2. Sự vô hiệu của hợp đồng chính làm chấm dứt hợp đồng phụ, trừ trường hợp các bên có thoả thuận hợp đồng phụ được thay thế hợp đồng chính. Quy định này không áp dụng đối với biện pháp bảo đảm thực hiện nghĩa vụ.\n3. Sự vô hiệu của hợp đồng phụ không làm chấm dứt hợp đồng chính, trừ trường hợp các bên thoả thuận hợp đồng phụ là một phần không thể tách rời của hợp đồng chính.",
+  "content_html": "<p>1. Quy định về giao dịch dân sự vô hiệu từ Điều 123 đến Điều 133 của Bộ luật này cũng được áp dụng đối với hợp đồng vô hiệu.</p><p>2. Sự vô hiệu của hợp đồng chính làm chấm dứt hợp đồng phụ, trừ trường hợp các bên có thoả thuận hợp đồng phụ được thay thế hợp đồng chính. Quy định này không áp dụng đối với biện pháp bảo đảm thực hiện nghĩa vụ.</p><p>3. Sự vô hiệu của hợp đồng phụ không làm chấm dứt hợp đồng chính, trừ trường hợp các bên thoả thuận hợp đồng phụ là một phần không thể tách rời của hợp đồng chính.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quy định về giao dịch dân sự vô hiệu từ Điều 123 đến Điều 133 của Bộ luật này cũng được áp dụng đối với hợp đồng vô hiệu."
+    },
+    {
+      "clause_number": "2",
+      "content": "Sự vô hiệu của hợp đồng chính làm chấm dứt hợp đồng phụ, trừ trường hợp các bên có thoả thuận hợp đồng phụ được thay thế hợp đồng chính. Quy định này không áp dụng đối với biện pháp bảo đảm thực hiện nghĩa vụ."
+    },
+    {
+      "clause_number": "3",
+      "content": "Sự vô hiệu của hợp đồng phụ không làm chấm dứt hợp đồng chính, trừ trường hợp các bên thoả thuận hợp đồng phụ là một phần không thể tách rời của hợp đồng chính."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-123",
+    "91-2015-QH13-dieu-133"
+  ],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bảo đảm thực hiện nghĩa vụ",
+    "giao dịch dân sự",
+    "giao dịch dân sự vô hiệu",
+    "hợp đồng",
+    "hợp đồng vô hiệu",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:bebc4c4ec052692823b3fbd5ba4a2d6a9a9f74dd613ac126fc2a184bc4d817db"
+}

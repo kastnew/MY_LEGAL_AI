@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-551",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "551",
+  "article_title": "Đơn phương chấm dứt thực hiện hợp đồng gia công",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 11",
+  "section_title": "Hợp Đồng Gia Công",
+  "content": "1. Mỗi bên đều có quyền đơn phương chấm dứt thực hiện hợp đồng gia công, nếu việc tiếp tục thực hiện hợp đồng không mang lại lợi ích cho mình, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác, nhưng phải báo cho bên kia biết trước một thời gian hợp lý.\n2. Bên đặt gia công đơn phương chấm dứt thực hiện hợp đồng thì phải trả tiền công tương ứng với công việc đã làm, trừ trường hợp có thoả thuận khác. Bên nhận gia công đơn phương chấm dứt thực hiện hợp đồng thì không được trả tiền công, trừ trường hợp có thoả thuận khác.\n3. Bên đơn phương chấm dứt thực hiện hợp đồng mà gây thiệt hại cho bên kia thì phải bồi thường.",
+  "content_html": "<p>1. Mỗi bên đều có quyền đơn phương chấm dứt thực hiện hợp đồng gia công, nếu việc tiếp tục thực hiện hợp đồng không mang lại lợi ích cho mình, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác, nhưng phải báo cho bên kia biết trước một thời gian hợp lý.</p><p>2. Bên đặt gia công đơn phương chấm dứt thực hiện hợp đồng thì phải trả tiền công tương ứng với công việc đã làm, trừ trường hợp có thoả thuận khác. Bên nhận gia công đơn phương chấm dứt thực hiện hợp đồng thì không được trả tiền công, trừ trường hợp có thoả thuận khác.</p><p>3. Bên đơn phương chấm dứt thực hiện hợp đồng mà gây thiệt hại cho bên kia thì phải bồi thường.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Mỗi bên đều có quyền đơn phương chấm dứt thực hiện hợp đồng gia công, nếu việc tiếp tục thực hiện hợp đồng không mang lại lợi ích cho mình, trừ trường hợp có thoả thuận khác hoặc pháp luật có quy định khác, nhưng phải báo cho bên kia biết trước một thời gian hợp lý."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên đặt gia công đơn phương chấm dứt thực hiện hợp đồng thì phải trả tiền công tương ứng với công việc đã làm, trừ trường hợp có thoả thuận khác. Bên nhận gia công đơn phương chấm dứt thực hiện hợp đồng thì không được trả tiền công, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bên đơn phương chấm dứt thực hiện hợp đồng mà gây thiệt hại cho bên kia thì phải bồi thường."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "hợp đồng gia công"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5d8a28e39919fd2a973792fc580fa3d333595c4f508ace37ef56248856b10bba"
+}

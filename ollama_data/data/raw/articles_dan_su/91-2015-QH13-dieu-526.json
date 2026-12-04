@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-526",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "526",
+  "article_title": "Nghĩa vụ của hành khách",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Trả đủ cước phí vận chuyển hành khách, cước phí vận chuyển hành lý vượt quá mức quy định và tự bảo quản hành lý mang theo người.\n2. Có mặt tại điểm xuất phát đúng thời gian đã thoả thuận.\n3. Tôn trọng, chấp hành đúng quy định của bên vận chuyển và quy định khác về bảo đảm an toàn giao thông.",
+  "content_html": "<p>1. Trả đủ cước phí vận chuyển hành khách, cước phí vận chuyển hành lý vượt quá mức quy định và tự bảo quản hành lý mang theo người.</p><p>2. Có mặt tại điểm xuất phát đúng thời gian đã thoả thuận.</p><p>3. Tôn trọng, chấp hành đúng quy định của bên vận chuyển và quy định khác về bảo đảm an toàn giao thông.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trả đủ cước phí vận chuyển hành khách, cước phí vận chuyển hành lý vượt quá mức quy định và tự bảo quản hành lý mang theo người."
+    },
+    {
+      "clause_number": "2",
+      "content": "Có mặt tại điểm xuất phát đúng thời gian đã thoả thuận."
+    },
+    {
+      "clause_number": "3",
+      "content": "Tôn trọng, chấp hành đúng quy định của bên vận chuyển và quy định khác về bảo đảm an toàn giao thông."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:480e09a8a48702b722cf22340da12239b20bd236cc9df666231f2f579d9cc25f"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-285",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "285",
+  "article_title": "Thực hiện nghĩa vụ có đối tượng tùy ý lựa chọn",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Thực Hiện Nghĩa Vụ",
+  "content": "1. Nghĩa vụ có đối tượng tùy ý lựa chọn là nghĩa vụ mà đối tượng là một trong nhiều tài sản hoặc công việc khác nhau và bên có nghĩa vụ có thể tuỳ ý lựa chọn, trừ trường hợp có thoả thuận hoặc pháp luật có quy định dành quyền lựa chọn cho bên có quyền.\n2. Bên có nghĩa vụ phải thông báo cho bên có quyền biết về việc tài sản hoặc công việc được lựa chọn để thực hiện nghĩa vụ. Trường hợp bên có quyền đã xác định thời hạn thực hiện nghĩa vụ được lựa chọn thì bên có nghĩa vụ phải hoàn thành đúng thời hạn.\n3. Trường hợp chỉ còn một tài sản hoặc một công việc thì bên có nghĩa vụ phải giao tài sản đó hoặc thực hiện công việc đó.",
+  "content_html": "<p>1. Nghĩa vụ có đối tượng tùy ý lựa chọn là nghĩa vụ mà đối tượng là một trong nhiều tài sản hoặc công việc khác nhau và bên có nghĩa vụ có thể tuỳ ý lựa chọn, trừ trường hợp có thoả thuận hoặc pháp luật có quy định dành quyền lựa chọn cho bên có quyền.</p><p>2. Bên có nghĩa vụ phải thông báo cho bên có quyền biết về việc tài sản hoặc công việc được lựa chọn để thực hiện nghĩa vụ. Trường hợp bên có quyền đã xác định thời hạn thực hiện nghĩa vụ được lựa chọn thì bên có nghĩa vụ phải hoàn thành đúng thời hạn.</p><p>3. Trường hợp chỉ còn một tài sản hoặc một công việc thì bên có nghĩa vụ phải giao tài sản đó hoặc thực hiện công việc đó.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ có đối tượng tùy ý lựa chọn là nghĩa vụ mà đối tượng là một trong nhiều tài sản hoặc công việc khác nhau và bên có nghĩa vụ có thể tuỳ ý lựa chọn, trừ trường hợp có thoả thuận hoặc pháp luật có quy định dành quyền lựa chọn cho bên có quyền."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên có nghĩa vụ phải thông báo cho bên có quyền biết về việc tài sản hoặc công việc được lựa chọn để thực hiện nghĩa vụ. Trường hợp bên có quyền đã xác định thời hạn thực hiện nghĩa vụ được lựa chọn thì bên có nghĩa vụ phải hoàn thành đúng thời hạn."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp chỉ còn một tài sản hoặc một công việc thì bên có nghĩa vụ phải giao tài sản đó hoặc thực hiện công việc đó."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thời hạn",
+    "thực hiện nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f63c8dd02f2568b0017c73b2b60148611e498799bbbb5c6bf26039d8906facc7"
+}

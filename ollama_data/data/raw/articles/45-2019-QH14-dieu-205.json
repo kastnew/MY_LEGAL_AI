@@ -1,0 +1,47 @@
+{
+  "id": "45-2019-QH14-dieu-205",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "205",
+  "article_title": "Thông báo quyết định đóng cửa tạm thời nơi làm việc",
+  "chapter": "Chương XIV",
+  "chapter_title": "Giải quyết tranh chấp lao động",
+  "section": "Mục 5",
+  "section_title": "Đình công",
+  "content": "Ít nhất 03 ngày làm việc trước ngày đóng cửa tạm thời nơi làm việc, người sử dụng lao động phải niêm yết công khai quyết định đóng cửa tạm thời nơi làm việc tại nơi làm việc và thông báo cho các cơ quan, tổ chức sau đây:\n1. Tổ chức đại diện người lao động đang tổ chức và lãnh đạo đình công;\n2. Ủy ban nhân dân cấp tỉnh có nơi làm việc dự kiến đóng cửa;\n3. Ủy ban nhân dân cấp huyện có nơi làm việc dự kiến đóng cửa.",
+  "content_html": "<p>Ít nhất 03 ngày làm việc trước ngày đóng cửa tạm thời nơi làm việc, người sử dụng lao động phải niêm yết công khai quyết định đóng cửa tạm thời nơi làm việc tại nơi làm việc và thông báo cho các cơ quan, tổ chức sau đây:</p><p>1. Tổ chức đại diện người lao động đang tổ chức và lãnh đạo đình công;</p><p>2. Ủy ban nhân dân cấp tỉnh có nơi làm việc dự kiến đóng cửa;</p><p>3. Ủy ban nhân dân cấp huyện có nơi làm việc dự kiến đóng cửa.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tổ chức đại diện người lao động đang tổ chức và lãnh đạo đình công;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Ủy ban nhân dân cấp tỉnh có nơi làm việc dự kiến đóng cửa;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Ủy ban nhân dân cấp huyện có nơi làm việc dự kiến đóng cửa."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dinh_cong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "tổ chức đại diện người lao động",
+    "đình công"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:551220fb5ee5cc6510e668951103010c4d7a65dbe7142efe57f907d7f09b4225"
+}

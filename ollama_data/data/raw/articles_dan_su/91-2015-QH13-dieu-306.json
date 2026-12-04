@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-306",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "306",
+  "article_title": "Định giá tài sản bảo đảm",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Bên bảo đảm và bên nhận bảo đảm có quyền thỏa thuận về giá tài sản bảo đảm hoặc định giá thông qua tổ chức định giá tài sản khi xử lý tài sản bảo đảm.\nTrường hợp không có thỏa thuận thì tài sản được định giá thông qua tổ chức định giá tài sản.\n2. Việc định giá tài sản bảo đảm phải bảo đảm khách quan, phù hợp với giá thị trường.\n3. Tổ chức định giá phải bồi thường thiệt hại nếu có hành vi trái pháp luật mà gây thiệt hại cho bên bảo đảm, bên nhận bảo đảm trong quá trình định giá tài sản bảo đảm.",
+  "content_html": "<p>1. Bên bảo đảm và bên nhận bảo đảm có quyền thỏa thuận về giá tài sản bảo đảm hoặc định giá thông qua tổ chức định giá tài sản khi xử lý tài sản bảo đảm.</p><p>Trường hợp không có thỏa thuận thì tài sản được định giá thông qua tổ chức định giá tài sản.</p><p>2. Việc định giá tài sản bảo đảm phải bảo đảm khách quan, phù hợp với giá thị trường.</p><p>3. Tổ chức định giá phải bồi thường thiệt hại nếu có hành vi trái pháp luật mà gây thiệt hại cho bên bảo đảm, bên nhận bảo đảm trong quá trình định giá tài sản bảo đảm.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên bảo đảm và bên nhận bảo đảm có quyền thỏa thuận về giá tài sản bảo đảm hoặc định giá thông qua tổ chức định giá tài sản khi xử lý tài sản bảo đảm.\nTrường hợp không có thỏa thuận thì tài sản được định giá thông qua tổ chức định giá tài sản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc định giá tài sản bảo đảm phải bảo đảm khách quan, phù hợp với giá thị trường."
+    },
+    {
+      "clause_number": "3",
+      "content": "Tổ chức định giá phải bồi thường thiệt hại nếu có hành vi trái pháp luật mà gây thiệt hại cho bên bảo đảm, bên nhận bảo đảm trong quá trình định giá tài sản bảo đảm."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:8e38315920e3dbffab26546073eba64d99316adc3a263c7e2d5192bc78ed3c4a"
+}

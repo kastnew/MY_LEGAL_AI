@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-492",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "492",
+  "article_title": "Đơn phương chấm dứt thực hiện hợp đồng thuê khoán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 5",
+  "section_title": "Hợp Đồng Thuê Tài Sản",
+  "content": "1. Trường hợp một bên đơn phương chấm dứt thực hiện hợp đồng thì phải báo cho bên kia biết trước một thời gian hợp lý; nếu thuê khoán theo thời vụ hoặc theo chu kỳ khai thác thì thời hạn báo trước phải phù hợp với thời vụ hoặc chu kỳ khai thác.\n2. Trường hợp bên thuê khoán vi phạm nghĩa vụ mà việc khai thác đối tượng thuê khoán là nguồn sống duy nhất của bên thuê khoán và việc tiếp tục thuê khoán không làm ảnh hưởng nghiêm trọng đến lợi ích của bên cho thuê khoán thì bên cho thuê khoán không được đơn phương chấm dứt thực hiện hợp đồng; bên thuê khoán phải cam kết với bên cho thuê khoán không được tiếp tục vi phạm hợp đồng.",
+  "content_html": "<p>1. Trường hợp một bên đơn phương chấm dứt thực hiện hợp đồng thì phải báo cho bên kia biết trước một thời gian hợp lý; nếu thuê khoán theo thời vụ hoặc theo chu kỳ khai thác thì thời hạn báo trước phải phù hợp với thời vụ hoặc chu kỳ khai thác.</p><p>2. Trường hợp bên thuê khoán vi phạm nghĩa vụ mà việc khai thác đối tượng thuê khoán là nguồn sống duy nhất của bên thuê khoán và việc tiếp tục thuê khoán không làm ảnh hưởng nghiêm trọng đến lợi ích của bên cho thuê khoán thì bên cho thuê khoán không được đơn phương chấm dứt thực hiện hợp đồng; bên thuê khoán phải cam kết với bên cho thuê khoán không được tiếp tục vi phạm hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp một bên đơn phương chấm dứt thực hiện hợp đồng thì phải báo cho bên kia biết trước một thời gian hợp lý; nếu thuê khoán theo thời vụ hoặc theo chu kỳ khai thác thì thời hạn báo trước phải phù hợp với thời vụ hoặc chu kỳ khai thác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp bên thuê khoán vi phạm nghĩa vụ mà việc khai thác đối tượng thuê khoán là nguồn sống duy nhất của bên thuê khoán và việc tiếp tục thuê khoán không làm ảnh hưởng nghiêm trọng đến lợi ích của bên cho thuê khoán thì bên cho thuê khoán không được đơn phương chấm dứt thực hiện hợp đồng; bên thuê khoán phải cam kết với bên cho thuê khoán không được tiếp tục vi phạm hợp đồng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:17aed2e6bb4713651cbcdb81c60f5fd0dfba5de7fd3e900a763b9c4b251de636"
+}

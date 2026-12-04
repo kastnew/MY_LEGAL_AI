@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-394",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "394",
+  "article_title": "Thời hạn trả lời chấp nhận giao kết hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Khi bên đề nghị có ấn định thời hạn trả lời thì việc trả lời chấp nhận chỉ có hiệu lực khi được thực hiện trong thời hạn đó; nếu bên đề nghị giao kết hợp đồng nhận được trả lời khi đã hết thời hạn trả lời thì chấp nhận này được coi là đề nghị mới của bên chậm trả lời.\nKhi bên đề nghị không nêu rõ thời hạn trả lời thì việc trả lời chấp nhận chỉ có hiệu lực nếu được thực hiện trong một thời hạn hợp lý.\n2. Trường hợp thông báo chấp nhận giao kết hợp đồng đến chậm vì lý do khách quan mà bên đề nghị biết hoặc phải biết về lý do khách quan này thì thông báo chấp nhận giao kết hợp đồng vẫn có hiệu lực, trừ trường hợp bên đề nghị trả lời ngay không đồng ý với chấp nhận đó của bên được đề nghị.\n3. Khi các bên trực tiếp giao tiếp với nhau, kể cả trong trường hợp qua điện thoại hoặc qua phương tiện khác thì bên được đề nghị phải trả lời ngay có chấp nhận hoặc không chấp nhận, trừ trường hợp các bên có thoả thuận về thời hạn trả lời.",
+  "content_html": "<p>1. Khi bên đề nghị có ấn định thời hạn trả lời thì việc trả lời chấp nhận chỉ có hiệu lực khi được thực hiện trong thời hạn đó; nếu bên đề nghị giao kết hợp đồng nhận được trả lời khi đã hết thời hạn trả lời thì chấp nhận này được coi là đề nghị mới của bên chậm trả lời.</p><p>Khi bên đề nghị không nêu rõ thời hạn trả lời thì việc trả lời chấp nhận chỉ có hiệu lực nếu được thực hiện trong một thời hạn hợp lý.</p><p>2. Trường hợp thông báo chấp nhận giao kết hợp đồng đến chậm vì lý do khách quan mà bên đề nghị biết hoặc phải biết về lý do khách quan này thì thông báo chấp nhận giao kết hợp đồng vẫn có hiệu lực, trừ trường hợp bên đề nghị trả lời ngay không đồng ý với chấp nhận đó của bên được đề nghị.</p><p>3. Khi các bên trực tiếp giao tiếp với nhau, kể cả trong trường hợp qua điện thoại hoặc qua phương tiện khác thì bên được đề nghị phải trả lời ngay có chấp nhận hoặc không chấp nhận, trừ trường hợp các bên có thoả thuận về thời hạn trả lời.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Khi bên đề nghị có ấn định thời hạn trả lời thì việc trả lời chấp nhận chỉ có hiệu lực khi được thực hiện trong thời hạn đó; nếu bên đề nghị giao kết hợp đồng nhận được trả lời khi đã hết thời hạn trả lời thì chấp nhận này được coi là đề nghị mới của bên chậm trả lời.\nKhi bên đề nghị không nêu rõ thời hạn trả lời thì việc trả lời chấp nhận chỉ có hiệu lực nếu được thực hiện trong một thời hạn hợp lý."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp thông báo chấp nhận giao kết hợp đồng đến chậm vì lý do khách quan mà bên đề nghị biết hoặc phải biết về lý do khách quan này thì thông báo chấp nhận giao kết hợp đồng vẫn có hiệu lực, trừ trường hợp bên đề nghị trả lời ngay không đồng ý với chấp nhận đó của bên được đề nghị."
+    },
+    {
+      "clause_number": "3",
+      "content": "Khi các bên trực tiếp giao tiếp với nhau, kể cả trong trường hợp qua điện thoại hoặc qua phương tiện khác thì bên được đề nghị phải trả lời ngay có chấp nhận hoặc không chấp nhận, trừ trường hợp các bên có thoả thuận về thời hạn trả lời."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:18aac2860eb9bcda00f821d207dc8e03f81c32ac721ec799ff1723bcaea2cca5"
+}

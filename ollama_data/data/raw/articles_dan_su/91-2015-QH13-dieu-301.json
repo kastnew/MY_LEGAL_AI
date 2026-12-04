@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-301",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "301",
+  "article_title": "Giao tài sản bảo đảm để xử lý",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "Người đang giữ tài sản bảo đảm có nghĩa vụ giao tài sản bảo đảm cho bên nhận bảo đảm để xử lý khi thuộc một trong các trường hợp quy định tại Điều 299 của Bộ luật này.\nTrường hợp người đang giữ tài sản không giao tài sản thì bên nhận bảo đảm có quyền yêu cầu Tòa án giải quyết, trừ trường hợp luật liên quan có quy định khác.",
+  "content_html": "<p>Người đang giữ tài sản bảo đảm có nghĩa vụ giao tài sản bảo đảm cho bên nhận bảo đảm để xử lý khi thuộc một trong các trường hợp quy định tại Điều 299 của Bộ luật này.</p><p>Trường hợp người đang giữ tài sản không giao tài sản thì bên nhận bảo đảm có quyền yêu cầu Tòa án giải quyết, trừ trường hợp luật liên quan có quy định khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người đang giữ tài sản bảo đảm có nghĩa vụ giao tài sản bảo đảm cho bên nhận bảo đảm để xử lý khi thuộc một trong các trường hợp quy định tại Điều 299 của Bộ luật này."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp người đang giữ tài sản không giao tài sản thì bên nhận bảo đảm có quyền yêu cầu Tòa án giải quyết, trừ trường hợp luật liên quan có quy định khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-299"
+  ],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c34976f038210baef913d79c0bb3effb448a22cf31eab30e407e8687d1449fc5"
+}

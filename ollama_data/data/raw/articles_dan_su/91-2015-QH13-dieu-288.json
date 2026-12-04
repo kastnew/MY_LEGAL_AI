@@ -1,0 +1,53 @@
+{
+  "id": "91-2015-QH13-dieu-288",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "288",
+  "article_title": "Thực hiện nghĩa vụ liên đới",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Thực Hiện Nghĩa Vụ",
+  "content": "1. Nghĩa vụ liên đới là nghĩa vụ do nhiều người cùng phải thực hiện và bên có quyền có thể yêu cầu bất cứ ai trong số những người có nghĩa vụ phải thực hiện toàn bộ nghĩa vụ.\n2. Trường hợp một người đã thực hiện toàn bộ nghĩa vụ thì có quyền yêu cầu những người có nghĩa vụ liên đới khác phải thực hiện phần nghĩa vụ liên đới của họ đối với mình.\n3. Trường hợp bên có quyền đã chỉ định một trong số những người có nghĩa vụ liên đới thực hiện toàn bộ nghĩa vụ, nhưng sau đó lại miễn cho người đó thì những người còn lại cũng được miễn thực hiện nghĩa vụ.\n4. Trường hợp bên có quyền chỉ miễn việc thực hiện nghĩa vụ cho một trong số những người có nghĩa vụ liên đới không phải thực hiện phần nghĩa vụ của mình thì những người còn lại vẫn phải liên đới thực hiện phần nghĩa vụ của họ.",
+  "content_html": "<p>1. Nghĩa vụ liên đới là nghĩa vụ do nhiều người cùng phải thực hiện và bên có quyền có thể yêu cầu bất cứ ai trong số những người có nghĩa vụ phải thực hiện toàn bộ nghĩa vụ.</p><p>2. Trường hợp một người đã thực hiện toàn bộ nghĩa vụ thì có quyền yêu cầu những người có nghĩa vụ liên đới khác phải thực hiện phần nghĩa vụ liên đới của họ đối với mình.</p><p>3. Trường hợp bên có quyền đã chỉ định một trong số những người có nghĩa vụ liên đới thực hiện toàn bộ nghĩa vụ, nhưng sau đó lại miễn cho người đó thì những người còn lại cũng được miễn thực hiện nghĩa vụ.</p><p>4. Trường hợp bên có quyền chỉ miễn việc thực hiện nghĩa vụ cho một trong số những người có nghĩa vụ liên đới không phải thực hiện phần nghĩa vụ của mình thì những người còn lại vẫn phải liên đới thực hiện phần nghĩa vụ của họ.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ liên đới là nghĩa vụ do nhiều người cùng phải thực hiện và bên có quyền có thể yêu cầu bất cứ ai trong số những người có nghĩa vụ phải thực hiện toàn bộ nghĩa vụ."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp một người đã thực hiện toàn bộ nghĩa vụ thì có quyền yêu cầu những người có nghĩa vụ liên đới khác phải thực hiện phần nghĩa vụ liên đới của họ đối với mình."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp bên có quyền đã chỉ định một trong số những người có nghĩa vụ liên đới thực hiện toàn bộ nghĩa vụ, nhưng sau đó lại miễn cho người đó thì những người còn lại cũng được miễn thực hiện nghĩa vụ."
+    },
+    {
+      "clause_number": "4",
+      "content": "Trường hợp bên có quyền chỉ miễn việc thực hiện nghĩa vụ cho một trong số những người có nghĩa vụ liên đới không phải thực hiện phần nghĩa vụ của mình thì những người còn lại vẫn phải liên đới thực hiện phần nghĩa vụ của họ."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:7a4ffb031acc1b2f0ba3366b6e9272a70c7b5d9b531b557721f70b3ea39f9888"
+}

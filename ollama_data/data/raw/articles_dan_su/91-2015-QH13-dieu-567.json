@@ -1,0 +1,50 @@
+{
+  "id": "91-2015-QH13-dieu-567",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "567",
+  "article_title": "Nghĩa vụ của bên uỷ quyền",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 13",
+  "section_title": "Hợp Đồng Ủy Quyền",
+  "content": "1. Cung cấp thông tin, tài liệu và phương tiện cần thiết để bên được uỷ quyền thực hiện công việc.\n2. Chịu trách nhiệm về cam kết do bên được uỷ quyền thực hiện trong phạm vi uỷ quyền.\n3. Thanh toán chi phí hợp lý mà bên được uỷ quyền đã bỏ ra để thực hiện công việc được uỷ quyền; trả thù lao cho bên được uỷ quyền, nếu có thoả thuận về việc trả thù lao.",
+  "content_html": "<p>1. Cung cấp thông tin, tài liệu và phương tiện cần thiết để bên được uỷ quyền thực hiện công việc.</p><p>2. Chịu trách nhiệm về cam kết do bên được uỷ quyền thực hiện trong phạm vi uỷ quyền.</p><p>3. Thanh toán chi phí hợp lý mà bên được uỷ quyền đã bỏ ra để thực hiện công việc được uỷ quyền; trả thù lao cho bên được uỷ quyền, nếu có thoả thuận về việc trả thù lao.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cung cấp thông tin, tài liệu và phương tiện cần thiết để bên được uỷ quyền thực hiện công việc."
+    },
+    {
+      "clause_number": "2",
+      "content": "Chịu trách nhiệm về cam kết do bên được uỷ quyền thực hiện trong phạm vi uỷ quyền."
+    },
+    {
+      "clause_number": "3",
+      "content": "Thanh toán chi phí hợp lý mà bên được uỷ quyền đã bỏ ra để thực hiện công việc được uỷ quyền; trả thù lao cho bên được uỷ quyền, nếu có thoả thuận về việc trả thù lao."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b0463c8a1acfe84d71a96d36f5fe9970595d432639a0b757b0db86a3732e0a45"
+}

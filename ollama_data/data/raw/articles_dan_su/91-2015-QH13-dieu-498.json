@@ -1,0 +1,55 @@
+{
+  "id": "91-2015-QH13-dieu-498",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "498",
+  "article_title": "Nghĩa vụ của bên cho mượn tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 6",
+  "section_title": "Hợp Đồng Mượn Tài Sản",
+  "content": "1. Cung cấp thông tin cần thiết về việc sử dụng tài sản và khuyết tật của tài sản, nếu có.\n2. Thanh toán cho bên mượn chi phí sửa chữa, chi phí làm tăng giá trị tài sản, nếu có thoả thuận.\n3. Bồi thường thiệt hại cho bên mượn nếu biết tài sản có khuyết tật mà không báo cho bên mượn biết dẫn đến gây thiệt hại cho bên mượn, trừ những khuyết tật mà bên mượn biết hoặc phải biết.",
+  "content_html": "<p>1. Cung cấp thông tin cần thiết về việc sử dụng tài sản và khuyết tật của tài sản, nếu có.</p><p>2. Thanh toán cho bên mượn chi phí sửa chữa, chi phí làm tăng giá trị tài sản, nếu có thoả thuận.</p><p>3. Bồi thường thiệt hại cho bên mượn nếu biết tài sản có khuyết tật mà không báo cho bên mượn biết dẫn đến gây thiệt hại cho bên mượn, trừ những khuyết tật mà bên mượn biết hoặc phải biết.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Cung cấp thông tin cần thiết về việc sử dụng tài sản và khuyết tật của tài sản, nếu có."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thanh toán cho bên mượn chi phí sửa chữa, chi phí làm tăng giá trị tài sản, nếu có thoả thuận."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bồi thường thiệt hại cho bên mượn nếu biết tài sản có khuyết tật mà không báo cho bên mượn biết dẫn đến gây thiệt hại cho bên mượn, trừ những khuyết tật mà bên mượn biết hoặc phải biết."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "nghĩa vụ",
+    "sử dụng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:34f50aabfa142db2892de794841cfceb6ef098a322421e5eb3745b6ee6c5ccf7"
+}

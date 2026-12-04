@@ -1,0 +1,54 @@
+{
+  "id": "91-2015-QH13-dieu-439",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "439",
+  "article_title": "Trách nhiệm giao tài sản không đúng chủng loại",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 1",
+  "section_title": "Hợp Đồng Mua Bán Tài Sản",
+  "content": "Trường hợp tài sản được giao không đúng chủng loại thì bên mua có một trong các quyền sau đây:\n1. Nhận và thanh toán theo giá do các bên thoả thuận;\n2. Yêu cầu giao tài sản đúng chủng loại và bồi thường thiệt hại;\n3. Hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại nếu việc giao không đúng chủng loại làm cho bên mua không đạt được mục đích giao kết hợp đồng.\nTrường hợp tài sản gồm nhiều chủng loại mà bên bán không giao đúng với thỏa thuận đối với một hoặc một số loại thì bên mua có thể hủy bỏ phần hợp đồng liên quan đến loại tài sản đó và yêu cầu bồi thường thiệt hại.",
+  "content_html": "<p>Trường hợp tài sản được giao không đúng chủng loại thì bên mua có một trong các quyền sau đây:</p><p>1. Nhận và thanh toán theo giá do các bên thoả thuận;</p><p>2. Yêu cầu giao tài sản đúng chủng loại và bồi thường thiệt hại;</p><p>3. Hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại nếu việc giao không đúng chủng loại làm cho bên mua không đạt được mục đích giao kết hợp đồng.</p><p>Trường hợp tài sản gồm nhiều chủng loại mà bên bán không giao đúng với thỏa thuận đối với một hoặc một số loại thì bên mua có thể hủy bỏ phần hợp đồng liên quan đến loại tài sản đó và yêu cầu bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nhận và thanh toán theo giá do các bên thoả thuận;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Yêu cầu giao tài sản đúng chủng loại và bồi thường thiệt hại;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại nếu việc giao không đúng chủng loại làm cho bên mua không đạt được mục đích giao kết hợp đồng.\nTrường hợp tài sản gồm nhiều chủng loại mà bên bán không giao đúng với thỏa thuận đối với một hoặc một số loại thì bên mua có thể hủy bỏ phần hợp đồng liên quan đến loại tài sản đó và yêu cầu bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "hủy bỏ hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:57880ec28d3061ef08869789e67b1191973172568f82a3c80ac776efaee9b929"
+}

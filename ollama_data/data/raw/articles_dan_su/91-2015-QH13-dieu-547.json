@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-547",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "547",
+  "article_title": "Quyền của bên nhận gia công",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 11",
+  "section_title": "Hợp Đồng Gia Công",
+  "content": "1. Yêu cầu bên đặt gia công giao nguyên vật liệu đúng chất lượng, số lượng, thời hạn và địa điểm đã thoả thuận.\n2. Từ chối sự chỉ dẫn không hợp lý của bên đặt gia công trong quá trình thực hiện hợp đồng, nếu thấy chỉ dẫn đó có thể làm giảm chất lượng sản phẩm, nhưng phải báo ngay cho bên đặt gia công.\n3. Yêu cầu bên đặt gia công trả đủ tiền công theo đúng thời hạn và phương thức đã thoả thuận.",
+  "content_html": "<p>1. Yêu cầu bên đặt gia công giao nguyên vật liệu đúng chất lượng, số lượng, thời hạn và địa điểm đã thoả thuận.</p><p>2. Từ chối sự chỉ dẫn không hợp lý của bên đặt gia công trong quá trình thực hiện hợp đồng, nếu thấy chỉ dẫn đó có thể làm giảm chất lượng sản phẩm, nhưng phải báo ngay cho bên đặt gia công.</p><p>3. Yêu cầu bên đặt gia công trả đủ tiền công theo đúng thời hạn và phương thức đã thoả thuận.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bên đặt gia công giao nguyên vật liệu đúng chất lượng, số lượng, thời hạn và địa điểm đã thoả thuận."
+    },
+    {
+      "clause_number": "2",
+      "content": "Từ chối sự chỉ dẫn không hợp lý của bên đặt gia công trong quá trình thực hiện hợp đồng, nếu thấy chỉ dẫn đó có thể làm giảm chất lượng sản phẩm, nhưng phải báo ngay cho bên đặt gia công."
+    },
+    {
+      "clause_number": "3",
+      "content": "Yêu cầu bên đặt gia công trả đủ tiền công theo đúng thời hạn và phương thức đã thoả thuận."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:7230e548e1e0c27bd9b5d913a784299036035ace797fa1307c1f94513e5e52ba"
+}

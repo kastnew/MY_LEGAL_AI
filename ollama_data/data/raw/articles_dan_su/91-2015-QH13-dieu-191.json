@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-191",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "191",
+  "article_title": "Quyền sử dụng của người không phải là chủ sở hữu",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiii",
+  "chapter_title": "Quyền Sở Hữu",
+  "section": "Mục 1",
+  "section_title": "Nội Dung Quyền Sở Hữu",
+  "content": "Người không phải là chủ sở hữu được sử dụng tài sản theo thỏa thuận với chủ sở hữu hoặc theo quy định của pháp luật.\nTiểu mục 3\nQUYỀN ĐỊNH ĐOẠT",
+  "content_html": "<p>Người không phải là chủ sở hữu được sử dụng tài sản theo thỏa thuận với chủ sở hữu hoặc theo quy định của pháp luật.</p><p>Tiểu mục 3</p><p>QUYỀN ĐỊNH ĐOẠT</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người không phải là chủ sở hữu được sử dụng tài sản theo thỏa thuận với chủ sở hữu hoặc theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tiểu mục 3"
+    },
+    {
+      "clause_number": "3",
+      "content": "QUYỀN ĐỊNH ĐOẠT"
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "quyền sở hữu",
+    "sử dụng",
+    "tài sản",
+    "định đoạt"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:88b73d3540a5c28ae3fc79ef4101bcff9b809a44f1ffdf1ff5a7d09e487a5fc5"
+}

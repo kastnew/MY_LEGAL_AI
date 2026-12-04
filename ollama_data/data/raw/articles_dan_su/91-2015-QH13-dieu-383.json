@@ -1,0 +1,46 @@
+{
+  "id": "91-2015-QH13-dieu-383",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "383",
+  "article_title": "Chấm dứt nghĩa vụ khi vật đặc định không còn",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 6",
+  "section_title": "Chấm Dứt Nghĩa Vụ",
+  "content": "Nghĩa vụ giao vật chấm dứt trong trường hợp vật phải giao là vật đặc định không còn.\nCác bên có thể thoả thuận thay thế vật khác hoặc bồi thường thiệt hại.",
+  "content_html": "<p>Nghĩa vụ giao vật chấm dứt trong trường hợp vật phải giao là vật đặc định không còn.</p><p>Các bên có thể thoả thuận thay thế vật khác hoặc bồi thường thiệt hại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ giao vật chấm dứt trong trường hợp vật phải giao là vật đặc định không còn."
+    },
+    {
+      "clause_number": "2",
+      "content": "Các bên có thể thoả thuận thay thế vật khác hoặc bồi thường thiệt hại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:4c1a72a35ccff42d6536789262c4b4ba676dc4e75a038a79e72c98a5ad933441"
+}

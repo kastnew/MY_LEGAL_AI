@@ -1,0 +1,42 @@
+{
+  "id": "45-2019-QH14-dieu-38",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "38",
+  "article_title": "Hủy bỏ việc đơn phương chấm dứt hợp đồng lao động",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 3",
+  "section_title": "Chấm dứt hợp đồng lao động",
+  "content": "Mỗi bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước nhưng phải thông báo bằng văn bản và phải được bên kia đồng ý.",
+  "content_html": "<p>Mỗi bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước nhưng phải thông báo bằng văn bản và phải được bên kia đồng ý.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Mỗi bên đều có quyền hủy bỏ việc đơn phương chấm dứt hợp đồng lao động trước khi hết thời hạn báo trước nhưng phải thông báo bằng văn bản và phải được bên kia đồng ý."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cham_dut_hop_dong",
+    "don_phuong_cham_dut",
+    "hop_dong_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "chấm dứt hợp đồng",
+    "hợp đồng lao động",
+    "đơn phương chấm dứt"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:5fd41dc67272dfcc70247ec6c1d12e0dcab04f07aa7085ecf419d246587beac1"
+}

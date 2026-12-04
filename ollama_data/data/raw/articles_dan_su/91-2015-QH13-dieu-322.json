@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-322",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "322",
+  "article_title": "Nghĩa vụ của bên nhận thế chấp",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Trả các giấy tờ cho bên thế chấp sau khi chấm dứt thế chấp đối với trường hợp các bên thỏa thuận bên nhận thế chấp giữ giấy tờ liên quan đến tài sản thế chấp.\n2. Thực hiện thủ tục xử lý tài sản thế chấp theo đúng quy định của pháp luật.",
+  "content_html": "<p>1. Trả các giấy tờ cho bên thế chấp sau khi chấm dứt thế chấp đối với trường hợp các bên thỏa thuận bên nhận thế chấp giữ giấy tờ liên quan đến tài sản thế chấp.</p><p>2. Thực hiện thủ tục xử lý tài sản thế chấp theo đúng quy định của pháp luật.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trả các giấy tờ cho bên thế chấp sau khi chấm dứt thế chấp đối với trường hợp các bên thỏa thuận bên nhận thế chấp giữ giấy tờ liên quan đến tài sản thế chấp."
+    },
+    {
+      "clause_number": "2",
+      "content": "Thực hiện thủ tục xử lý tài sản thế chấp theo đúng quy định của pháp luật."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san",
+    "the_chap"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "thế chấp",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:4e0e8d743c59a7b9af1a97f67cbea5dcf89c6127431b3c1ceb205f49a381cb7f"
+}

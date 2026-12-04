@@ -1,0 +1,40 @@
+{
+  "id": "91-2015-QH13-dieu-95",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "95",
+  "article_title": "Phá sản pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "Việc phá sản pháp nhân được thực hiện theo quy định của pháp luật về phá sản.",
+  "content_html": "<p>Việc phá sản pháp nhân được thực hiện theo quy định của pháp luật về phá sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Việc phá sản pháp nhân được thực hiện theo quy định của pháp luật về phá sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:d6adb3a4d35812c33f0def2d81098cfb21152569d1c1e2df99cc7809d2f5af4e"
+}

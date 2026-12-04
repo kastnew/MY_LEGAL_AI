@@ -1,0 +1,65 @@
+{
+  "id": "91-2015-QH13-dieu-527",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "527",
+  "article_title": "Quyền của hành khách",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Yêu cầu được chuyên chở đúng bằng phương tiện vận chuyển và giá trị theo cước phí vận chuyển với lộ trình đã thoả thuận.\n2. Được miễn cước phí vận chuyển đối với hành lý ký gửi và hành lý xách tay trong hạn mức theo thoả thuận hoặc theo quy định của pháp luật.\n3. Yêu cầu thanh toán chi phí phát sinh hoặc bồi thường thiệt hại, nếu bên vận chuyển có lỗi trong việc không chuyên chở đúng thời hạn, địa điểm đã thoả thuận.\n4. Nhận lại toàn bộ hoặc một phần cước phí vận chuyển trong trường hợp quy định tại điểm b và điểm c khoản 2 Điều 525 của Bộ luật này và trường hợp khác do pháp luật quy định hoặc theo thoả thuận.\n5. Nhận hành lý tại địa điểm đã thoả thuận theo đúng thời gian, lộ trình.\n6. Yêu cầu tạm dừng hành trình trong thời hạn và theo thủ tục do pháp luật quy định.",
+  "content_html": "<p>1. Yêu cầu được chuyên chở đúng bằng phương tiện vận chuyển và giá trị theo cước phí vận chuyển với lộ trình đã thoả thuận.</p><p>2. Được miễn cước phí vận chuyển đối với hành lý ký gửi và hành lý xách tay trong hạn mức theo thoả thuận hoặc theo quy định của pháp luật.</p><p>3. Yêu cầu thanh toán chi phí phát sinh hoặc bồi thường thiệt hại, nếu bên vận chuyển có lỗi trong việc không chuyên chở đúng thời hạn, địa điểm đã thoả thuận.</p><p>4. Nhận lại toàn bộ hoặc một phần cước phí vận chuyển trong trường hợp quy định tại điểm b và điểm c khoản 2 Điều 525 của Bộ luật này và trường hợp khác do pháp luật quy định hoặc theo thoả thuận.</p><p>5. Nhận hành lý tại địa điểm đã thoả thuận theo đúng thời gian, lộ trình.</p><p>6. Yêu cầu tạm dừng hành trình trong thời hạn và theo thủ tục do pháp luật quy định.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu được chuyên chở đúng bằng phương tiện vận chuyển và giá trị theo cước phí vận chuyển với lộ trình đã thoả thuận."
+    },
+    {
+      "clause_number": "2",
+      "content": "Được miễn cước phí vận chuyển đối với hành lý ký gửi và hành lý xách tay trong hạn mức theo thoả thuận hoặc theo quy định của pháp luật."
+    },
+    {
+      "clause_number": "3",
+      "content": "Yêu cầu thanh toán chi phí phát sinh hoặc bồi thường thiệt hại, nếu bên vận chuyển có lỗi trong việc không chuyên chở đúng thời hạn, địa điểm đã thoả thuận."
+    },
+    {
+      "clause_number": "4",
+      "content": "Nhận lại toàn bộ hoặc một phần cước phí vận chuyển trong trường hợp quy định tại điểm b và điểm c khoản 2 Điều 525 của Bộ luật này và trường hợp khác do pháp luật quy định hoặc theo thoả thuận."
+    },
+    {
+      "clause_number": "5",
+      "content": "Nhận hành lý tại địa điểm đã thoả thuận theo đúng thời gian, lộ trình."
+    },
+    {
+      "clause_number": "6",
+      "content": "Yêu cầu tạm dừng hành trình trong thời hạn và theo thủ tục do pháp luật quy định."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-525"
+  ],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hợp đồng",
+    "thời hạn"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ef3d389599da8702aed87c219bfaf914571e6341269ddadf9ce2bb95638bff7f"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "91-2015-QH13-dieu-277",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "277",
+  "article_title": "Địa điểm thực hiện nghĩa vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 2",
+  "section_title": "Thực Hiện Nghĩa Vụ",
+  "content": "1. Địa điểm thực hiện nghĩa vụ do các bên thoả thuận.\n2. Trường hợp không có thoả thuận thì địa điểm thực hiện nghĩa vụ được xác định như sau:\na) Nơi có bất động sản, nếu đối tượng của nghĩa vụ là bất động sản;\nb) Nơi cư trú hoặc trụ sở của bên có quyền, nếu đối tượng của nghĩa vụ không phải là bất động sản.\nKhi bên có quyền thay đổi nơi cư trú hoặc trụ sở thì phải báo cho bên có nghĩa vụ và phải chịu chi phí tăng lên do việc thay đổi nơi cư trú hoặc trụ sở, trừ trường hợp có thoả thuận khác.",
+  "content_html": "<p>1. Địa điểm thực hiện nghĩa vụ do các bên thoả thuận.</p><p>2. Trường hợp không có thoả thuận thì địa điểm thực hiện nghĩa vụ được xác định như sau:</p><p>a) Nơi có bất động sản, nếu đối tượng của nghĩa vụ là bất động sản;</p><p>b) Nơi cư trú hoặc trụ sở của bên có quyền, nếu đối tượng của nghĩa vụ không phải là bất động sản.</p><p>Khi bên có quyền thay đổi nơi cư trú hoặc trụ sở thì phải báo cho bên có nghĩa vụ và phải chịu chi phí tăng lên do việc thay đổi nơi cư trú hoặc trụ sở, trừ trường hợp có thoả thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Địa điểm thực hiện nghĩa vụ do các bên thoả thuận."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp không có thoả thuận thì địa điểm thực hiện nghĩa vụ được xác định như sau:\na) Nơi có bất động sản, nếu đối tượng của nghĩa vụ là bất động sản;\nb) Nơi cư trú hoặc trụ sở của bên có quyền, nếu đối tượng của nghĩa vụ không phải là bất động sản.\nKhi bên có quyền thay đổi nơi cư trú hoặc trụ sở thì phải báo cho bên có nghĩa vụ và phải chịu chi phí tăng lên do việc thay đổi nơi cư trú hoặc trụ sở, trừ trường hợp có thoả thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bất động sản",
+    "nghĩa vụ",
+    "nơi cư trú",
+    "thực hiện nghĩa vụ",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f2c71d85e7fa37526b632536531a9649f86fcc54effab18a5c0352b84d53c523"
+}

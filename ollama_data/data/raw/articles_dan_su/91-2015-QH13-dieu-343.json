@@ -1,0 +1,56 @@
+{
+  "id": "91-2015-QH13-dieu-343",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "343",
+  "article_title": "Chấm dứt bảo lãnh",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "Bảo lãnh chấm dứt trong trường hợp sau đây:\n1. Nghĩa vụ được bảo lãnh chấm dứt;\n2. Việc bảo lãnh được hủy bỏ hoặc được thay thế bằng biện pháp bảo đảm khác;\n3. Bên bảo lãnh đã thực hiện nghĩa vụ bảo lãnh;\n4. Theo thỏa thuận của các bên.\nTiểu mục 7\nTÍN CHẤP",
+  "content_html": "<p>Bảo lãnh chấm dứt trong trường hợp sau đây:</p><p>1. Nghĩa vụ được bảo lãnh chấm dứt;</p><p>2. Việc bảo lãnh được hủy bỏ hoặc được thay thế bằng biện pháp bảo đảm khác;</p><p>3. Bên bảo lãnh đã thực hiện nghĩa vụ bảo lãnh;</p><p>4. Theo thỏa thuận của các bên.</p><p>Tiểu mục 7</p><p>TÍN CHẤP</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ được bảo lãnh chấm dứt;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc bảo lãnh được hủy bỏ hoặc được thay thế bằng biện pháp bảo đảm khác;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Bên bảo lãnh đã thực hiện nghĩa vụ bảo lãnh;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Theo thỏa thuận của các bên.\nTiểu mục 7\nTÍN CHẤP"
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "bao_lanh",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bảo lãnh",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ",
+    "tín chấp"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:38a6e928b35da1c2c151ffd9dc0e0c162b75d4f54edd8897bcccd10f7fdd8a1d"
+}

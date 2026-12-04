@@ -1,0 +1,40 @@
+{
+  "id": "91-2015-QH13-dieu-612",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "612",
+  "article_title": "Di sản",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxi",
+  "chapter_title": "Quy Định Chung",
+  "section": null,
+  "section_title": null,
+  "content": "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.",
+  "content_html": "<p>Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Di sản bao gồm tài sản riêng của người chết, phần tài sản của người chết trong tài sản chung với người khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:27bebff45c347e60a7ff9f6242f65e04d1c41267fb9ffefecac1141fc09d7473"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "91-2015-QH13-dieu-393",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "393",
+  "article_title": "Chấp nhận đề nghị giao kết hợp đồng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "1. Chấp nhận đề nghị giao kết hợp đồng là sự trả lời của bên được đề nghị về việc chấp nhận toàn bộ nội dung của đề nghị.\n2. Sự im lặng của bên được đề nghị không được coi là chấp nhận đề nghị giao kết hợp đồng, trừ trường hợp có thỏa thuận hoặc theo thói quen đã được xác lập giữa các bên.",
+  "content_html": "<p>1. Chấp nhận đề nghị giao kết hợp đồng là sự trả lời của bên được đề nghị về việc chấp nhận toàn bộ nội dung của đề nghị.</p><p>2. Sự im lặng của bên được đề nghị không được coi là chấp nhận đề nghị giao kết hợp đồng, trừ trường hợp có thỏa thuận hoặc theo thói quen đã được xác lập giữa các bên.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chấp nhận đề nghị giao kết hợp đồng là sự trả lời của bên được đề nghị về việc chấp nhận toàn bộ nội dung của đề nghị."
+    },
+    {
+      "clause_number": "2",
+      "content": "Sự im lặng của bên được đề nghị không được coi là chấp nhận đề nghị giao kết hợp đồng, trừ trường hợp có thỏa thuận hoặc theo thói quen đã được xác lập giữa các bên."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su"
+  ],
+  "keywords": [
+    "giao kết hợp đồng",
+    "hợp đồng"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:6f947513ed97a3c5fd1c94b8477b89026939899a5114c42fd10b01f50f77feac"
+}

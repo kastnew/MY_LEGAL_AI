@@ -1,0 +1,64 @@
+{
+  "id": "91-2015-QH13-dieu-626",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "626",
+  "article_title": "Quyền của người lập di chúc",
+  "part": "Phần Thứ Tư",
+  "part_title": "Thừa Kế",
+  "chapter": "Chương Xxii",
+  "chapter_title": "Thừa Kế Theo Di Chúc",
+  "section": null,
+  "section_title": null,
+  "content": "Người lập di chúc có quyền sau đây:\n1. Chỉ định người thừa kế; truất quyền hưởng di sản của người thừa kế.\n2. Phân định phần di sản cho từng người thừa kế.\n3. Dành một phần tài sản trong khối di sản để di tặng, thờ cúng.\n4. Giao nghĩa vụ cho người thừa kế.\n5. Chỉ định người giữ di chúc, người quản lý di sản, người phân chia di sản.",
+  "content_html": "<p>Người lập di chúc có quyền sau đây:</p><p>1. Chỉ định người thừa kế; truất quyền hưởng di sản của người thừa kế.</p><p>2. Phân định phần di sản cho từng người thừa kế.</p><p>3. Dành một phần tài sản trong khối di sản để di tặng, thờ cúng.</p><p>4. Giao nghĩa vụ cho người thừa kế.</p><p>5. Chỉ định người giữ di chúc, người quản lý di sản, người phân chia di sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Chỉ định người thừa kế; truất quyền hưởng di sản của người thừa kế."
+    },
+    {
+      "clause_number": "2",
+      "content": "Phân định phần di sản cho từng người thừa kế."
+    },
+    {
+      "clause_number": "3",
+      "content": "Dành một phần tài sản trong khối di sản để di tặng, thờ cúng."
+    },
+    {
+      "clause_number": "4",
+      "content": "Giao nghĩa vụ cho người thừa kế."
+    },
+    {
+      "clause_number": "5",
+      "content": "Chỉ định người giữ di chúc, người quản lý di sản, người phân chia di sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "di_chuc",
+    "nghia_vu_dan_su",
+    "tai_san",
+    "thua_ke"
+  ],
+  "keywords": [
+    "di chúc",
+    "nghĩa vụ",
+    "phân chia di sản",
+    "thừa kế",
+    "thừa kế theo di chúc",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:02285cc3e16ab81a81b63d599f48ee61137668dadc36c6e9f547c6e7f5aa50a7"
+}

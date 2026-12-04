@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-437",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "437",
+  "article_title": "Trách nhiệm do giao tài sản không đúng số lượng",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 1",
+  "section_title": "Hợp Đồng Mua Bán Tài Sản",
+  "content": "1. Trường hợp bên bán giao tài sản với số lượng nhiều hơn số lượng đã thoả thuận thì bên mua có quyền nhận hoặc không nhận phần dôi ra; nếu nhận thì phải thanh toán đối với phần dôi ra theo giá được thỏa thuận trong hợp đồng, trừ trường hợp có thỏa thuận khác.\n2. Trường hợp bên bán giao ít hơn số lượng đã thoả thuận thì bên mua có một trong các quyền sau đây:\na) Nhận phần đã giao và định thời hạn để bên bán giao tiếp phần còn thiếu;\nb) Nhận phần đã giao và yêu cầu bồi thường thiệt hại;\nc) Hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại nếu việc vi phạm làm cho bên mua không đạt được mục đích giao kết hợp đồng.",
+  "content_html": "<p>1. Trường hợp bên bán giao tài sản với số lượng nhiều hơn số lượng đã thoả thuận thì bên mua có quyền nhận hoặc không nhận phần dôi ra; nếu nhận thì phải thanh toán đối với phần dôi ra theo giá được thỏa thuận trong hợp đồng, trừ trường hợp có thỏa thuận khác.</p><p>2. Trường hợp bên bán giao ít hơn số lượng đã thoả thuận thì bên mua có một trong các quyền sau đây:</p><p>a) Nhận phần đã giao và định thời hạn để bên bán giao tiếp phần còn thiếu;</p><p>b) Nhận phần đã giao và yêu cầu bồi thường thiệt hại;</p><p>c) Hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại nếu việc vi phạm làm cho bên mua không đạt được mục đích giao kết hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên bán giao tài sản với số lượng nhiều hơn số lượng đã thoả thuận thì bên mua có quyền nhận hoặc không nhận phần dôi ra; nếu nhận thì phải thanh toán đối với phần dôi ra theo giá được thỏa thuận trong hợp đồng, trừ trường hợp có thỏa thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp bên bán giao ít hơn số lượng đã thoả thuận thì bên mua có một trong các quyền sau đây:\na) Nhận phần đã giao và định thời hạn để bên bán giao tiếp phần còn thiếu;\nb) Nhận phần đã giao và yêu cầu bồi thường thiệt hại;\nc) Hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại nếu việc vi phạm làm cho bên mua không đạt được mục đích giao kết hợp đồng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "giao kết hợp đồng",
+    "hợp đồng",
+    "hủy bỏ hợp đồng",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:06342082d11062913da83276615f34801c9636b167507a295a01d9dd2df324ca"
+}

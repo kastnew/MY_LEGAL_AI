@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-559",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "559",
+  "article_title": "Trả lại tài sản gửi giữ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 12",
+  "section_title": "Hợp Đồng Gửi Giữ Tài Sản",
+  "content": "1. Bên giữ phải trả lại chính tài sản đã nhận và cả hoa lợi nếu có, trừ trường hợp có thoả thuận khác. Địa điểm trả tài sản gửi giữ là nơi gửi; nếu bên gửi yêu cầu trả tài sản ở địa điểm khác thì phải chịu chi phí vận chuyển đến nơi đó, trừ trường hợp có thoả thuận khác.\n2. Bên giữ phải trả lại tài sản đúng thời hạn và chỉ có quyền yêu cầu bên gửi lấy lại tài sản trước thời hạn, nếu có lý do chính đáng.",
+  "content_html": "<p>1. Bên giữ phải trả lại chính tài sản đã nhận và cả hoa lợi nếu có, trừ trường hợp có thoả thuận khác. Địa điểm trả tài sản gửi giữ là nơi gửi; nếu bên gửi yêu cầu trả tài sản ở địa điểm khác thì phải chịu chi phí vận chuyển đến nơi đó, trừ trường hợp có thoả thuận khác.</p><p>2. Bên giữ phải trả lại tài sản đúng thời hạn và chỉ có quyền yêu cầu bên gửi lấy lại tài sản trước thời hạn, nếu có lý do chính đáng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên giữ phải trả lại chính tài sản đã nhận và cả hoa lợi nếu có, trừ trường hợp có thoả thuận khác. Địa điểm trả tài sản gửi giữ là nơi gửi; nếu bên gửi yêu cầu trả tài sản ở địa điểm khác thì phải chịu chi phí vận chuyển đến nơi đó, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Bên giữ phải trả lại tài sản đúng thời hạn và chỉ có quyền yêu cầu bên gửi lấy lại tài sản trước thời hạn, nếu có lý do chính đáng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "thời hạn",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:4dd5786fc394a7a51280d4a65b4b84fdd35a8ac46cbe8ea50977e494212cdb54"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-537",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "537",
+  "article_title": "Quyền của bên thuê vận chuyển",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 10",
+  "section_title": "Hợp Đồng Vận Chuyển",
+  "content": "1. Yêu cầu bên vận chuyển chuyên chở tài sản đến đúng địa điểm, thời điểm đã thoả thuận.\n2. Trực tiếp hoặc chỉ định người thứ ba nhận lại tài sản đã thuê vận chuyển.",
+  "content_html": "<p>1. Yêu cầu bên vận chuyển chuyên chở tài sản đến đúng địa điểm, thời điểm đã thoả thuận.</p><p>2. Trực tiếp hoặc chỉ định người thứ ba nhận lại tài sản đã thuê vận chuyển.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Yêu cầu bên vận chuyển chuyên chở tài sản đến đúng địa điểm, thời điểm đã thoả thuận."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trực tiếp hoặc chỉ định người thứ ba nhận lại tài sản đã thuê vận chuyển."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_thue",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c97ce2af1138e9f626bafa248ffe494804ab3dee2c20011c93c366b798d4ee11"
+}

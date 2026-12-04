@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-341",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "341",
+  "article_title": "Miễn việc thực hiện nghĩa vụ bảo lãnh",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "1. Trường hợp bên bảo lãnh phải thực hiện nghĩa vụ bảo lãnh mà bên nhận bảo lãnh miễn việc thực hiện nghĩa vụ cho bên bảo lãnh thì bên được bảo lãnh không phải thực hiện nghĩa vụ đối với bên nhận bảo lãnh, trừ trường hợp có thoả thuận hoặc pháp luật có quy định khác.\n2. Trường hợp chỉ một trong số nhiều người cùng bảo lãnh liên đới được miễn việc thực hiện phần nghĩa vụ bảo lãnh của mình thì những người khác vẫn phải thực hiện nghĩa vụ bảo lãnh của họ.\n3. Trường hợp một trong số những người nhận bảo lãnh liên đới miễn cho bên bảo lãnh không phải thực hiện phần nghĩa vụ đối với mình thì bên bảo lãnh vẫn phải thực hiện phần nghĩa vụ còn lại đối với những người nhận bảo lãnh liên đới còn lại.",
+  "content_html": "<p>1. Trường hợp bên bảo lãnh phải thực hiện nghĩa vụ bảo lãnh mà bên nhận bảo lãnh miễn việc thực hiện nghĩa vụ cho bên bảo lãnh thì bên được bảo lãnh không phải thực hiện nghĩa vụ đối với bên nhận bảo lãnh, trừ trường hợp có thoả thuận hoặc pháp luật có quy định khác.</p><p>2. Trường hợp chỉ một trong số nhiều người cùng bảo lãnh liên đới được miễn việc thực hiện phần nghĩa vụ bảo lãnh của mình thì những người khác vẫn phải thực hiện nghĩa vụ bảo lãnh của họ.</p><p>3. Trường hợp một trong số những người nhận bảo lãnh liên đới miễn cho bên bảo lãnh không phải thực hiện phần nghĩa vụ đối với mình thì bên bảo lãnh vẫn phải thực hiện phần nghĩa vụ còn lại đối với những người nhận bảo lãnh liên đới còn lại.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên bảo lãnh phải thực hiện nghĩa vụ bảo lãnh mà bên nhận bảo lãnh miễn việc thực hiện nghĩa vụ cho bên bảo lãnh thì bên được bảo lãnh không phải thực hiện nghĩa vụ đối với bên nhận bảo lãnh, trừ trường hợp có thoả thuận hoặc pháp luật có quy định khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp chỉ một trong số nhiều người cùng bảo lãnh liên đới được miễn việc thực hiện phần nghĩa vụ bảo lãnh của mình thì những người khác vẫn phải thực hiện nghĩa vụ bảo lãnh của họ."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp một trong số những người nhận bảo lãnh liên đới miễn cho bên bảo lãnh không phải thực hiện phần nghĩa vụ đối với mình thì bên bảo lãnh vẫn phải thực hiện phần nghĩa vụ còn lại đối với những người nhận bảo lãnh liên đới còn lại."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "bao_lanh",
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bảo lãnh",
+    "nghĩa vụ",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:77774aed49bf68d370fb7826bdb7943c1d62ffee6d2e2e860f01294cecd027ea"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "91-2015-QH13-dieu-40",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "40",
+  "article_title": "Nơi cư trú của cá nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 3",
+  "section_title": "Nơi Cư Trú",
+  "content": "1. Nơi cư trú của cá nhân là nơi người đó thường xuyên sinh sống.\n2. Trường hợp không xác định được nơi cư trú của cá nhân theo quy định tại khoản 1 Điều này thì nơi cư trú của cá nhân là nơi người đó đang sinh sống.\n3. Trường hợp một bên trong quan hệ dân sự thay đổi nơi cư trú gắn với việc thực hiện quyền, nghĩa vụ thì phải thông báo cho bên kia biết về nơi cư trú mới.",
+  "content_html": "<p>1. Nơi cư trú của cá nhân là nơi người đó thường xuyên sinh sống.</p><p>2. Trường hợp không xác định được nơi cư trú của cá nhân theo quy định tại khoản 1 Điều này thì nơi cư trú của cá nhân là nơi người đó đang sinh sống.</p><p>3. Trường hợp một bên trong quan hệ dân sự thay đổi nơi cư trú gắn với việc thực hiện quyền, nghĩa vụ thì phải thông báo cho bên kia biết về nơi cư trú mới.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nơi cư trú của cá nhân là nơi người đó thường xuyên sinh sống."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp không xác định được nơi cư trú của cá nhân theo quy định tại khoản 1 Điều này thì nơi cư trú của cá nhân là nơi người đó đang sinh sống."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp một bên trong quan hệ dân sự thay đổi nơi cư trú gắn với việc thực hiện quyền, nghĩa vụ thì phải thông báo cho bên kia biết về nơi cư trú mới."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "nơi cư trú"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ac8901e903cfec6a62238177b432daccfd8455116d3f36dceaff297b4ca36de3"
+}

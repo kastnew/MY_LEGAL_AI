@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-670",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "670",
+  "article_title": "Trường hợp không áp dụng pháp luật nước ngoài",
+  "part": "Phần Thứ Năm",
+  "part_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Dân Sự Có Yếu Tố Nước Ngoài",
+  "chapter": "Chương Xxv",
+  "chapter_title": "Quy Định Chung",
+  "section": null,
+  "section_title": null,
+  "content": "1. Pháp luật nước ngoài được dẫn chiếu đến không được áp dụng trong trường hợp sau đây:\na) Hậu quả của việc áp dụng pháp luật nước ngoài trái với các nguyên tắc cơ bản của pháp luật Việt Nam;\nb) Nội dung của pháp luật nước ngoài không xác định được mặc dù đã áp dụng các biện pháp cần thiết theo quy định của pháp luật tố tụng.\n2. Trường hợp pháp luật nước ngoài không được áp dụng theo quy định tại khoản 1 Điều này thì pháp luật Việt Nam được áp dụng.",
+  "content_html": "<p>1. Pháp luật nước ngoài được dẫn chiếu đến không được áp dụng trong trường hợp sau đây:</p><p>a) Hậu quả của việc áp dụng pháp luật nước ngoài trái với các nguyên tắc cơ bản của pháp luật Việt Nam;</p><p>b) Nội dung của pháp luật nước ngoài không xác định được mặc dù đã áp dụng các biện pháp cần thiết theo quy định của pháp luật tố tụng.</p><p>2. Trường hợp pháp luật nước ngoài không được áp dụng theo quy định tại khoản 1 Điều này thì pháp luật Việt Nam được áp dụng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Pháp luật nước ngoài được dẫn chiếu đến không được áp dụng trong trường hợp sau đây:\na) Hậu quả của việc áp dụng pháp luật nước ngoài trái với các nguyên tắc cơ bản của pháp luật Việt Nam;\nb) Nội dung của pháp luật nước ngoài không xác định được mặc dù đã áp dụng các biện pháp cần thiết theo quy định của pháp luật tố tụng."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp pháp luật nước ngoài không được áp dụng theo quy định tại khoản 1 Điều này thì pháp luật Việt Nam được áp dụng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su"
+  ],
+  "keywords": [
+    "áp dụng pháp luật nước ngoài"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:87850ebdc8909fdb605a00a3f8fe4eca94a7246c6b496d9ac834e9f57396833e"
+}

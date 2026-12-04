@@ -1,0 +1,84 @@
+{
+  "id": "91-2015-QH13-dieu-505",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "505",
+  "article_title": "Nội dung của hợp đồng hợp tác",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 8",
+  "section_title": "Hợp Đồng Hợp Tác",
+  "content": "Hợp đồng hợp tác có nội dung chủ yếu sau đây:\n1. Mục đích, thời hạn hợp tác;\n2. Họ, tên, nơi cư trú của cá nhân; tên, trụ sở của pháp nhân;\n3. Tài sản đóng góp, nếu có;\n4. Đóng góp bằng sức lao động, nếu có;\n5. Phương thức phân chia hoa lợi, lợi tức;\n6. Quyền, nghĩa vụ của thành viên hợp tác;\n7. Quyền, nghĩa vụ của người đại diện, nếu có;\n8. Điều kiện tham gia và rút khỏi hợp đồng hợp tác của thành viên, nếu có;\n9. Điều kiện chấm dứt hợp tác.",
+  "content_html": "<p>Hợp đồng hợp tác có nội dung chủ yếu sau đây:</p><p>1. Mục đích, thời hạn hợp tác;</p><p>2. Họ, tên, nơi cư trú của cá nhân; tên, trụ sở của pháp nhân;</p><p>3. Tài sản đóng góp, nếu có;</p><p>4. Đóng góp bằng sức lao động, nếu có;</p><p>5. Phương thức phân chia hoa lợi, lợi tức;</p><p>6. Quyền, nghĩa vụ của thành viên hợp tác;</p><p>7. Quyền, nghĩa vụ của người đại diện, nếu có;</p><p>8. Điều kiện tham gia và rút khỏi hợp đồng hợp tác của thành viên, nếu có;</p><p>9. Điều kiện chấm dứt hợp tác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Mục đích, thời hạn hợp tác;"
+    },
+    {
+      "clause_number": "2",
+      "content": "Họ, tên, nơi cư trú của cá nhân; tên, trụ sở của pháp nhân;"
+    },
+    {
+      "clause_number": "3",
+      "content": "Tài sản đóng góp, nếu có;"
+    },
+    {
+      "clause_number": "4",
+      "content": "Đóng góp bằng sức lao động, nếu có;"
+    },
+    {
+      "clause_number": "5",
+      "content": "Phương thức phân chia hoa lợi, lợi tức;"
+    },
+    {
+      "clause_number": "6",
+      "content": "Quyền, nghĩa vụ của thành viên hợp tác;"
+    },
+    {
+      "clause_number": "7",
+      "content": "Quyền, nghĩa vụ của người đại diện, nếu có;"
+    },
+    {
+      "clause_number": "8",
+      "content": "Điều kiện tham gia và rút khỏi hợp đồng hợp tác của thành viên, nếu có;"
+    },
+    {
+      "clause_number": "9",
+      "content": "Điều kiện chấm dứt hợp tác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "phap_nhan",
+    "tai_san"
+  ],
+  "keywords": [
+    "hoa lợi, lợi tức",
+    "hợp đồng",
+    "hợp đồng hợp tác",
+    "nghĩa vụ",
+    "nơi cư trú",
+    "pháp nhân",
+    "thời hạn",
+    "tài sản",
+    "đại diện"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:e3958c01d1f96ff549af1c4fc34d8798e66a509ca125381a3eeda5f8b4304327"
+}

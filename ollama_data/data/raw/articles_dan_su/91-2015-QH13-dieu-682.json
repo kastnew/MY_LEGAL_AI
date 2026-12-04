@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-682",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "682",
+  "article_title": "Giám hộ",
+  "part": "Phần Thứ Năm",
+  "part_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Dân Sự Có Yếu Tố Nước Ngoài",
+  "chapter": "Chương Xxvii",
+  "chapter_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Tài Sản, Quan Hệ Nhân Thân",
+  "section": null,
+  "section_title": null,
+  "content": "Giám hộ được xác định theo pháp luật của nước nơi người được giám hộ cư trú.",
+  "content_html": "<p>Giám hộ được xác định theo pháp luật của nước nơi người được giám hộ cư trú.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Giám hộ được xác định theo pháp luật của nước nơi người được giám hộ cư trú."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giam_ho",
+    "quyen_nhan_than",
+    "tai_san"
+  ],
+  "keywords": [
+    "giám hộ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:daaba565e8b52e0c798ddd20ece8e1146889350021e44b31d4b5a13a04e2b9d6"
+}

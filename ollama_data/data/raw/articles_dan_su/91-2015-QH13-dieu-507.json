@@ -1,0 +1,58 @@
+{
+  "id": "91-2015-QH13-dieu-507",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "507",
+  "article_title": "Quyền, nghĩa vụ của thành viên hợp tác",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 8",
+  "section_title": "Hợp Đồng Hợp Tác",
+  "content": "1. Được hưởng hoa lợi, lợi tức thu được từ hoạt động hợp tác.\n2. Tham gia quyết định các vấn đề liên quan đến thực hiện hợp đồng hợp tác, giám sát hoạt động hợp tác.\n3. Bồi thường thiệt hại cho các thành viên hợp tác khác do lỗi của mình gây ra.\n4. Thực hiện quyền, nghĩa vụ khác theo hợp đồng.",
+  "content_html": "<p>1. Được hưởng hoa lợi, lợi tức thu được từ hoạt động hợp tác.</p><p>2. Tham gia quyết định các vấn đề liên quan đến thực hiện hợp đồng hợp tác, giám sát hoạt động hợp tác.</p><p>3. Bồi thường thiệt hại cho các thành viên hợp tác khác do lỗi của mình gây ra.</p><p>4. Thực hiện quyền, nghĩa vụ khác theo hợp đồng.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Được hưởng hoa lợi, lợi tức thu được từ hoạt động hợp tác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Tham gia quyết định các vấn đề liên quan đến thực hiện hợp đồng hợp tác, giám sát hoạt động hợp tác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Bồi thường thiệt hại cho các thành viên hợp tác khác do lỗi của mình gây ra."
+    },
+    {
+      "clause_number": "4",
+      "content": "Thực hiện quyền, nghĩa vụ khác theo hợp đồng."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "boi_thuong_thiet_hai",
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "bồi thường thiệt hại",
+    "hoa lợi, lợi tức",
+    "hợp đồng",
+    "hợp đồng hợp tác",
+    "nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:580b7c6c2759c237b05446629850cfe6bc5a67a9464eb5aebf863e84ff90852c"
+}

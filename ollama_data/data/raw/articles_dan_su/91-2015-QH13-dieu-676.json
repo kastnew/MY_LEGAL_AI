@@ -1,0 +1,56 @@
+{
+  "id": "91-2015-QH13-dieu-676",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "676",
+  "article_title": "Pháp nhân",
+  "part": "Phần Thứ Năm",
+  "part_title": "Pháp Luật Áp Dụng Đối Với Quan Hệ Dân Sự Có Yếu Tố Nước Ngoài",
+  "chapter": "Chương Xxvi",
+  "chapter_title": "Pháp Luật Áp Dụng Đối Với Cá Nhân, Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "1. Quốc tịch của pháp nhân được xác định theo pháp luật của nước nơi pháp nhân thành lập.\n2. Năng lực pháp luật dân sự của pháp nhân; tên gọi của pháp nhân; đại diện theo pháp luật của pháp nhân; việc tổ chức, tổ chức lại, giải thể pháp nhân; quan hệ giữa pháp nhân với thành viên của pháp nhân; trách nhiệm của pháp nhân và thành viên của pháp nhân đối với các nghĩa vụ của pháp nhân được xác định theo pháp luật của nước mà pháp nhân có quốc tịch, trừ trường hợp quy định tại khoản 3 Điều này.\n3. Trường hợp pháp nhân nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam thì năng lực pháp luật dân sự của pháp nhân nước ngoài đó được xác định theo pháp luật Việt Nam.",
+  "content_html": "<p>1. Quốc tịch của pháp nhân được xác định theo pháp luật của nước nơi pháp nhân thành lập.</p><p>2. Năng lực pháp luật dân sự của pháp nhân; tên gọi của pháp nhân; đại diện theo pháp luật của pháp nhân; việc tổ chức, tổ chức lại, giải thể pháp nhân; quan hệ giữa pháp nhân với thành viên của pháp nhân; trách nhiệm của pháp nhân và thành viên của pháp nhân đối với các nghĩa vụ của pháp nhân được xác định theo pháp luật của nước mà pháp nhân có quốc tịch, trừ trường hợp quy định tại khoản 3 Điều này.</p><p>3. Trường hợp pháp nhân nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam thì năng lực pháp luật dân sự của pháp nhân nước ngoài đó được xác định theo pháp luật Việt Nam.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Quốc tịch của pháp nhân được xác định theo pháp luật của nước nơi pháp nhân thành lập."
+    },
+    {
+      "clause_number": "2",
+      "content": "Năng lực pháp luật dân sự của pháp nhân; tên gọi của pháp nhân; đại diện theo pháp luật của pháp nhân; việc tổ chức, tổ chức lại, giải thể pháp nhân; quan hệ giữa pháp nhân với thành viên của pháp nhân; trách nhiệm của pháp nhân và thành viên của pháp nhân đối với các nghĩa vụ của pháp nhân được xác định theo pháp luật của nước mà pháp nhân có quốc tịch, trừ trường hợp quy định tại khoản 3 Điều này."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp pháp nhân nước ngoài xác lập, thực hiện giao dịch dân sự tại Việt Nam thì năng lực pháp luật dân sự của pháp nhân nước ngoài đó được xác định theo pháp luật Việt Nam."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dai_dien",
+    "dan_su",
+    "giao_dich_dan_su",
+    "nghia_vu_dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "nghĩa vụ",
+    "năng lực pháp luật",
+    "pháp nhân",
+    "đại diện",
+    "đại diện theo pháp luật"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:e47ac8a3e4308e7af5e88f0bef1470ab3beeed2387d9c89056980fb2197c0bfa"
+}

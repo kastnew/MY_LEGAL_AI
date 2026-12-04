@@ -1,0 +1,40 @@
+{
+  "id": "91-2015-QH13-dieu-80",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "80",
+  "article_title": "Quốc tịch của pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iv",
+  "chapter_title": "Pháp Nhân",
+  "section": null,
+  "section_title": null,
+  "content": "Pháp nhân được thành lập theo pháp luật Việt Nam là pháp nhân Việt Nam.",
+  "content_html": "<p>Pháp nhân được thành lập theo pháp luật Việt Nam là pháp nhân Việt Nam.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Pháp nhân được thành lập theo pháp luật Việt Nam là pháp nhân Việt Nam."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "phap_nhan"
+  ],
+  "keywords": [
+    "pháp nhân"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:b717cef8a02bc89ee1f10d86b6d7b3cbc80a20c2a098d9541a73701a5b530344"
+}

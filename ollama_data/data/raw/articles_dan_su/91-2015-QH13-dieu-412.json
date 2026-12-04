@@ -1,0 +1,47 @@
+{
+  "id": "91-2015-QH13-dieu-412",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "412",
+  "article_title": "Cầm giữ tài sản trong hợp đồng song vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Trường hợp bên có nghĩa vụ không thực hiện đúng nghĩa vụ của mình thì bên có quyền xác lập quyền cầm giữ tài sản đối với tài sản của bên có nghĩa vụ theo quy định từ Điều 346 đến Điều 350 của Bộ luật này.",
+  "content_html": "<p>Trường hợp bên có nghĩa vụ không thực hiện đúng nghĩa vụ của mình thì bên có quyền xác lập quyền cầm giữ tài sản đối với tài sản của bên có nghĩa vụ theo quy định từ Điều 346 đến Điều 350 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp bên có nghĩa vụ không thực hiện đúng nghĩa vụ của mình thì bên có quyền xác lập quyền cầm giữ tài sản đối với tài sản của bên có nghĩa vụ theo quy định từ Điều 346 đến Điều 350 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-346",
+    "91-2015-QH13-dieu-350"
+  ],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:8eaef79f51c15f2179fd7e911564939658c36be02223473e797e234365cc6ff0"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "91-2015-QH13-dieu-103",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "103",
+  "article_title": "Trách nhiệm dân sự của thành viên hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Vi",
+  "chapter_title": "Hộ Gia Đình, Tổ Hợp Tác Và Tổ Chức Khác Không Có Tư Cách Pháp Nhân Trong Quan Hệ Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "1. Nghĩa vụ dân sự phát sinh từ việc tham gia quan hệ dân sự của hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân được bảo đảm thực hiện bằng tài sản chung của các thành viên.\n2. Trường hợp các thành viên không có hoặc không đủ tài sản chung để thực hiện nghĩa vụ chung thì người có quyền có thể yêu cầu các thành viên thực hiện nghĩa vụ theo quy định tại Điều 288 của Bộ luật này.\n3. Trường hợp các bên không có thỏa thuận, hợp đồng hợp tác hoặc luật không có quy định khác thì các thành viên chịu trách nhiệm dân sự quy định tại khoản 1 và khoản 2 Điều này theo phần tương ứng với phần đóng góp tài sản của mình, nếu không xác định được theo phần tương ứng thì xác định theo phần bằng nhau.",
+  "content_html": "<p>1. Nghĩa vụ dân sự phát sinh từ việc tham gia quan hệ dân sự của hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân được bảo đảm thực hiện bằng tài sản chung của các thành viên.</p><p>2. Trường hợp các thành viên không có hoặc không đủ tài sản chung để thực hiện nghĩa vụ chung thì người có quyền có thể yêu cầu các thành viên thực hiện nghĩa vụ theo quy định tại Điều 288 của Bộ luật này.</p><p>3. Trường hợp các bên không có thỏa thuận, hợp đồng hợp tác hoặc luật không có quy định khác thì các thành viên chịu trách nhiệm dân sự quy định tại khoản 1 và khoản 2 Điều này theo phần tương ứng với phần đóng góp tài sản của mình, nếu không xác định được theo phần tương ứng thì xác định theo phần bằng nhau.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ dân sự phát sinh từ việc tham gia quan hệ dân sự của hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân được bảo đảm thực hiện bằng tài sản chung của các thành viên."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp các thành viên không có hoặc không đủ tài sản chung để thực hiện nghĩa vụ chung thì người có quyền có thể yêu cầu các thành viên thực hiện nghĩa vụ theo quy định tại Điều 288 của Bộ luật này."
+    },
+    {
+      "clause_number": "3",
+      "content": "Trường hợp các bên không có thỏa thuận, hợp đồng hợp tác hoặc luật không có quy định khác thì các thành viên chịu trách nhiệm dân sự quy định tại khoản 1 và khoản 2 Điều này theo phần tương ứng với phần đóng góp tài sản của mình, nếu không xác định được theo phần tương ứng thì xác định theo phần bằng nhau."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [
+    "91-2015-QH13-dieu-288"
+  ],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su",
+    "phap_nhan",
+    "tai_san"
+  ],
+  "keywords": [
+    "hộ gia đình",
+    "hợp đồng",
+    "hợp đồng hợp tác",
+    "nghĩa vụ",
+    "nghĩa vụ dân sự",
+    "pháp nhân",
+    "thực hiện nghĩa vụ",
+    "tài sản",
+    "tổ hợp tác"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:c002967c4a4e57f506e247911b6682d27bdc9e8a9e000fc55afe8b512d8104ad"
+}

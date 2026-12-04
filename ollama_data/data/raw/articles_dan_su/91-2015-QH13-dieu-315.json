@@ -1,0 +1,56 @@
+{
+  "id": "91-2015-QH13-dieu-315",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "315",
+  "article_title": "Chấm dứt cầm cố tài sản",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 3",
+  "section_title": "Bảo Đảm Thực Hiện Nghĩa Vụ",
+  "content": "Cầm cố tài sản chấm dứt trong trường hợp sau đây:\n1. Nghĩa vụ được bảo đảm bằng cầm cố chấm dứt.\n2. Việc cầm cố tài sản được hủy bỏ hoặc được thay thế bằng biện pháp bảo đảm khác.\n3. Tài sản cầm cố đã được xử lý.\n4. Theo thoả thuận của các bên.",
+  "content_html": "<p>Cầm cố tài sản chấm dứt trong trường hợp sau đây:</p><p>1. Nghĩa vụ được bảo đảm bằng cầm cố chấm dứt.</p><p>2. Việc cầm cố tài sản được hủy bỏ hoặc được thay thế bằng biện pháp bảo đảm khác.</p><p>3. Tài sản cầm cố đã được xử lý.</p><p>4. Theo thoả thuận của các bên.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Nghĩa vụ được bảo đảm bằng cầm cố chấm dứt."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc cầm cố tài sản được hủy bỏ hoặc được thay thế bằng biện pháp bảo đảm khác."
+    },
+    {
+      "clause_number": "3",
+      "content": "Tài sản cầm cố đã được xử lý."
+    },
+    {
+      "clause_number": "4",
+      "content": "Theo thoả thuận của các bên."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "cam_co",
+    "dan_su",
+    "nghia_vu_dan_su",
+    "tai_san"
+  ],
+  "keywords": [
+    "cầm cố",
+    "nghĩa vụ",
+    "tài sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:f17a3025777d47ea29ce914894277df584f9c695d5fc571a30c403648da5f36f"
+}

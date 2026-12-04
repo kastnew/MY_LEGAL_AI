@@ -1,0 +1,42 @@
+{
+  "id": "45-2019-QH14-dieu-215",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "215",
+  "article_title": "Thanh tra chuyên ngành về lao động",
+  "chapter": "Chương XVI",
+  "chapter_title": "Thanh tra lao động, xử lý vi phạm pháp luật về lao động",
+  "section": null,
+  "section_title": null,
+  "content": "1. Thẩm quyền thanh tra chuyên ngành về lao động thực hiện theo quy định của Luật Thanh tra.\n2. Việc thanh tra an toàn, vệ sinh lao động thực hiện theo quy định của Luật An toàn, vệ sinh lao động.",
+  "content_html": "<p>1. Thẩm quyền thanh tra chuyên ngành về lao động thực hiện theo quy định của Luật Thanh tra.</p><p>2. Việc thanh tra an toàn, vệ sinh lao động thực hiện theo quy định của Luật An toàn, vệ sinh lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Thẩm quyền thanh tra chuyên ngành về lao động thực hiện theo quy định của Luật Thanh tra."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc thanh tra an toàn, vệ sinh lao động thực hiện theo quy định của Luật An toàn, vệ sinh lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "an_toan_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "vệ sinh lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:5b7196117d1e7d30fafda042a0d1f22144190218292c6b0a3a0bc2ddbd41c74b"
+}

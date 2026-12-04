@@ -1,0 +1,61 @@
+{
+  "id": "91-2015-QH13-dieu-263",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "263",
+  "article_title": "Quyền và nghĩa vụ của chủ sở hữu tài sản",
+  "part": "Phần Thứ Hai",
+  "part_title": "Quyền Sở Hữu Và Quyền Khác Đối Với Tài Sản",
+  "chapter": "Chương Xiv",
+  "chapter_title": "Quyền Khác Đối Với Tài Sản",
+  "section": "Mục 2",
+  "section_title": "Quyền Hưởng Dụng",
+  "content": "1. Định đoạt tài sản nhưng không được làm thay đổi quyền hưởng dụng đã được xác lập.\n2. Yêu cầu Tòa án truất quyền hưởng dụng trong trường hợp người hưởng dụng vi phạm nghiêm trọng nghĩa vụ của mình.\n3. Không được cản trở, thực hiện hành vi khác gây khó khăn hoặc xâm phạm đến quyền, lợi ích hợp pháp của người hưởng dụng.\n4. Thực hiện nghĩa vụ sửa chữa tài sản để bảo đảm không bị suy giảm đáng kể dẫn tới tài sản không thể sử dụng được hoặc mất toàn bộ công dụng, giá trị của tài sản.",
+  "content_html": "<p>1. Định đoạt tài sản nhưng không được làm thay đổi quyền hưởng dụng đã được xác lập.</p><p>2. Yêu cầu Tòa án truất quyền hưởng dụng trong trường hợp người hưởng dụng vi phạm nghiêm trọng nghĩa vụ của mình.</p><p>3. Không được cản trở, thực hiện hành vi khác gây khó khăn hoặc xâm phạm đến quyền, lợi ích hợp pháp của người hưởng dụng.</p><p>4. Thực hiện nghĩa vụ sửa chữa tài sản để bảo đảm không bị suy giảm đáng kể dẫn tới tài sản không thể sử dụng được hoặc mất toàn bộ công dụng, giá trị của tài sản.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Định đoạt tài sản nhưng không được làm thay đổi quyền hưởng dụng đã được xác lập."
+    },
+    {
+      "clause_number": "2",
+      "content": "Yêu cầu Tòa án truất quyền hưởng dụng trong trường hợp người hưởng dụng vi phạm nghiêm trọng nghĩa vụ của mình."
+    },
+    {
+      "clause_number": "3",
+      "content": "Không được cản trở, thực hiện hành vi khác gây khó khăn hoặc xâm phạm đến quyền, lợi ích hợp pháp của người hưởng dụng."
+    },
+    {
+      "clause_number": "4",
+      "content": "Thực hiện nghĩa vụ sửa chữa tài sản để bảo đảm không bị suy giảm đáng kể dẫn tới tài sản không thể sử dụng được hoặc mất toàn bộ công dụng, giá trị của tài sản."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "nghia_vu_dan_su",
+    "quyen_huong_dung",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "nghĩa vụ",
+    "quyền hưởng dụng",
+    "quyền khác đối với tài sản",
+    "sử dụng",
+    "thực hiện nghĩa vụ",
+    "tài sản",
+    "định đoạt"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ae83701c32b6d2fb8869036a05ad5d1c4195702cf66c73519ae9c7057604aa8e"
+}

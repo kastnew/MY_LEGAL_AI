@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-120",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "120",
+  "article_title": "Giao dịch dân sự có điều kiện",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Viii",
+  "chapter_title": "Giao Dịch Dân Sự",
+  "section": null,
+  "section_title": null,
+  "content": "1. Trường hợp các bên có thỏa thuận về điều kiện phát sinh hoặc hủy bỏ giao dịch dân sự thì khi điều kiện đó xảy ra, giao dịch dân sự phát sinh hoặc hủy bỏ.\n2. Trường hợp điều kiện làm phát sinh hoặc hủy bỏ giao dịch dân sự không thể xảy ra được do hành vi cố ý cản trở trực tiếp hoặc gián tiếp của một bên thì coi như điều kiện đó đã xảy ra; trường hợp có sự tác động trực tiếp hoặc gián tiếp của một bên cố ý thúc đẩy cho điều kiện xảy ra thì coi như điều kiện đó không xảy ra.",
+  "content_html": "<p>1. Trường hợp các bên có thỏa thuận về điều kiện phát sinh hoặc hủy bỏ giao dịch dân sự thì khi điều kiện đó xảy ra, giao dịch dân sự phát sinh hoặc hủy bỏ.</p><p>2. Trường hợp điều kiện làm phát sinh hoặc hủy bỏ giao dịch dân sự không thể xảy ra được do hành vi cố ý cản trở trực tiếp hoặc gián tiếp của một bên thì coi như điều kiện đó đã xảy ra; trường hợp có sự tác động trực tiếp hoặc gián tiếp của một bên cố ý thúc đẩy cho điều kiện xảy ra thì coi như điều kiện đó không xảy ra.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Trường hợp các bên có thỏa thuận về điều kiện phát sinh hoặc hủy bỏ giao dịch dân sự thì khi điều kiện đó xảy ra, giao dịch dân sự phát sinh hoặc hủy bỏ."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trường hợp điều kiện làm phát sinh hoặc hủy bỏ giao dịch dân sự không thể xảy ra được do hành vi cố ý cản trở trực tiếp hoặc gián tiếp của một bên thì coi như điều kiện đó đã xảy ra; trường hợp có sự tác động trực tiếp hoặc gián tiếp của một bên cố ý thúc đẩy cho điều kiện xảy ra thì coi như điều kiện đó không xảy ra."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su"
+  ],
+  "keywords": [
+    "giao dịch dân sự"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:fa00cfc1ae67b8919adafba53551f85f2e4a4ba2488cfb3120ecdd43d8def0f2"
+}

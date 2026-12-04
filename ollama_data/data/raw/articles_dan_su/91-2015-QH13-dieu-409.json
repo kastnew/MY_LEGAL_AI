@@ -1,0 +1,44 @@
+{
+  "id": "91-2015-QH13-dieu-409",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "409",
+  "article_title": "Thực hiện hợp đồng đơn vụ",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xv",
+  "chapter_title": "Quy Định Chung",
+  "section": "Mục 7",
+  "section_title": "Hợp Đồng",
+  "content": "Đối với hợp đồng đơn vụ, bên có nghĩa vụ phải thực hiện nghĩa vụ đúng như đã thoả thuận, chỉ được thực hiện trước hoặc sau thời hạn nếu được bên có quyền đồng ý.",
+  "content_html": "<p>Đối với hợp đồng đơn vụ, bên có nghĩa vụ phải thực hiện nghĩa vụ đúng như đã thoả thuận, chỉ được thực hiện trước hoặc sau thời hạn nếu được bên có quyền đồng ý.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Đối với hợp đồng đơn vụ, bên có nghĩa vụ phải thực hiện nghĩa vụ đúng như đã thoả thuận, chỉ được thực hiện trước hoặc sau thời hạn nếu được bên có quyền đồng ý."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "nghia_vu_dan_su"
+  ],
+  "keywords": [
+    "hợp đồng",
+    "nghĩa vụ",
+    "thời hạn",
+    "thực hiện nghĩa vụ"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:94868b7ddb366ef6c9ce61cfccb5f2cb22fff532f158feda703957a633ca6796"
+}

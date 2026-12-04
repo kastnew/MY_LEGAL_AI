@@ -1,0 +1,47 @@
+{
+  "id": "45-2019-QH14-dieu-90",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "90",
+  "article_title": "Tiền lương",
+  "chapter": "Chương VI",
+  "chapter_title": "Tiền lương",
+  "section": null,
+  "section_title": null,
+  "content": "1. Tiền lương là số tiền mà người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác.\n2. Mức lương theo công việc hoặc chức danh không được thấp hơn mức lương tối thiểu.\n3. Người sử dụng lao động phải bảo đảm trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau.",
+  "content_html": "<p>1. Tiền lương là số tiền mà người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác.</p><p>2. Mức lương theo công việc hoặc chức danh không được thấp hơn mức lương tối thiểu.</p><p>3. Người sử dụng lao động phải bảo đảm trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Tiền lương là số tiền mà người sử dụng lao động trả cho người lao động theo thỏa thuận để thực hiện công việc, bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Mức lương theo công việc hoặc chức danh không được thấp hơn mức lương tối thiểu."
+    },
+    {
+      "clause_number": "3",
+      "content": "Người sử dụng lao động phải bảo đảm trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "lao_dong",
+    "tien_luong"
+  ],
+  "keywords": [
+    "mức lương tối thiểu",
+    "tiền lương"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:7565508a8d7ff6d3c011ecda08881332a9bc9734c4d8a89d325bac3864399ab0"
+}

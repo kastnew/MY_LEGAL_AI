@@ -1,0 +1,53 @@
+{
+  "id": "45-2019-QH14-dieu-55",
+  "law_id": "45/2019/QH14",
+  "law_name": "Bộ luật Lao động 2019",
+  "law_type": "Bộ luật",
+  "article_number": "55",
+  "article_title": "Hợp đồng cho thuê lại lao động",
+  "chapter": "Chương III",
+  "chapter_title": "Hợp đồng lao động",
+  "section": "Mục 5",
+  "section_title": "Cho thuê lại lao động",
+  "content": "1. Doanh nghiệp cho thuê lại lao động và bên thuê lại lao động phải ký kết hợp đồng cho thuê lại lao động bằng văn bản và được làm thành 02 bản, mỗi bên giữ 01 bản.\n2. Hợp đồng cho thuê lại lao động gồm các nội dung chủ yếu sau đây:\na) Địa điểm làm việc, vị trí việc làm cần sử dụng lao động thuê lại, nội dung cụ thể của công việc, yêu cầu cụ thể đối với người lao động thuê lại;\nb) Thời hạn thuê lại lao động; thời gian bắt đầu làm việc của người lao động thuê lại;\nc) Thời giờ làm việc, thời giờ nghỉ ngơi, điều kiện an toàn, vệ sinh lao động tại nơi làm việc;\nd) Trách nhiệm bồi thường tai nạn lao động, bệnh nghề nghiệp;\nđ) Nghĩa vụ của mỗi bên đối với người lao động.\n3. Hợp đồng cho thuê lại lao động không được có những thỏa thuận về quyền, lợi ích của người lao động thấp hơn so với hợp đồng lao động mà doanh nghiệp cho thuê lại lao động đã ký với người lao động.",
+  "content_html": "<p>1. Doanh nghiệp cho thuê lại lao động và bên thuê lại lao động phải ký kết hợp đồng cho thuê lại lao động bằng văn bản và được làm thành 02 bản, mỗi bên giữ 01 bản.</p><p>2. Hợp đồng cho thuê lại lao động gồm các nội dung chủ yếu sau đây:</p><p>a) Địa điểm làm việc, vị trí việc làm cần sử dụng lao động thuê lại, nội dung cụ thể của công việc, yêu cầu cụ thể đối với người lao động thuê lại;</p><p>b) Thời hạn thuê lại lao động; thời gian bắt đầu làm việc của người lao động thuê lại;</p><p>c) Thời giờ làm việc, thời giờ nghỉ ngơi, điều kiện an toàn, vệ sinh lao động tại nơi làm việc;</p><p>d) Trách nhiệm bồi thường tai nạn lao động, bệnh nghề nghiệp;</p><p>đ) Nghĩa vụ của mỗi bên đối với người lao động.</p><p>3. Hợp đồng cho thuê lại lao động không được có những thỏa thuận về quyền, lợi ích của người lao động thấp hơn so với hợp đồng lao động mà doanh nghiệp cho thuê lại lao động đã ký với người lao động.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Doanh nghiệp cho thuê lại lao động và bên thuê lại lao động phải ký kết hợp đồng cho thuê lại lao động bằng văn bản và được làm thành 02 bản, mỗi bên giữ 01 bản."
+    },
+    {
+      "clause_number": "2",
+      "content": "Hợp đồng cho thuê lại lao động gồm các nội dung chủ yếu sau đây:\na) Địa điểm làm việc, vị trí việc làm cần sử dụng lao động thuê lại, nội dung cụ thể của công việc, yêu cầu cụ thể đối với người lao động thuê lại;\nb) Thời hạn thuê lại lao động; thời gian bắt đầu làm việc của người lao động thuê lại;\nc) Thời giờ làm việc, thời giờ nghỉ ngơi, điều kiện an toàn, vệ sinh lao động tại nơi làm việc;\nd) Trách nhiệm bồi thường tai nạn lao động, bệnh nghề nghiệp;\nđ) Nghĩa vụ của mỗi bên đối với người lao động."
+    },
+    {
+      "clause_number": "3",
+      "content": "Hợp đồng cho thuê lại lao động không được có những thỏa thuận về quyền, lợi ích của người lao động thấp hơn so với hợp đồng lao động mà doanh nghiệp cho thuê lại lao động đã ký với người lao động."
+    }
+  ],
+  "effective_date": "2021-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "10/2012/QH13"
+  ],
+  "related_articles": [],
+  "tags": [
+    "an_toan_lao_dong",
+    "hop_dong_lao_dong",
+    "lao_dong"
+  ],
+  "keywords": [
+    "bệnh nghề nghiệp",
+    "cho thuê lại lao động",
+    "hợp đồng lao động",
+    "tai nạn lao động",
+    "thời giờ làm việc",
+    "thời giờ nghỉ ngơi",
+    "vệ sinh lao động"
+  ],
+  "source_url": "https://vbpl.vn/bo-luat-lao-dong/Pages/vbpq-toanvan.aspx?ItemID=139265",
+  "crawled_at": "2026-10-05T08:40:27Z",
+  "language": "vi",
+  "checksum": "sha256:d10158da63378b631964f3825b5f7335fde44463db370804962154ee62bfad54"
+}

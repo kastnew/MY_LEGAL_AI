@@ -1,0 +1,43 @@
+{
+  "id": "91-2015-QH13-dieu-20",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "20",
+  "article_title": "Người thành niên",
+  "part": "Phần Thứ Nhất",
+  "part_title": "Quy Định Chung",
+  "chapter": "Chương Iii",
+  "chapter_title": "Cá Nhân",
+  "section": "Mục 1",
+  "section_title": "Năng Lực Pháp Luật Dân Sự, Năng Lực Hành Vi Dân Sự Của Cá Nhân",
+  "content": "1. Người thành niên là người từ đủ mười tám tuổi trở lên.\n2. Người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp quy định tại các điều 22, 23 và 24 của Bộ luật này.",
+  "content_html": "<p>1. Người thành niên là người từ đủ mười tám tuổi trở lên.</p><p>2. Người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp quy định tại các điều 22, 23 và 24 của Bộ luật này.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Người thành niên là người từ đủ mười tám tuổi trở lên."
+    },
+    {
+      "clause_number": "2",
+      "content": "Người thành niên có năng lực hành vi dân sự đầy đủ, trừ trường hợp quy định tại các điều 22, 23 và 24 của Bộ luật này."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su"
+  ],
+  "keywords": [
+    "năng lực hành vi"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:5db23177034367a329e5ee57d3a3e10fe55388280594078629019f7e1094d792"
+}

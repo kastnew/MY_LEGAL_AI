@@ -1,0 +1,52 @@
+{
+  "id": "91-2015-QH13-dieu-564",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "564",
+  "article_title": "Ủy quyền lại",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 13",
+  "section_title": "Hợp Đồng Ủy Quyền",
+  "content": "1. Bên được ủy quyền được ủy quyền lại cho người khác trong trường hợp sau đây:\na) Có sự đồng ý của bên ủy quyền;\nb) Do sự kiện bất khả kháng nếu không áp dụng ủy quyền lại thì mục đích xác lập, thực hiện giao dịch dân sự vì lợi ích của người ủy quyền không thể thực hiện được.\n2. Việc ủy quyền lại không được vượt quá phạm vi ủy quyền ban đầu.\n3. Hình thức hợp đồng ủy quyền lại phải phù hợp với hình thức ủy quyền ban đầu.",
+  "content_html": "<p>1. Bên được ủy quyền được ủy quyền lại cho người khác trong trường hợp sau đây:</p><p>a) Có sự đồng ý của bên ủy quyền;</p><p>b) Do sự kiện bất khả kháng nếu không áp dụng ủy quyền lại thì mục đích xác lập, thực hiện giao dịch dân sự vì lợi ích của người ủy quyền không thể thực hiện được.</p><p>2. Việc ủy quyền lại không được vượt quá phạm vi ủy quyền ban đầu.</p><p>3. Hình thức hợp đồng ủy quyền lại phải phù hợp với hình thức ủy quyền ban đầu.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên được ủy quyền được ủy quyền lại cho người khác trong trường hợp sau đây:\na) Có sự đồng ý của bên ủy quyền;\nb) Do sự kiện bất khả kháng nếu không áp dụng ủy quyền lại thì mục đích xác lập, thực hiện giao dịch dân sự vì lợi ích của người ủy quyền không thể thực hiện được."
+    },
+    {
+      "clause_number": "2",
+      "content": "Việc ủy quyền lại không được vượt quá phạm vi ủy quyền ban đầu."
+    },
+    {
+      "clause_number": "3",
+      "content": "Hình thức hợp đồng ủy quyền lại phải phù hợp với hình thức ủy quyền ban đầu."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "giao_dich_dan_su",
+    "hop_dong_dan_su",
+    "hop_dong_uy_quyen"
+  ],
+  "keywords": [
+    "giao dịch dân sự",
+    "hợp đồng",
+    "hợp đồng ủy quyền"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:838d402fc4df4865a9540c662a482f13c4818914106fa66b4b029f53aae77395"
+}

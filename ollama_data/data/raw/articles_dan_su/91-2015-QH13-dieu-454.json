@@ -1,0 +1,51 @@
+{
+  "id": "91-2015-QH13-dieu-454",
+  "law_id": "91/2015/QH13",
+  "law_name": "Bộ luật Dân sự 2015",
+  "law_type": "Bộ luật",
+  "article_number": "454",
+  "article_title": "Chuộc lại tài sản đã bán",
+  "part": "Phần Thứ Ba",
+  "part_title": "Nghĩa Vụ Và Hợp Đồng",
+  "chapter": "Chương Xvi",
+  "chapter_title": "Một Số Hợp Đồng Thông Dụng",
+  "section": "Mục 1",
+  "section_title": "Hợp Đồng Mua Bán Tài Sản",
+  "content": "1. Bên bán có thể thoả thuận với bên mua về quyền chuộc lại tài sản đã bán sau một thời hạn gọi là thời hạn chuộc lại.\nThời hạn chuộc lại tài sản do các bên thoả thuận; trường hợp không có thỏa thuận thì thời hạn chuộc lại không quá 01 năm đối với động sản và 05 năm đối với bất động sản kể từ thời điểm giao tài sản, trừ trường hợp luật liên quan có quy định khác. Trong thời hạn này, bên bán có quyền chuộc lại bất cứ lúc nào, nhưng phải báo trước cho bên mua trong một thời gian hợp lý. Giá chuộc lại là giá thị trường tại thời điểm và địa điểm chuộc lại, trừ trường hợp có thoả thuận khác.\n2. Trong thời hạn chuộc lại, bên mua không được xác lập giao dịch chuyển quyền sở hữu tài sản cho chủ thể khác và phải chịu rủi ro đối với tài sản, trừ trường hợp có thỏa thuận khác.",
+  "content_html": "<p>1. Bên bán có thể thoả thuận với bên mua về quyền chuộc lại tài sản đã bán sau một thời hạn gọi là thời hạn chuộc lại.</p><p>Thời hạn chuộc lại tài sản do các bên thoả thuận; trường hợp không có thỏa thuận thì thời hạn chuộc lại không quá 01 năm đối với động sản và 05 năm đối với bất động sản kể từ thời điểm giao tài sản, trừ trường hợp luật liên quan có quy định khác. Trong thời hạn này, bên bán có quyền chuộc lại bất cứ lúc nào, nhưng phải báo trước cho bên mua trong một thời gian hợp lý. Giá chuộc lại là giá thị trường tại thời điểm và địa điểm chuộc lại, trừ trường hợp có thoả thuận khác.</p><p>2. Trong thời hạn chuộc lại, bên mua không được xác lập giao dịch chuyển quyền sở hữu tài sản cho chủ thể khác và phải chịu rủi ro đối với tài sản, trừ trường hợp có thỏa thuận khác.</p>",
+  "clauses": [
+    {
+      "clause_number": "1",
+      "content": "Bên bán có thể thoả thuận với bên mua về quyền chuộc lại tài sản đã bán sau một thời hạn gọi là thời hạn chuộc lại.\nThời hạn chuộc lại tài sản do các bên thoả thuận; trường hợp không có thỏa thuận thì thời hạn chuộc lại không quá 01 năm đối với động sản và 05 năm đối với bất động sản kể từ thời điểm giao tài sản, trừ trường hợp luật liên quan có quy định khác. Trong thời hạn này, bên bán có quyền chuộc lại bất cứ lúc nào, nhưng phải báo trước cho bên mua trong một thời gian hợp lý. Giá chuộc lại là giá thị trường tại thời điểm và địa điểm chuộc lại, trừ trường hợp có thoả thuận khác."
+    },
+    {
+      "clause_number": "2",
+      "content": "Trong thời hạn chuộc lại, bên mua không được xác lập giao dịch chuyển quyền sở hữu tài sản cho chủ thể khác và phải chịu rủi ro đối với tài sản, trừ trường hợp có thỏa thuận khác."
+    }
+  ],
+  "effective_date": "2017-01-01",
+  "expiry_date": null,
+  "status": "active",
+  "replaces": [
+    "33/2005/QH11"
+  ],
+  "related_articles": [],
+  "tags": [
+    "dan_su",
+    "hop_dong_dan_su",
+    "quyen_so_huu",
+    "tai_san"
+  ],
+  "keywords": [
+    "bất động sản",
+    "hợp đồng",
+    "quyền sở hữu",
+    "thời hạn",
+    "tài sản",
+    "động sản"
+  ],
+  "source_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",
+  "crawled_at": "2026-10-05T09:13:23Z",
+  "language": "vi",
+  "checksum": "sha256:ca8627a4e62dc764cd61f23494f920707e26b21a1579c3660eb97dd018aae665"
+}
