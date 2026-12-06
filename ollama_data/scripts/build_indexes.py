@@ -13,6 +13,9 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 from src.config import settings
 from src.core.embeddings import get_embedding_model
 from src.ingestion.chunker import ArticleChunker, FixedSizeChunker

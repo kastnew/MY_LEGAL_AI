@@ -76,7 +76,10 @@ class ChromaDBManager:
             "include": ["documents", "metadatas", "distances"],
         }
         if filters:
-            kwargs["where"] = filters
+            if len(filters) > 1 and not any(k.startswith("$") for k in filters):
+                kwargs["where"] = {"$and": [{k: v} for k, v in filters.items()]}
+            else:
+                kwargs["where"] = filters
 
         results = self.collection.query(**kwargs)
         items: list[RetrievedItem] = []

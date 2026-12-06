@@ -13,22 +13,31 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 from src.config import settings
 from src.pipeline import LegalRAGPipeline
-from src.retrievers import DenseRetriever, GraphRetriever, HybridRetriever
-from src.retrievers.kg2rag_retriever import KG2RAGRetriever
-from src.stores.vector_store import ChromaDBManager
 from src.utils.exporter import save_result
 
 
 def build_pipeline(mode: str) -> LegalRAGPipeline:
     if mode == "normal":
+        from src.retrievers.dense import DenseRetriever
+        from src.stores.vector_store import ChromaDBManager
+
         retriever = DenseRetriever(vector_store=ChromaDBManager(settings.chroma_normal_dir))
     elif mode == "hard":
+        from src.retrievers.hybrid import HybridRetriever
+
         retriever = HybridRetriever()
     elif mode == "graph":
+        from src.retrievers.graph import GraphRetriever
+
         retriever = GraphRetriever()
     elif mode == "kg2rag":
+        from src.retrievers.kg2rag_retriever import KG2RAGRetriever
+
         retriever = KG2RAGRetriever()
     else:
         raise ValueError(f"Mode không hợp lệ: {mode}")

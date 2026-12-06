@@ -19,7 +19,8 @@ class ContextFormatter:
         parts: list[str] = []
         for idx, item in enumerate(retrieved, 1):
             meta = item.metadata
-            citation = f"Điều {meta.get('article_number', '?')} {meta.get('law_name', '')} ({meta.get('law_id', '')})"
+            clause_suffix = f" (Khoản {meta['clause_number']})" if meta.get("clause_number") else ""
+            citation = f"Điều {meta.get('article_number', '?')}{clause_suffix} {meta.get('law_name', '')} ({meta.get('law_id', '')})"
 
             if not use_graph_style:
                 parts.append(
@@ -31,11 +32,12 @@ class ContextFormatter:
                 chapter_info = meta.get("chapter", "")
                 chapter_title = meta.get("chapter_title", "")
                 chap_str = f"{chapter_info} - {chapter_title}".strip(" -")
-                role_label = (
-                    "ĐIỀU LUẬT CHÍNH"
-                    if item.role == "primary"
-                    else f"ĐIỀU LUẬT ĐƯỢC DẪN CHIẾU (từ {', '.join(item.related_to)})"
-                )
+                if item.role == "primary":
+                    role_label = "ĐIỀU LUẬT CHÍNH"
+                elif item.related_to:
+                    role_label = f"ĐIỀU LUẬT ĐƯỢC DẪN CHIẾU (từ {', '.join(item.related_to)})"
+                else:
+                    role_label = "ĐIỀU LUẬT MỞ RỘNG QUA ĐỒ THỊ (PPR)"
                 header = f"--- Điều luật {idx} [{role_label}] ---\nCăn cứ: {citation}"
                 if chap_str:
                     header += f"\nPhân cấp: {chap_str}"

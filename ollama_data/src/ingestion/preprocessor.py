@@ -5,6 +5,12 @@ from underthesea import word_tokenize
 
 
 _REF_PATTERN = re.compile(r"[Đđ]iều\s+(\d+[a-zA-Z]?)\b")
+_LAW_MENTION_PATTERN = re.compile(r"(Bộ luật\s+[^\n.;,]{2,40}|Luật\s+[^\n.;,]{2,40})", re.IGNORECASE)
+
+_KNOWN_LAW_IDS = {
+    "bộ luật dân sự": "91/2015/QH13",
+    "bộ luật lao động": "45/2019/QH14",
+}
 
 
 def article_to_text(article: dict) -> str:
@@ -43,6 +49,47 @@ def extract_article_references(content: str, own_article_number: str = "") -> li
     for num in found:
         if num != str(own_article_number) and num not in seen:
             seen.append(num)
+    return seen
+
+
+def extract_article_references_with_law(
+    content: str,
+    own_law_id: str,
+    own_article_number: str = "",
+) -> list[tuple[str, str]]:
+    """Trích xuất các cặp `(target_law_id, article_number)` được viện dẫn, phân biệt dẫn chiếu liên bộ luật."""
+    if not content:
+        return []
+
+    seen: list[tuple[str, str]] = []
+    matches = list(_REF_PATTERN.finditer(content))
+    for idx, match in enumerate(matches):
+        num = match.group(1)
+        next_start = matches[idx + 1].start() if idx + 1 < len(matches) else len(content)
+        trailing = content[match.end() : min(next_start, match.end() + 80)]
+        trailing = re.split(r"[.;\n]", trailing, maxsplit=1)[0]
+
+        target_law_id: str | None = own_law_id
+        law_match = _LAW_MENTION_PATTERN.search(trailing)
+        if law_match:
+            mention = law_match.group(1).lower()
+            if "bộ luật này" in mention:
+                target_law_id = own_law_id
+            else:
+                matched_known = next(
+                    (lid for prefix, lid in _KNOWN_LAW_IDS.items() if prefix in mention),
+                    None,
+                )
+                target_law_id = matched_known
+
+        if not target_law_id:
+            continue
+        if target_law_id == own_law_id and num == str(own_article_number):
+            continue
+
+        pair = (target_law_id, num)
+        if pair not in seen:
+            seen.append(pair)
     return seen
 
 

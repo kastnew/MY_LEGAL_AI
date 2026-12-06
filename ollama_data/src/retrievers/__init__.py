@@ -1,10 +1,15 @@
 """Tầng truy xuất (Retrievers) theo mô hình Plug & Play."""
 
-from src.retrievers.base import BaseRetriever
-from src.retrievers.dense import DenseRetriever
-from src.retrievers.graph import GraphRetriever
-from src.retrievers.hybrid import HybridRetriever, reciprocal_rank_fusion
-from src.retrievers.sparse import BM25Retriever
+from importlib import import_module
+
+_LAZY_IMPORTS = {
+    "BaseRetriever": ("src.retrievers.base", "BaseRetriever"),
+    "DenseRetriever": ("src.retrievers.dense", "DenseRetriever"),
+    "GraphRetriever": ("src.retrievers.graph", "GraphRetriever"),
+    "HybridRetriever": ("src.retrievers.hybrid", "HybridRetriever"),
+    "reciprocal_rank_fusion": ("src.retrievers.hybrid", "reciprocal_rank_fusion"),
+    "BM25Retriever": ("src.retrievers.sparse", "BM25Retriever"),
+}
 
 __all__ = [
     "BaseRetriever",
@@ -14,3 +19,10 @@ __all__ = [
     "GraphRetriever",
     "reciprocal_rank_fusion",
 ]
+
+
+def __getattr__(name: str):
+    if name in _LAZY_IMPORTS:
+        module_name, attr_name = _LAZY_IMPORTS[name]
+        return getattr(import_module(module_name), attr_name)
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

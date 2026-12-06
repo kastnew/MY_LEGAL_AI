@@ -1,5 +1,6 @@
 """Tầng lưu trữ Đồ thị Tri thức Pháp lý (BaseGraphStore + NetworkXGraphStore)."""
 
+import math
 import pickle
 import re
 from abc import ABC, abstractmethod
@@ -12,7 +13,7 @@ from src.config import settings
 from src.ingestion.preprocessor import (
     article_to_text,
     detect_actor_focus,
-    extract_article_references,
+    extract_article_references_with_law,
 )
 
 
@@ -121,15 +122,46 @@ class NetworkXGraphStore(BaseGraphStore):
                     g.add_node(c_node, node_type="Concept", name=concept)
                 g.add_edge(art_id, c_node, relation="HAS_CONCEPT")
 
+            # Nodes Clause (Khoản)
+            for clause in art.get("clauses") or []:
+                c_num = str(clause.get("clause_number", "")).strip()
+                c_content = (clause.get("content") or "").strip()
+                if not c_num or not c_content:
+                    continue
+                c_id = f"{art_id}::khoan-{c_num}"
+                c_text = f"Văn bản: {law_name}\nĐiều {art_num}: {art.get('article_title', '')} (Khoản {c_num})\n{c_content}"
+                g.add_node(
+                    c_id,
+                    node_type="Clause",
+                    clause_id=c_id,
+                    article_id=art_id,
+                    clause_number=c_num,
+                    law_id=law_id,
+                    law_name=law_name,
+                    article_number=art_num,
+                    article_title=art.get("article_title", ""),
+                    chapter=chapter,
+                    chapter_title=chapter_title,
+                    status=art.get("status", "active"),
+                    effective_date=art.get("effective_date") or "",
+                    actor_focus=detect_actor_focus(art),
+                    text=c_text,
+                )
+                g.add_edge(art_id, c_id, relation="HAS_CLAUSE")
+
         # Tạo cạnh REFERENCES (viện dẫn chéo) & NEXT_IN_CHAPTER (liền kề)
         for art in articles:
             art_id = art.get("id", "")
             law_id = art.get("law_id", "")
             art_num = str(art.get("article_number", ""))
-            refs = extract_article_references(art.get("content", ""), own_article_number=art_num)
+            refs = extract_article_references_with_law(
+                art.get("content", ""),
+                own_law_id=law_id,
+                own_article_number=art_num,
+            )
 
-            for ref_num in refs:
-                target_id = lookup_by_law_num.get((law_id, ref_num))
+            for target_law_id, ref_num in refs:
+                target_id = lookup_by_law_num.get((target_law_id, ref_num))
                 if target_id and target_id != art_id:
                     g.add_edge(art_id, target_id, relation="REFERENCES")
 
@@ -191,6 +223,101 @@ class NetworkXGraphStore(BaseGraphStore):
                 break
 
         return collected
+
+    def get_article_clauses(self, article_id: str) -> list[dict]:
+        """Lấy danh sách các Khoản (Clause) của một Điều luật, sắp xếp theo số khoản."""
+        if not self.graph.has_node(article_id):
+            return []
+        clauses: list[dict] = []
+        for _, target, edge_data in self.graph.out_edges(article_id, data=True):
+            if edge_data.get("relation") == "HAS_CLAUSE":
+                node_data = self.graph.nodes[target]
+                if node_data.get("node_type") == "Clause":
+                    clauses.append(node_data)
+
+        def _sort_key(c: dict) -> tuple[int, str]:
+            m = re.search(r"\d+", str(c.get("clause_number", "")))
+            return (int(m.group()) if m else 0, str(c.get("clause_number", "")))
+
+        clauses.sort(key=_sort_key)
+        return clauses
+
+    def _compute_concept_weights(
+        self,
+        min_weight: float = 0.2,
+        max_weight: float = 1.0,
+    ) -> dict[str, float]:
+        """Tính trọng số HAS_CONCEPT theo độ hiếm: concept càng hiếm (ít điều dùng) trọng số càng cao."""
+        concept_degrees: dict[str, int] = {
+            nid: self.graph.in_degree(nid)
+            for nid, d in self.graph.nodes(data=True)
+            if d.get("node_type") == "Concept"
+        }
+        if not concept_degrees:
+            return {}
+        max_deg = max(max(concept_degrees.values()), 2)
+        log_max = math.log(max_deg)
+
+        weights: dict[str, float] = {}
+        for cid, deg in concept_degrees.items():
+            rarity = 1.0 - (math.log(max(deg, 1)) / log_max)
+            w = min_weight + (max_weight - min_weight) * rarity
+            weights[cid] = max(min_weight, min(max_weight, w))
+        return weights
+
+    def personalized_pagerank(
+        self,
+        seed_scores: dict[str, float],
+        alpha: float = 0.85,
+        ref_weight: float = 1.0,
+        next_weight: float = 0.4,
+        concept_min_weight: float = 0.2,
+        concept_max_weight: float = 1.0,
+    ) -> dict[str, float]:
+        """Chạy Weighted Personalized PageRank trên đồ thị (Article + Concept), trả về {article_id: ppr_score}."""
+        valid_seeds = {k: max(float(v), 1e-6) for k, v in seed_scores.items() if self.graph.has_node(k)}
+        if not valid_seeds:
+            return {}
+
+        concept_weights = self._compute_concept_weights(
+            min_weight=concept_min_weight,
+            max_weight=concept_max_weight,
+        )
+
+        # Dựng đồ thị lan truyền chỉ gồm Article và Concept (loại bỏ Clause/Chapter/Law)
+        prop_graph = nx.DiGraph()
+        for nid, d in self.graph.nodes(data=True):
+            if d.get("node_type") in {"Article", "Concept"}:
+                prop_graph.add_node(nid)
+
+        for u, v, d in self.graph.edges(data=True):
+            rel = d.get("relation")
+            if rel == "REFERENCES":
+                prop_graph.add_edge(u, v, weight=ref_weight)
+                prop_graph.add_edge(v, u, weight=ref_weight * 0.6)
+            elif rel == "NEXT_IN_CHAPTER":
+                prop_graph.add_edge(u, v, weight=next_weight)
+                prop_graph.add_edge(v, u, weight=next_weight)
+            elif rel == "HAS_CONCEPT":
+                cw = concept_weights.get(v, concept_min_weight)
+                prop_graph.add_edge(u, v, weight=cw)
+                prop_graph.add_edge(v, u, weight=cw)
+
+        total_seed = sum(valid_seeds.values())
+        personalization = {nid: valid_seeds.get(nid, 0.0) / total_seed for nid in prop_graph.nodes()}
+
+        ppr_all = nx.pagerank(
+            prop_graph,
+            alpha=alpha,
+            personalization=personalization,
+            weight="weight",
+        )
+
+        return {
+            nid: float(score)
+            for nid, score in ppr_all.items()
+            if self.graph.nodes[nid].get("node_type") == "Article"
+        }
 
     def get_stats(self) -> dict:
         node_types = Counter(d.get("node_type", "Unknown") for _, d in self.graph.nodes(data=True))

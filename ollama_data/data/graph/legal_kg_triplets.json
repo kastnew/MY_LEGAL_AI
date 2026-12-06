@@ -9404,7 +9404,38 @@
     "0": []
   },
   "91-2015-QH13-dieu-17": {
-    "0": []
+    "0": [
+      [
+        "Cá nhân",
+        "có nghĩa vụ",
+        "quan hệ dân sự"
+      ],
+      [
+        "Cá nhân",
+        "quyền khác",
+        "tài sản"
+      ],
+      [
+        "Cá nhân",
+        "quyền nhân thân",
+        "tài sản"
+      ],
+      [
+        "Cá nhân",
+        "quyền sở hữu",
+        "tài sản"
+      ],
+      [
+        "Cá nhân",
+        "quyền tham gia quan hệ dân sự",
+        "quan hệ dân sự"
+      ],
+      [
+        "Cá nhân",
+        "quyền thừa kế",
+        "tài sản"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-21": {
     "0": [
@@ -9649,7 +9680,18 @@
     ]
   },
   "91-2015-QH13-dieu-44": {
-    "0": []
+    "0": [
+      [
+        "Quân nhân",
+        "đang thực hiện nghĩa vụ quân sự",
+        "nơi đơn vị của quân nhân đó đóng quân"
+      ],
+      [
+        "Sĩ quan quân đội, quân nhân chuyên nghiệp, công nhân, viên chức quốc phòng",
+        "là nơi đơn vị của người đó đóng quân",
+        "trừ trường hợp họ có nơi cư trú theo quy định tại khoản 1 Điều 40 của Bộ luật này."
+      ]
+    ]
   },
   "91-2015-QH13-dieu-46": {
     "0": [
@@ -9828,7 +9870,33 @@
     "0": []
   },
   "91-2015-QH13-dieu-136": {
-    "0": []
+    "0": [
+      [
+        "Cha",
+        "là",
+        "mẹ đối với con chưa thành niên"
+      ],
+      [
+        "Người do Tòa án chỉ định",
+        "là",
+        "người bị hạn chế năng lực hành vi dân sự"
+      ],
+      [
+        "Người do Tòa án chỉ định",
+        "là",
+        "người đại diện quy định tại khoản 1 và khoản 2 Điều này"
+      ],
+      [
+        "Người giám hộ",
+        "là",
+        "người được giám hộ"
+      ],
+      [
+        "Người giám hộ của người có khó khăn trong nhận thức, làm chủ hành vi",
+        "là",
+        "người đại diện theo pháp luật nếu được Tòa án chỉ định"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-140": {
     "0": [
@@ -10061,7 +10129,23 @@
     ]
   },
   "91-2015-QH13-dieu-236": {
-    "0": []
+    "0": [
+      [
+        "Bộ luật này, luật khác",
+        "quy định khác",
+        "trừ trường hợp"
+      ],
+      [
+        "Người chiếm hữu",
+        "là",
+        "chủ sở hữu tài sản đó"
+      ],
+      [
+        "Người được lợi về tài sản",
+        "là",
+        "chủ sở hữu tài sản đó"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-246": {
     "0": [
@@ -10500,7 +10584,23 @@
     ]
   },
   "91-2015-QH13-dieu-529": {
-    "0": []
+    "0": [
+      [
+        "Bên vận chuyển",
+        "có quyền",
+        "đơn phương chấm dứt thực hiện hợp đồng"
+      ],
+      [
+        "Hành khách",
+        "có quyền",
+        "đơn phương chấm dứt thực hiện hợp đồng"
+      ],
+      [
+        "bên vận chuyển",
+        "vi phạm nghĩa vụ",
+        "hành khách"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-543": {
     "0": [
@@ -10533,7 +10633,23 @@
     "0": []
   },
   "91-2015-QH13-dieu-578": {
-    "0": []
+    "0": [
+      [
+        "Người có công việc được thực hiện",
+        "có quyền",
+        "thừa kế"
+      ],
+      [
+        "Người có công việc được thực hiện",
+        "có quyền",
+        "xem yêu cầu"
+      ],
+      [
+        "Người có công việc được thực hiện",
+        "có quyền",
+        "đại diện"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-581": {
     "0": []
@@ -10646,7 +10762,23 @@
     "0": []
   },
   "91-2015-QH13-dieu-611": {
-    "0": []
+    "0": [
+      [
+        "Người có tài sản",
+        "chết",
+        "thời điểm mở thừa kế"
+      ],
+      [
+        "Người để lại di sản",
+        "ở nơi cư trú cuối cùng",
+        "địa điểm mở thừa kế"
+      ],
+      [
+        "Tòa án",
+        "tuyên bố một người là đã chết",
+        "thời điểm mở thừa kế"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-616": {
     "0": [
@@ -10862,7 +10994,28 @@
     ]
   },
   "91-2015-QH13-dieu-659": {
-    "0": []
+    "0": [
+      [
+        "Người thừa kế",
+        "có quyền yêu cầu bồi thường thiệt hại",
+        "do lỗi của người khác"
+      ],
+      [
+        "Người thừa kế",
+        "được nhận hiện vật",
+        "kèm theo hoa lợi, lợi tức thu được từ hiện vật đó hoặc phải chịu phần giá trị của hiện vật bị giảm sút tính đến thời điểm phân chia di sản"
+      ],
+      [
+        "Người để lại di chúc",
+        "được thực hiện theo ý chí",
+        "của người để lại di chúc"
+      ],
+      [
+        "Tỷ lệ",
+        "được tính trên giá trị khối di sản đang còn",
+        "vào thời điểm phân chia di sản"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-671": {
     "0": [
@@ -10929,7 +11082,23 @@
     "0": []
   },
   "91-2015-QH13-dieu-685": {
-    "0": []
+    "0": [
+      [
+        "Nước",
+        "pháp luật",
+        "của nước"
+      ],
+      [
+        "nơi phát sinh lợi ích được hưởng",
+        "pháp luật",
+        "của nước"
+      ],
+      [
+        "nơi thực hiện việc chiếm hữu, sử dụng tài sản",
+        "pháp luật",
+        "của nước"
+      ]
+    ]
   },
   "91-2015-QH13-dieu-686": {
     "0": [
@@ -11053,7 +11222,33 @@
     ]
   },
   "45-2019-QH14-dieu-25": {
-    "0": []
+    "0": [
+      [
+        "Công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ",
+        "công việc",
+        "30 ngày"
+      ],
+      [
+        "Công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên",
+        "công việc",
+        "60 ngày"
+      ],
+      [
+        "Công việc khác",
+        "công việc",
+        "06 ngày làm việc"
+      ],
+      [
+        "Hai bên",
+        "thỏa thuận",
+        "căn cứ vào tính chất và mức độ phức tạp của công việc"
+      ],
+      [
+        "Người quản lý doanh nghiệp",
+        "công việc",
+        "Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp"
+      ]
+    ]
   },
   "45-2019-QH14-dieu-33": {
     "0": [
@@ -12410,7 +12605,18 @@
     "0": []
   },
   "45-2019-QH14-dieu-186": {
-    "0": []
+    "0": [
+      [
+        "Bên nào",
+        "được hành động đơn phương",
+        "chống lại bên kia"
+      ],
+      [
+        "Cơ quan, tổ chức, cá nhân",
+        "có thẩm quyền giải quyết",
+        "tranh chấp lao động"
+      ]
+    ]
   },
   "45-2019-QH14-dieu-187": {
     "0": [

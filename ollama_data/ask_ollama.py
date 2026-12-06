@@ -12,8 +12,11 @@ import ollama
 from dotenv import load_dotenv
 
 
-# ===== LOAD BIẾN MÔI TRƯỜNG TỪ .env =====
-load_dotenv()
+# ===== CẤU HÌNH UTF-8 STDOUT & LOAD BIẾN MÔI TRƯỜNG TỪ .env =====
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434")
 MODEL_NAME = os.getenv("MODEL_NAME", "llama3.1:8b")
