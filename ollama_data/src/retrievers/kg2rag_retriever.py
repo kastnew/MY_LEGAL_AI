@@ -1,7 +1,9 @@
 """KG2RAGRetriever: Adapter tích hợp thuật toán lõi KG2RAG vào LegalRAGPipeline của my_legal_ai."""
 
 import json
+import math
 import sys
+from collections import Counter
 from pathlib import Path
 
 from llama_index.core.schema import NodeWithScore, QueryBundle, TextNode
@@ -11,6 +13,8 @@ from src.core.embeddings import EmbeddingModel, get_embedding_model
 from src.core.reranker import RerankerModel, get_reranker_model
 from src.core.schema import RetrievedItem
 from src.retrievers.base import BaseRetriever
+from src.retrievers.hybrid import reciprocal_rank_fusion
+from src.retrievers.sparse import BM25Retriever
 from src.stores.vector_store import ChromaDBManager
 
 KG2RAG_CODE_DIR = settings.base_dir / "external" / "KG2RAG" / "code"
@@ -38,6 +42,11 @@ class KG2RAGRetriever(BaseRetriever):
         articles_path: Path | None = None,
         seed_k: int = 12,
         use_tpt: bool = False,
+        seed_mode: str = "hybrid",
+        bm25_k: int = 20,
+        dense_k: int = 20,
+        apply_naive_order: bool = False,
+        sparse_retriever: BM25Retriever | None = None,
         graph_strategy: str | None = None,
         group_strategy: str | None = None,
         select_strategy: str | None = None,
@@ -48,6 +57,11 @@ class KG2RAGRetriever(BaseRetriever):
         self.reranker = reranker or get_reranker_model()
         self.seed_k = seed_k
         self.use_tpt = use_tpt
+        self.seed_mode = seed_mode
+        self.bm25_k = bm25_k
+        self.dense_k = dense_k
+        self.apply_naive_order = apply_naive_order
+        self.sparse_retriever = sparse_retriever
         self.graph_strategy = graph_strategy or settings.kg2_graph_strategy
         self.group_strategy = group_strategy or settings.kg2_group_strategy
         self.select_strategy = select_strategy or settings.kg2_select_strategy
@@ -64,17 +78,49 @@ class KG2RAGRetriever(BaseRetriever):
         self.articles_by_id: dict[str, dict] = {}
         self.chunks_index: dict[str, dict[str, str]] = {}
         self.ents: set[str] = set()
+        self.art_tags: dict[str, set[str]] = {}
+        tag_doc_freq: Counter = Counter()
 
         with open(articles_file, "r", encoding="utf-8") as f:
-            for art in json.load(f):
-                art_id = art["id"]
-                self.articles_by_id[art_id] = art
-                self.ents.add(art_id)
-                text = (
-                    f"{art.get('law_name', '')} - Điều {art.get('article_number', '')} "
-                    f"({art.get('article_title', '')}):\n{art.get('content', '')}"
-                )
-                self.chunks_index[art_id] = {"0": text}
+            articles_data = json.load(f)
+
+        for art in articles_data:
+            art_id = art["id"]
+            self.articles_by_id[art_id] = art
+            self.ents.add(art_id)
+            tags = {t.strip() for t in (art.get("tags") or []) if t and t.strip()}
+            self.art_tags[art_id] = tags
+            for t in tags:
+                tag_doc_freq[t] += 1
+            text = (
+                f"{art.get('law_name', '')} - Điều {art.get('article_number', '')} "
+                f"({art.get('article_title', '')}):\n{art.get('content', '')}"
+            )
+            self.chunks_index[art_id] = {"0": text}
+
+        num_arts = max(1, len(articles_data))
+        self.tag_idf: dict[str, float] = {
+            t: math.log((num_arts + 1) / (df + 1)) + 1.0
+            for t, df in tag_doc_freq.items()
+        }
+
+        ent_freq: Counter = Counter()
+        for seq_map in self.doc2kg.values():
+            seen_ents: set[str] = set()
+            for triplets in seq_map.values():
+                for h, _, t in triplets:
+                    seen_ents.add(h.strip().lower())
+                    seen_ents.add(t.strip().lower())
+            for e in seen_ents:
+                ent_freq[e] += 1
+        self.entity_doc_freq: dict[str, int] = dict(ent_freq)
+
+        self._base_strategy_config: dict = {
+            "art_tags": self.art_tags,
+            "tag_idf": self.tag_idf,
+            "entity_doc_freq": self.entity_doc_freq,
+        }
+        self.strategy_config = {**self._base_strategy_config, **self.strategy_config}
 
         self._kg_expand_pp = KGRetrievePostProcessor(
             ents=self.ents,
@@ -83,6 +129,61 @@ class KG2RAGRetriever(BaseRetriever):
         )
         self._naive_pp = NaivePostprocessor()
         self.last_trace: dict = {}
+
+    def set_strategies(
+        self,
+        graph_strategy: str | None = None,
+        group_strategy: str | None = None,
+        select_strategy: str | None = None,
+        strategy_config: dict | None = None,
+        seed_mode: str | None = None,
+        apply_naive_order: bool | None = None,
+    ) -> None:
+        """Đổi nhanh phương án KG2 mà không cần load lại embedding/reranker."""
+        if graph_strategy is not None:
+            self.graph_strategy = graph_strategy
+        if group_strategy is not None:
+            self.group_strategy = group_strategy
+        if select_strategy is not None:
+            self.select_strategy = select_strategy
+        if strategy_config is not None:
+            self.strategy_config = {**self._base_strategy_config, **strategy_config}
+        if seed_mode is not None:
+            self.seed_mode = seed_mode
+        if apply_naive_order is not None:
+            self.apply_naive_order = apply_naive_order
+
+    def _get_sparse_retriever(self) -> BM25Retriever:
+        if self.sparse_retriever is None:
+            self.sparse_retriever = BM25Retriever()
+        return self.sparse_retriever
+
+    def order_for_llm(self, items: list[RetrievedItem]) -> list[RetrievedItem]:
+        """Gom nhóm điều luật bằng NaivePostprocessor ngay trước bước đưa context vào LLM."""
+        if not items:
+            return items
+        item_map = {item.id: item for item in items}
+        nodes = [
+            NodeWithScore(node=TextNode(id_=f"{item.id}##0", text=item.text), score=float(item.score))
+            for item in items
+        ]
+        ordered = self._naive_pp.postprocess_nodes(nodes)
+        result: list[RetrievedItem] = []
+        for n in ordered:
+            art_id = n.node.id_.split("##", 1)[0]
+            orig = item_map.get(art_id)
+            if orig is not None:
+                result.append(
+                    RetrievedItem(
+                        id=orig.id,
+                        text=n.node.text,
+                        metadata=orig.metadata,
+                        score=orig.score,
+                        role=orig.role,
+                        scores_detail=orig.scores_detail,
+                    )
+                )
+        return result
 
     def _format_art_label(self, art_id: str) -> str:
         art = self.articles_by_id.get(art_id, {})
@@ -134,11 +235,28 @@ class KG2RAGRetriever(BaseRetriever):
         filters: dict | None = None,
     ) -> list[RetrievedItem]:
         query_emb = self.embedding_model.encode_query(query)
-        seeds = self.vector_store.query(
-            query_embedding=query_emb,
-            top_k=self.seed_k,
-            filters=filters,
-        )
+        if self.seed_mode == "hybrid":
+            dense_hits = self.vector_store.query(
+                query_embedding=query_emb,
+                top_k=self.dense_k,
+                filters=filters,
+            )
+            bm25_hits = self._get_sparse_retriever().retrieve(
+                query=query,
+                top_k=self.bm25_k,
+                filters=filters,
+            )
+            seeds = reciprocal_rank_fusion(
+                [bm25_hits, dense_hits],
+                k=settings.rrf_k,
+                top_k=self.seed_k,
+            )
+        else:
+            seeds = self.vector_store.query(
+                query_embedding=query_emb,
+                top_k=self.seed_k,
+                filters=filters,
+            )
         if not seeds:
             return []
 
@@ -167,7 +285,11 @@ class KG2RAGRetriever(BaseRetriever):
             strategy_config=self.strategy_config,
         )
         filtered_nodes = filter_pp.postprocess_nodes(expanded_nodes, query_bundle=query_bundle)
-        ordered_nodes = self._naive_pp.postprocess_nodes(filtered_nodes, query_bundle=query_bundle)
+        ordered_nodes = (
+            self._naive_pp.postprocess_nodes(filtered_nodes, query_bundle=query_bundle)
+            if self.apply_naive_order
+            else filtered_nodes
+        )
 
         results: list[RetrievedItem] = []
         for rank, node in enumerate(ordered_nodes):

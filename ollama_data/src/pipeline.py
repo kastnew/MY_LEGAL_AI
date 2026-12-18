@@ -53,7 +53,12 @@ class LegalRAGPipeline:
                     f"[{item.role}] score={item.score:.4f}"
                 )
 
-        context = ContextFormatter.format(retrieved, style=self.formatter_style)
+        llm_items = (
+            self.retriever.order_for_llm(retrieved)
+            if hasattr(self.retriever, "order_for_llm")
+            else retrieved
+        )
+        context = ContextFormatter.format(llm_items, style=self.formatter_style)
 
         t1 = time.perf_counter()
         answer = self.llm_client.generate_irac(query=query, context=context)

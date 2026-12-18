@@ -50,8 +50,8 @@ class Settings:
     llm_num_ctx: int = 8192
 
     kg2_graph_strategy: str = os.getenv("KG2_GRAPH_STRATEGY", "default")
-    kg2_group_strategy: str = os.getenv("KG2_GROUP_STRATEGY", "wcc_mst")
-    kg2_select_strategy: str = os.getenv("KG2_SELECT_STRATEGY", "gt_topk")
+    kg2_group_strategy: str = os.getenv("KG2_GROUP_STRATEGY", "flat_all")
+    kg2_select_strategy: str = os.getenv("KG2_SELECT_STRATEGY", "flat_rerank")
 
 
 settings = Settings()

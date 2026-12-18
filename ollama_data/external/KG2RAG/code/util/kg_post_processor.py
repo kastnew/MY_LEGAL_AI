@@ -186,7 +186,7 @@ class GraphFilterPostProcessor(BaseNodePostprocessor):
     reranker: Any = Field
     graph_strategy: str = Field(default="default")
     group_strategy: str = Field(default="wcc_mst")
-    select_strategy: str = Field(default="gt_topk")
+    select_strategy: str = Field(default="orig_break")
     strategy_config: Dict[str, Any] = Field(default_factory=dict)
     last_debug: Dict[str, Any] = Field(default_factory=dict)
 
@@ -286,12 +286,24 @@ class GraphFilterPostProcessor(BaseNodePostprocessor):
 
         return cand_ids_lists, len(wccs)
 
-    def _build_cluster_texts(self, cand_ids_lists: List[List[str]]) -> List[str]:
+    def _build_cluster_texts(
+        self,
+        cand_ids_lists: List[List[str]],
+        node_map: Dict[str, NodeWithScore],
+    ) -> List[str]:
+        max_repr = self.strategy_config.get("max_repr_docs")
         cand_strs: List[str] = []
         for cand_ids_list in cand_ids_lists:
+            repr_ids = cand_ids_list
+            if isinstance(max_repr, int) and max_repr > 0 and len(cand_ids_list) > max_repr:
+                repr_ids = sorted(
+                    cand_ids_list,
+                    key=lambda cid: float(node_map[cid].score or 0.0) if cid in node_map else 0.0,
+                    reverse=True,
+                )[:max_repr]
             ctx_str = ""
             tpt_str = ""
-            for cand_id in cand_ids_list:
+            for cand_id in repr_ids:
                 cand_ent, seq_str = _split_node_id(cand_id)
                 ctx_str += self.chunks_index.get(cand_ent, {}).get(seq_str, "") + "\n"
                 if self.use_tpt and (cand_ent in self.doc2kg) and (seq_str in self.doc2kg[cand_ent]):
@@ -324,40 +336,27 @@ class GraphFilterPostProcessor(BaseNodePostprocessor):
                 config=self.strategy_config,
             )
 
+        # Baseline KG2RAG gốc: cộng dồn cả cụm, hễ cụm tiếp theo làm vượt topk thì break ngay
         wanted_ctxs: List[str] = []
         debug_clusters: List[Dict[str, Any]] = []
         for rank_idx, seq in enumerate(sorted_seqs, start=1):
             raw_ids = cand_ids_lists[seq]
             cluster_score = float(scores[seq])
-            item_scores: Dict[str, float] = {}
-
-            # Nếu cụm có nhiều hơn topk điều, dùng Cross-Encoder chấm điểm từng điều trong cụm thay vì cắt theo dense score cũ
-            if len(raw_ids) > self.topk:
-                c_nodes = [node_map[cid] for cid in raw_ids if cid in node_map]
-                c_scores = self.reranker.compute_score([(query_str, n.node.text) for n in c_nodes])
-                for n, s in zip(c_nodes, c_scores):
-                    item_scores[n.node.id_] = float(s)
-                cluster_ids = sorted(raw_ids, key=lambda cid: item_scores.get(cid, -1e9), reverse=True)
-            else:
-                for cid in raw_ids:
-                    if cid in node_map:
-                        item_scores[cid] = float(node_map[cid].score or 0.0)
-                cluster_ids = sorted(raw_ids, key=lambda cid: item_scores.get(cid, 0.0), reverse=True)
-
             debug_clusters.append(
                 {
                     "group": rank_idx,
                     "cluster_rerank_score": cluster_score,
-                    "members": [(cid, item_scores.get(cid, 0.0)) for cid in cluster_ids],
+                    "members": [
+                        (cid, float(node_map[cid].score or 0.0) if cid in node_map else 0.0)
+                        for cid in raw_ids
+                    ],
                 }
             )
-
-            if len(wanted_ctxs) < self.topk:
-                for cid in cluster_ids:
-                    if cid not in wanted_ctxs:
-                        wanted_ctxs.append(cid)
-                        if len(wanted_ctxs) >= self.topk:
-                            break
+            if len(set(wanted_ctxs) | set(raw_ids)) > self.topk:
+                break
+            for cid in raw_ids:
+                if cid not in wanted_ctxs:
+                    wanted_ctxs.append(cid)
 
         return wanted_ctxs, debug_clusters
 
@@ -370,16 +369,39 @@ class GraphFilterPostProcessor(BaseNodePostprocessor):
             return []
 
         query_str = query_bundle.query_str if query_bundle else ""
+        node_map = {n.node.id_: n for n in nodes}
+
+        # Mốc đối chứng không cụm: chấm Cross-Encoder phẳng lên toàn bộ ứng viên
+        if self.group_strategy == "flat_all" or self.select_strategy == "flat_rerank":
+            scores = self.reranker.compute_score([(query_str, n.node.text) for n in nodes])
+            ranked = sorted(zip(nodes, scores), key=lambda x: float(x[1]), reverse=True)
+            wanted_nodes: List[NodeWithScore] = []
+            for n, s in ranked[: min(self.topk, len(ranked))]:
+                wanted_nodes.append(NodeWithScore(node=n.node, score=float(s)))
+            self.last_debug = {
+                "num_wccs": 0,
+                "mentioned_ents": [],
+                "clusters": [],
+                "strategies": {
+                    "graph": self.graph_strategy,
+                    "group": self.group_strategy,
+                    "select": self.select_strategy,
+                },
+            }
+            return wanted_nodes
+
         g, mentioned_ents = self._build_graph(nodes, query_str)
         cand_ids_lists, num_wccs = self._group_and_prune(g, query_str)
-        cand_strs = self._build_cluster_texts(cand_ids_lists)
+        cand_strs = self._build_cluster_texts(cand_ids_lists, node_map)
 
         if not cand_strs:
             scores = self.reranker.compute_score([(query_str, node.node.text) for node in nodes])
             sorted_seqs = sorted(range(len(scores)), key=lambda x: scores[x], reverse=True)
-            return [nodes[i] for i in sorted_seqs[: min(self.topk, len(sorted_seqs))]]
+            return [
+                NodeWithScore(node=nodes[i].node, score=float(scores[i]))
+                for i in sorted_seqs[: min(self.topk, len(sorted_seqs))]
+            ]
 
-        node_map = {n.node.id_: n for n in nodes}
         scores = self.reranker.compute_score([(query_str, cand_str) for cand_str in cand_strs])
         sorted_seqs = sorted(range(len(scores)), key=lambda x: scores[x], reverse=True)
 
@@ -411,5 +433,21 @@ class GraphFilterPostProcessor(BaseNodePostprocessor):
                     wanted_ctxs.append(remaining_nodes[seq].node.id_)
                     if len(wanted_ctxs) >= self.topk:
                         break
+
+        # Nếu dùng margin_rerank (hoặc bật sort_by_selected_score), cập nhật điểm & giữ nguyên thứ tự xếp hạng
+        if self.select_strategy == "margin_rerank" or self.strategy_config.get("sort_by_selected_score", False):
+            score_by_id: Dict[str, float] = {}
+            for c in debug_clusters:
+                for cid, sc in c.get("members", []):
+                    if cid not in score_by_id or float(sc) > score_by_id[cid]:
+                        score_by_id[cid] = float(sc)
+            return [
+                NodeWithScore(
+                    node=node_map[cid].node,
+                    score=score_by_id.get(cid, float(node_map[cid].score or 0.0)),
+                )
+                for cid in wanted_ctxs
+                if cid in node_map
+            ]
 
         return [node_map[cid] for cid in wanted_ctxs if cid in node_map]
