@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Legal AI — Trợ lý Tư vấn Pháp lý Việt Nam</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">⚖️</div>
+        <div>
+          <h1 class="brand-title">My Legal AI</h1>
+          <p class="brand-sub">Hệ thống Hỏi-Đáp &amp; Phân tích Tình huống Pháp lý (IRAC)</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span id="status-pill" class="status-pill" title="Trạng thái hệ thống">
+          <span class="status-dot"></span>
+          <span id="status-text">Đang kết nối...</span>
+        </span>
+        <button type="button" id="btn-open-browse" class="btn btn-secondary">
+          Tra cứu điều luật
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="control-bar" aria-label="Cấu hình phương pháp truy xuất">
+    <div class="control-bar-inner">
+      <div class="method-group">
+        <span class="control-label">Phương pháp RAG:</span>
+        <div id="method-switcher" class="method-switcher" role="radiogroup" aria-label="Chọn phương pháp RAG">
+          <!-- Render động từ /api/methods -->
+        </div>
+      </div>
+
+      <div class="params-group">
+        <label class="param-item" for="top-k-select">
+          <span>Top-K:</span>
+          <select id="top-k-select">
+            <option value="3">3</option>
+            <option value="5" selected>5</option>
+            <option value="6">6</option>
+            <option value="8">8</option>
+            <option value="10">10</option>
+          </select>
+        </label>
+
+        <label class="param-checkbox">
+          <input type="checkbox" id="active-only-checkbox" checked>
+          <span>Chỉ điều luật còn hiệu lực</span>
+        </label>
+      </div>
+    </div>
+    <div class="method-desc-bar">
+      <span id="method-desc-text">Đang tải thông tin phương pháp...</span>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <!-- Cột trái: Đặt câu hỏi & Kết quả phân tích IRAC -->
+    <section class="panel panel-qa" aria-label="Hỏi đáp pháp lý">
+      <div class="panel-header">
+        <h2>Tình huống &amp; Phân tích IRAC</h2>
+        <span id="active-mode-badge" class="badge badge-primary">GraphRAG</span>
+      </div>
+
+      <form id="query-form" class="query-form">
+        <label for="query-input" class="sr-only">Nhập câu hỏi hoặc tình huống pháp lý</label>
+        <textarea
+          id="query-input"
+          rows="3"
+          placeholder="Nhập tình huống pháp lý của bạn (VD: Tôi làm việc 2 năm, bị công ty sa thải không báo trước 30 ngày. Tôi có được bồi thường không?)..."
+          required
+        ></textarea>
+
+        <div class="samples-row" aria-label="Câu hỏi mẫu">
+          <span class="samples-label">Ví dụ nhanh:</span>
+          <button type="button" class="sample-chip" data-query="Tôi làm việc 2 năm, bị công ty sa thải không báo trước 30 ngày. Tôi có được bồi thường không?">
+            Sa thải không báo trước 30 ngày
+          </button>
+          <button type="button" class="sample-chip" data-query="Người lao động đơn phương chấm dứt hợp đồng lao động không xác định thời hạn cần báo trước bao nhiêu ngày?">
+            NLĐ đơn phương chấm dứt HĐLĐ
+          </button>
+          <button type="button" class="sample-chip" data-query="Giao dịch dân sự vô hiệu do bị lừa dối, đe dọa, cưỡng ép được xử lý như thế nào?">
+            Giao dịch dân sự bị lừa dối
+          </button>
+        </div>
+
+        <div class="form-footer">
+          <span class="shortcut-hint">Nhấn <kbd>Ctrl</kbd> + <kbd>Enter</kbd> để gửi</span>
+          <button type="submit" id="btn-submit" class="btn btn-primary">
+            Phân tích tình huống
+          </button>
+        </div>
+      </form>
+
+      <div id="rerun-banner" class="rerun-banner hidden">
+        <span>Bạn vừa đổi sang phương pháp <strong id="rerun-mode-name"></strong>.</span>
+        <button type="button" id="btn-rerun" class="btn btn-small btn-primary">
+          Chạy lại câu hỏi hiện tại
+        </button>
+      </div>
+
+      <div id="loading-box" class="loading-box hidden" aria-live="polite">
+        <div class="spinner"></div>
+        <div>
+          <p class="loading-title">Đang truy xuất điều luật và phân tích IRAC...</p>
+          <p class="loading-sub" id="loading-sub">Lần đầu chọn phương pháp có thể mất vài giây để nạp mô hình.</p>
+        </div>
+      </div>
+
+      <div id="error-box" class="error-box hidden" role="alert"></div>
+
+      <article id="answer-card" class="answer-card hidden">
+        <div class="answer-meta-bar">
+          <div class="meta-pills">
+            <span class="meta-pill" id="meta-mode">Mode: -</span>
+            <span class="meta-pill" id="meta-model">Model: -</span>
+            <span class="meta-pill" id="meta-retrieval">Truy xuất: -</span>
+            <span class="meta-pill" id="meta-generation">Sinh IRAC: -</span>
+          </div>
+        </div>
+        <div id="answer-body" class="answer-body"></div>
+      </article>
+
+      <div id="empty-qa" class="empty-state">
+        <p class="empty-title">Sẵn sàng hỗ trợ tra cứu &amp; lập luận pháp lý</p>
+        <p class="empty-desc">
+          Chọn một phương pháp RAG ở thanh phía trên, nhập tình huống thực tế và nhấn
+          <strong>Phân tích tình huống</strong>. Toàn bộ các điều luật gốc và điều luật được dẫn chiếu
+          sẽ hiển thị đầy đủ ở cột bên phải.
+        </p>
+      </div>
+
+      <section id="history-section" class="history-section hidden">
+        <div class="history-header">
+          <h3>Lịch sử phiên làm việc</h3>
+          <button type="button" id="btn-clear-history" class="btn-link">Xóa lịch sử</button>
+        </div>
+        <div id="history-list" class="history-list"></div>
+      </section>
+    </section>
+
+    <!-- Cột phải: Danh sách các điều luật liên quan -->
+    <aside class="panel panel-articles" aria-label="Các điều luật có liên quan">
+      <div class="panel-header">
+        <div>
+          <h2>Các điều luật có liên quan</h2>
+          <p id="sources-summary" class="panel-sub">Chưa có kết quả truy xuất</p>
+        </div>
+      </div>
+
+      <div id="role-filter-tabs" class="role-tabs hidden" role="tablist">
+        <button type="button" class="role-tab active" data-role="all">Tất cả (<span id="count-all">0</span>)</button>
+        <button type="button" class="role-tab" data-role="primary">Điều chính (<span id="count-primary">0</span>)</button>
+        <button type="button" class="role-tab" data-role="related">Dẫn chiếu / Mở rộng (<span id="count-related">0</span>)</button>
+      </div>
+
+      <div id="sources-list" class="sources-list">
+        <div class="empty-state">
+          <p class="empty-title">Chưa có điều luật nào được hiển thị</p>
+          <p class="empty-desc">
+            Sau khi gửi câu hỏi, bạn có thể nhấn vào từng thẻ để xem <strong>toàn văn Điều luật</strong>,
+            từng Khoản chi tiết và các điều luật viện dẫn chéo.
+          </p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modal xem toàn văn Điều luật -->
+  <dialog id="article-modal" class="modal" aria-labelledby="modal-article-title">
+    <div class="modal-surface">
+      <div class="modal-header">
+        <div class="modal-header-left">
+          <button type="button" id="btn-modal-back" class="btn btn-small btn-secondary hidden">← Quay lại</button>
+          <div id="modal-breadcrumb" class="modal-breadcrumb"></div>
+        </div>
+        <button type="button" id="btn-close-article-modal" class="icon-btn" aria-label="Đóng">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-title-row">
+          <h3 id="modal-article-title"></h3>
+          <span id="modal-article-status" class="badge"></span>
+        </div>
+
+        <div id="modal-article-meta" class="modal-meta-row"></div>
+
+        <div id="modal-snippet-box" class="snippet-box hidden">
+          <details>
+            <summary>Đoạn trích đã đưa vào ngữ cảnh LLM (khi truy xuất)</summary>
+            <pre id="modal-snippet-text"></pre>
+          </details>
+        </div>
+
+        <div class="modal-section">
+          <h4>Toàn văn nội dung Điều luật</h4>
+          <div id="modal-article-content" class="full-article-content"></div>
+        </div>
+
+        <div id="modal-related-section" class="modal-section hidden">
+          <h4>Các điều luật liên quan / viện dẫn chéo (nhấn để xem toàn văn)</h4>
+          <div id="modal-related-chips" class="related-chips"></div>
+        </div>
+
+        <div id="modal-tags-section" class="modal-section hidden">
+          <h4>Từ khóa &amp; Chủ đề</h4>
+          <div id="modal-tags-list" class="tags-list"></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal Tra cứu toàn bộ Điều luật -->
+  <dialog id="browse-modal" class="modal" aria-labelledby="browse-modal-title">
+    <div class="modal-surface modal-surface-wide">
+      <div class="modal-header">
+        <h3 id="browse-modal-title">Tra cứu toàn văn Điều luật</h3>
+        <button type="button" id="btn-close-browse-modal" class="icon-btn" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="browse-controls">
+          <input type="search" id="browse-search-input" placeholder="Tìm theo số điều (VD: Điều 41), tiêu đề hoặc nội dung...">
+          <select id="browse-law-select">
+            <option value="">Tất cả văn bản luật</option>
+          </select>
+          <button type="button" id="btn-browse-search" class="btn btn-primary">Tìm kiếm</button>
+        </div>
+        <div id="browse-results" class="browse-results"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
