@@ -1,0 +1,39 @@
+\chapter{Kết luận và hướng phát triển}
+\label{ch:conclusion}
+
+\section{Kết quả đạt được}
+\label{sec:conc_achievements}
+
+Đề tài đã hoàn thành toàn diện các mục tiêu nghiên cứu đề ra, kết nối chặt chẽ từ khâu thu thập -- kiểm định dữ liệu nguồn đến thiết kế thuật toán truy xuất dựa trên đồ thị tri thức và đánh giá thực nghiệm trên hệ thống \texttt{MY\_LEGAL\_AI}. Bốn đóng góp chính của nghiên cứu bao gồm:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Xây dựng kho dữ liệu pháp luật chuẩn hóa và bộ tình huống thực tế có kiểm định KCS (từ phân hệ \texttt{ML}):} Hệ thống đã chủ động loại bỏ văn bản hết hiệu lực (BLDS 1995) để thu thập trọn vẹn \textbf{909/909 Điều luật đang có hiệu lực} ($2.365$ khoản, $112.445$ từ) của Bộ luật Dân sự 2015 và Bộ luật Lao động 2019, ẩn danh PII và kiểm chứng $100\%$ toàn vẹn SHA-256 với 0 lỗi. Đồng thời, nghiên cứu đã tuyển chọn từ pool $3.938$ mẫu để tạo bộ $800$ tình huống chuẩn hóa, bộ cân bằng $300$ tình huống Dân sự -- Lao động, tập hợp nhất $1.243$ ca sạch và hai bộ benchmark chuyên biệt gồm $400$ tình huống chuẩn và $300$ tình huống khó đa điều luật.
+    \item \textbf{Thiết kế kiến trúc phần mềm \texttt{LegalRAGPipeline} module hóa:} Xây dựng nền tảng hợp nhất cho bốn thế hệ truy xuất (\textit{Naive Dense}, \textit{Hybrid RAG}, \textit{Weighted PPR GraphRAG} và \textit{KG2RAG}), tối ưu hóa tài nguyên cục bộ bằng cơ chế Singleton FP16 cho \texttt{BAAI/bge-m3} và \texttt{BAAI/bge-reranker-v2-m3}, kết hợp \texttt{ContextFormatter} và \texttt{llama3.1:8b} để sinh lập luận minh bạch theo chuẩn \textbf{IRAC}.
+    \item \textbf{Đề xuất thuật toán Weighted PPR Clause-Level GraphRAG và cải tiến KG2RAG:} Mô hình hóa cấu trúc văn bản luật thành Đồ thị Tri thức $3.489$ đỉnh và $10.576$ cạnh, kết hợp lan truyền Weighted PPR ($\alpha=0,85$) với cơ chế bung cấp Khoản nhằm giải quyết hiệu quả bài toán cắt cụt $512$ token và đứt gãy viện dẫn chéo. Đối với khung KG2RAG ($1.893$ bộ ba trên $868$ điều), các cải tiến \texttt{tag\_rel\_graph}, \texttt{hub\_louvain\_mst} và \texttt{margin\_rerank} đã khắc phục triệt để điểm nghẽn siêu cụm và lỗi dừng cứng của bản gốc \texttt{orig\_break}.
+    \item \textbf{Trả lời thấu đáo các câu hỏi nghiên cứu RQ1--RQ4 qua thực nghiệm định lượng:} Thực nghiệm đã chứng minh mức cải thiện rõ rệt của \textit{Article-level Hybrid RAG} so với \textit{Naive Dense} (RQ1), hiệu quả vượt trội của \textit{Weighted PPR GraphRAG} về độ bao phủ trọn bộ \texttt{FullSet@10} ($14,00\%$ trên tập 300 tình huống khó -- RQ2), bước nhảy vọt $+13,37$ điểm \% \texttt{Recall@5} và $+16,25$ điểm \% \texttt{Full@5} của phương án cải tiến KG2RAG PA1 so với bản gốc trên tập 400 chuẩn (RQ3), cũng như xác lập đường biên đánh đổi Pareto rõ ràng giữa độ chính xác và độ trễ ($122$--$1.388\text{ ms}$) trong vận hành cục bộ (RQ4).
+\end{enumerate}
+
+\section{Hạn chế của hệ thống}
+\label{sec:conc_limitations}
+
+Bên cạnh các kết quả khả quan, nghiên cứu vẫn tồn tại năm hạn chế kỹ thuật cần được nhìn nhận khách quan:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Phạm vi văn bản quy phạm pháp luật còn khu trú:} Kho tri thức hiện tại mới bao phủ hai bộ luật gốc là Bộ luật Dân sự 2015 và Bộ luật Lao động 2019 ($909$ điều), chưa tích hợp hệ thống Nghị định, Thông tư hướng dẫn thi hành (chẳng hạn Nghị định 145/2020/NĐ-CP về lao động hay Luật Bảo hiểm xã hội, Luật Đất đai sửa đổi). Vì vậy, các tình huống yêu cầu mức quy định chi tiết dưới luật hoặc tham chiếu chéo sang luật chuyên ngành khác vẫn gặp giới hạn về độ phủ nguồn.
+    \item \textbf{Chi phí độ trễ của nhánh đồ thị khi mở rộng nhiều cụm/khoản:} Mặc dù thời gian truy xuất $\approx 1,01$--$1,39\text{ giây}$ của \textit{Weighted PPR GraphRAG} và \textit{KG2RAG (PA1/PA2)} là chấp nhận được cho tư vấn chuyên sâu, độ trễ này vẫn cao gấp $2$--$3$ lần so với \textit{Hybrid RAG} ($\approx 406$--$462\text{ ms}$) do số lượng cặp $(q, c)$ cần đưa qua Cross-Encoder tăng lên khi bung cấp Khoản hoặc chấm điểm từng cụm MST.
+    \item \textbf{Độ phủ trích xuất bộ ba và đánh giá tự động tầng sinh văn bản:} Tệp \texttt{legal\_\allowbreak kg\_\allowbreak triplets.json} hiện mới trích xuất được bộ ba $(h, r, t)$ cho $868/909$ điều luật ($41$ điều ngắn hoặc điều khoản chuyển tiếp chưa có bộ ba nên chưa tham gia mở rộng 1-hop). Ngoài ra, đánh giá tầng sinh lập luận IRAC của \texttt{llama3.1:8b} mới được kiểm chứng định tính qua các tình huống điển hình; hệ thống chưa chạy chấm điểm tự động quy mô lớn bằng mô hình giám khảo (\textit{LLM-as-a-Judge}) hoặc kiểm định bởi chuyên gia luật sư trên toàn bộ $700$ ca ($400$ chuẩn + $300$ khó).
+    \item \textbf{Khoản đơn lẻ quá dài vượt ngưỡng $512$ token:} Cơ chế bung cấp Khoản hiện chỉ kích hoạt khi một Điều có từ $2$ khoản trở lên (\texttt{len(clauses) >= 2}). Nếu một Điều chỉ có duy nhất $1$ khoản nhưng chứa nhiều điểm \textit{a, b, c...} vượt quá $1.500$ ký tự, phần cuối của khoản vẫn có nguy cơ bị cắt cụt khi đi qua Cross-Encoder.
+    \item \textbf{Độ phủ cạnh \texttt{REFERENCES} chưa bắt liên luật tự động:} Biểu thức chính quy trích xuất tham chiếu \texttt{[Đđ]iều\textbackslash s+(\textbackslash d+[a-zA-Z]?)\textbackslash b} trong bộ dựng đồ thị cấu trúc hiện mới nối các điều luật trong \textit{cùng một \texttt{law\_id}}, chưa tự động liên kết các viện dẫn liên bộ luật (ví dụ Bộ luật Lao động dẫn chiếu sang Bộ luật Dân sự hoặc Bộ luật Tố tụng Dân sự).
+\end{enumerate}
+
+\section{Định hướng phát triển tiếp theo}
+\label{sec:conc_future}
+
+Từ các hạn chế đã phân tích, bốn hướng nghiên cứu và nâng cấp kỹ thuật tiếp theo được đề xuất cho phiên bản kế tiếp của \texttt{MY\_LEGAL\_AI}:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Mở rộng Đồ thị Tri thức Pháp lý đa tầng văn bản trên Neo4j:} Tận dụng kiến trúc trừu tượng \texttt{BaseGraphStore} đã thiết kế để di trú đồ thị sang cơ sở dữ liệu đồ thị \textbf{Neo4j}, bổ sung các mối quan hệ phân cấp và hiệu lực thời gian (\textit{AMENDS}, \textit{REPLACES}, \textit{GUIDED\_BY}) nhằm liên kết đồng bộ Luật -- Nghị định -- Thông tư -- Án lệ, kết hợp hoàn thiện trích xuất bộ ba cho $100\%$ điều khoản.
+    \item \textbf{Tích hợp bộ định tuyến truy vấn thông minh (\textit{Adaptive Query Routing}):} Xây dựng bộ phân loại độ phức tạp truy vấn nhẹ để tự động điều phối: các câu hỏi tra cứu đơn điều luật hoặc hỏi đáp trực diện ($\approx 400\text{ ms}$) sẽ đi qua nhánh \textit{Hybrid RAG} hoặc \textit{KG2 Control}, trong khi các tình huống tranh chấp đa tình tiết, nhiều chủ thể sẽ tự động kích hoạt \textit{Weighted PPR GraphRAG} hoặc \textit{KG2RAG PA2} nhằm tối ưu đồng thời độ trễ trung bình và độ bao phủ toàn bộ (\texttt{FullSet@K}).
+    \item \textbf{Tối ưu hóa tốc độ suy luận cục bộ:} Triển khai lượng tử hóa \texttt{INT8}/ONNX Runtime hoặc TensorRT cho mô hình nhúng và Cross-Encoder \texttt{bge-reranker-v2-m3} kết hợp gom lô (\textit{dynamic batching}) khi chấm điểm cụm và khoản, hướng tới rút ngắn độ trễ nhánh đồ thị xuống dưới $600\text{ ms}$.
+    \item \textbf{Tinh chỉnh chuyên sâu mô hình ngôn ngữ và đánh giá IRAC toàn diện:} Thực hiện tinh chỉnh (\textit{LoRA/QLoRA fine-tuning}) mô hình ngôn ngữ tiếng Việt trên tập dữ liệu $1.243$ tình huống thực tế và $200$ bản án TAND chuẩn hóa để nâng cao khả năng suy luận lập luận IRAC, đồng thời xây dựng bộ kiểm thử tự động đánh giá độ trung thực trích dẫn (\textit{Citation Faithfulness}) cho tầng sinh câu trả lời.
+\end{enumerate}

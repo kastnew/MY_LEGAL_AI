@@ -1,0 +1,64 @@
+\chapter{Tổng quan nghiên cứu}
+\label{ch:related}
+
+Chương này hệ thống hóa các hướng nghiên cứu nền tảng về truy xuất thông tin, kiến trúc Tạo sinh tăng cường truy xuất (RAG) và các biến thể RAG dựa trên Đồ thị Tri thức (Graph-based RAG). Từ đó, ba điểm nghẽn cụ thể khi áp dụng các kiến trúc RAG phẳng hiện có vào văn bản quy phạm pháp luật Việt Nam được phân tích làm động lực trực tiếp dẫn dắt chuỗi thuật toán đề xuất tại Chương~\ref{ch:method}.
+
+\section{Truy xuất thông tin và Tạo sinh tăng cường truy xuất (RAG)}
+\label{sec:related_ir_rag}
+
+\subsection{Truy xuất thưa, Truy xuất dày và Tìm kiếm lai}
+Trong các hệ thống hỏi -- đáp văn bản quy phạm pháp luật, pha truy xuất quyết định giới hạn trên của độ chính xác câu trả lời. Ba kỹ thuật truy xuất nền tảng bao gồm:
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Truy xuất thưa (Sparse Retrieval -- BM25):} Thuật toán \textbf{BM25} \cite{robertson2009bm25} xếp hạng tài liệu dựa trên tần suất từ khóa, độ hiếm từ khóa toàn kho và chuẩn hóa độ dài văn bản. Ưu điểm lớn nhất của BM25 trong miền pháp lý là khả năng khớp chính xác tuyệt đối số hiệu điều luật (ví dụ: ``Điều 41'', ``khoản 2 Điều 36'') và thuật ngữ chuyên ngành. Với tiếng Việt --- ngôn ngữ có nhiều từ ghép đa âm tiết --- bước tách từ ghép (ví dụ bằng \texttt{underthesea} \cite{underthesea2018}, nối thành \texttt{sa\_thải}, \texttt{đơn\_phương}) giúp giảm đáng kể nhiễu khi so khớp. Tuy vậy, BM25 vẫn gặp \textit{khoảng cách từ vựng} khi người dân hỏi bằng ngôn ngữ đời thường khác với từ ngữ trong luật.
+    \item \textbf{Truy xuất dày (Dense Retrieval -- BGE-M3):} Các mô hình nhúng đa ngữ hiện đại như \textbf{BAAI/bge-m3} \cite{chen2024bgem3} ánh xạ truy vấn và điều luật vào không gian vector dày $1.024$ chiều, hỗ trợ ngữ cảnh dài tới $8.192$ token để nắm bắt quan hệ đồng nghĩa và diễn đạt tự nhiên. Nhược điểm của tìm kiếm vector thuần túy là dễ ``trôi ngữ nghĩa'' giữa các điều luật cùng chủ đề nhưng khác chủ thể hoặc khác bộ luật.
+    \item \textbf{Tìm kiếm lai (Hybrid Search) và Tái xếp hạng (Cross-Encoder):} Để dung hòa ưu thế của hai nhánh, \textbf{Reciprocal Rank Fusion (RRF)} \cite{cormack2009rrf} hợp nhất danh sách xếp hạng mà không phụ thuộc thang đo điểm thô. Sau vòng lọc nhanh, mô hình \textbf{Cross-Encoder Reranker} (như \texttt{BAAI/bge-reranker-v2-m3} \cite{chen2024bgem3}) tính tương tác chéo đầy đủ (\textit{full cross-attention}) giữa từng cặp câu hỏi -- điều luật để tinh chỉnh thứ hạng Top-$K$.
+\end{itemize}
+
+\subsection{RAG trong miền pháp lý tiếng Việt}
+Khung \textbf{RAG} \cite{lewis2020rag} kết nối bộ truy xuất với mô hình sinh ngôn ngữ nhằm giảm ảo giác và cho phép cập nhật quy định mới mà không cần huấn luyện lại trọng số LLM. Trên miền pháp luật quốc tế, các mô hình chuyên ngành như \textbf{Legal-BERT} \cite{chalkidis2020legalbert} cho thấy việc thích nghi với từ vựng pháp lý đem lại cải thiện rõ rệt. Tại Việt Nam, các công trình hỏi -- đáp pháp lý gần đây \cite{nguyen2024vlegal} bước đầu kết hợp tìm kiếm ngữ nghĩa với các mô hình mã nguồn mở (như LLaMA-3 \cite{dubey2024llama3}). Tuy nhiên, phần lớn hệ thống vẫn dừng ở kiến trúc \textit{Flat RAG} (xếp hạng độc lập từng đoạn rời rạc), chưa khai thác được mạng lưới liên kết nội tại giữa các điều luật.
+
+\section{Các phương pháp RAG dựa trên Đồ thị Tri thức}
+\label{sec:related_graphrag}
+
+Nhằm vượt qua giới hạn của tìm kiếm đoạn văn rời rạc trong các bài toán đòi hỏi liên kết nhiều nguồn thông tin, ba kiến trúc Graph-based RAG tiêu biểu đã được đề xuất gần đây:
+
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Microsoft GraphRAG} \cite{edge2024graphrag}: Dùng LLM đọc toàn bộ kho tài liệu để trích xuất thực thể -- quan hệ, phân cụm cộng đồng bằng thuật toán Leiden và sinh bản tóm tắt cộng đồng phục vụ câu hỏi toàn cục. Cách tiếp cận này đòi hỏi chi phí gọi LLM rất lớn ở pha lập chỉ mục, đồng thời bản tóm tắt dễ làm mờ các chi tiết định lượng nguyên văn (mức phạt, số ngày báo trước) vốn mang tính quyết định trong pháp luật.
+    \item \textbf{LightRAG} \cite{guo2024lightrag}: Giảm chi phí lập chỉ mục so với GraphRAG nhờ trích xuất đồ thị nhẹ và truy xuất song song ở hai mức cục bộ/toàn cục. Tuy vậy, độ tin cậy vẫn phụ thuộc mạnh vào chất lượng trích xuất thực thể của LLM; với mô hình cục bộ kích thước trung bình ($8\text{B}$ tham số), đồ thị dễ phát sinh nhiễu thực thể hoặc bỏ sót cạnh viện dẫn chính xác giữa các điều luật.
+    \item \textbf{KG2RAG (Knowledge Graph-Guided RAG)} \cite{zhu2025kg2rag}: Hướng dẫn pha hậu xử lý truy xuất bằng đồ thị bộ ba tri thức $(h, r, t)$ qua $4$ bước tuần tự: mở rộng ứng viên $1$-hop theo thực thể chung, dựng đồ thị con kết nối thực thể với câu hỏi, tách cụm thành phần liên thông yếu (WCC) kèm rút gọn bằng \textbf{Cây khung cực đại (MST)}, và tái xếp hạng cả cụm bằng Cross-Encoder để giữ ngữ cảnh liền mạch.
+\end{itemize}
+
+Bên cạnh ba kiến trúc hệ thống nêu trên, cơ chế \textbf{lan truyền Personalized PageRank (PPR) trên đồ thị cấu trúc} \cite{page1999pagerank} đóng vai trò là thuật toán lan truyền đồ thị nền tảng gợi mở trực tiếp cho hướng thiết kế GraphRAG cấu trúc của đề tài. Khởi tạo phân bố xác suất tại tập đỉnh mồi (\textit{Seed Nodes}) từ truy xuất lai, PPR lan truyền điểm liên quan theo trọng số cạnh trên đồ thị dựng trực tiếp từ cây phân cấp luật, liên kết viện dẫn chéo (trích xuất xác định) và khái niệm chủ đề --- qua đó bảo toàn $100\%$ nguyên văn điều luật mà không tiêu tốn chi phí gọi LLM ở pha lập chỉ mục.
+
+Bảng~\ref{tab:related_comparison} đối chiếu các hướng tiếp cận RAG phẳng, ba kiến trúc Graph-based RAG tiêu biểu và hai phương pháp đề xuất theo sáu tiêu chí kỹ thuật phù hợp với bài toán tư vấn pháp luật triển khai cục bộ.
+
+\begin{table}[htbp]
+\centering
+\caption{So sánh đối chiếu các hướng tiếp cận RAG và Graph-based RAG trên miền pháp luật Việt Nam.}
+\label{tab:related_comparison}
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.10}
+\begin{tabularx}{\textwidth}{@{}L{2.5cm} *{6}{Y}@{}}
+\toprule
+\textbf{Phương pháp} & \textbf{Cấu trúc biểu diễn} & \textbf{Chi phí dựng đồ thị} & \textbf{Bảo toàn nguyên văn} & \textbf{Xử lý viện dẫn chéo} & \textbf{Tổ chức ngữ cảnh} & \textbf{Phù hợp LLM 8B cục bộ} \\
+\midrule
+Flat RAG (Dense / Hybrid) \cite{lewis2020rag,chen2024bgem3} & Các đoạn phẳng rời rạc & Không có & Cao (nếu chia theo Điều) & Kém (dễ rớt điều phụ thuộc) & Danh sách phẳng theo điểm & Trung bình \\
+Microsoft GraphRAG \cite{edge2024graphrag} & Đồ thị thực thể LLM + Tóm tắt Leiden & Rất cao (gọi LLM toàn kho) & Thấp (dùng bản tóm tắt) & Trung bình (gián tiếp) & Theo bản tóm tắt cộng đồng & Thấp (nặng pha lập chỉ mục) \\
+LightRAG \cite{guo2024lightrag} & Đồ thị thực thể -- quan hệ hai mức & Trung bình -- Cao (LLM) & Trung bình & Trung bình & Theo từ khóa cục bộ / toàn cục & Trung bình \\
+KG2RAG gốc \cite{zhu2025kg2rag} & Bộ ba $(h,r,t)$ + WCC + MST & Thấp -- Trung bình & Cao (giữ nguyên đoạn) & Khá (qua thực thể chung 1-hop) & Theo cụm MST (\texttt{orig\_break}) & Khá (nhưng dễ dính siêu cụm) \\
+\textbf{Đề xuất (PPR GraphRAG \& KG2RAG cải tiến)} & \textbf{Đồ thị cấu trúc + Bộ ba IDF/Louvain} & \textbf{Rất thấp (Regex + Metadata)} & \textbf{Tuyệt đối ($100\%$ Điều/Khoản)} & \textbf{Rất cao (PPR + Expansion)} & \textbf{Cây phân cấp + Cụm tinh gọn} & \textbf{Tối ưu} \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\section{Phân tích ba điểm nghẽn trên miền Pháp luật Việt Nam}
+\label{sec:related_gaps}
+
+Từ cơ sở lý thuyết và quan sát chẩn đoán trên kho $909$ điều luật thuộc Bộ luật Dân sự 2015 và Bộ luật Lao động 2019, \textbf{ba điểm nghẽn bản chất} xuất hiện khi áp dụng các kiến trúc RAG phẳng và tái xếp hạng cấp Điều trực tiếp lên văn bản pháp luật Việt Nam:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Đứt gãy tham chiếu chéo trong các kiến trúc RAG phẳng (\textit{Naive Dense} và \textit{Hybrid RAG}):} Khi người dùng hỏi \textit{``Tôi làm việc 2 năm, bị công ty sa thải không báo trước 30 ngày. Tôi có được bồi thường không?''}, các bộ truy xuất phẳng xếp hạng từng đoạn độc lập có thể bắt được \textit{Điều 41 BLLĐ 2019}, nhưng dễ bỏ sót các điều dẫn chiếu/liền kề thiết yếu như \textit{khoản 2 Điều 36} (thời hạn báo trước), \textit{Điều 34} (các trường hợp chấm dứt HĐLĐ) hay \textit{Điều 46} (trợ cấp thôi việc) vì những điều này ít trùng khớp từ khóa bề mặt với câu hỏi tình huống.
+    \item \textbf{Nhầm lẫn chủ thể và chế định pháp lý trong truy xuất phẳng và suy luận LLM cục bộ:} Các điều luật đối xứng có câu chữ gần giống nhau (như \textit{Điều 40} về nghĩa vụ của \textit{người lao động} và \textit{Điều 41} về nghĩa vụ của \textit{người sử dụng lao động}) dễ khiến bộ truy xuất phẳng xếp nhầm hạng, dẫn đến mô hình cục bộ \texttt{llama3.1:8b} gán sai mức bồi thường khi ngữ cảnh đầu vào thiếu cấu trúc phân cấp Chương/Điều tường minh.
+    \item \textbf{Cắt cụt ngữ cảnh điều luật dài tại Cross-Encoder ($\text{max\_length} = 512$ token) trong \textit{Hybrid RAG} cấp Điều:} Chiến lược giữ nguyên mỗi Điều luật thành một đoạn giúp tránh đứt mảnh nhưng lại làm các điều luật có nhiều khoản ($5\text{--}10$ khoản) vượt xa giới hạn $512$ token ($\sim 1.500\text{--}1.800$ ký tự tiếng Việt) của \texttt{bge-reranker-v2-m3}. Hệ quả là các khoản nằm ở nửa sau điều luật bị cắt cụt khi chấm điểm, hoặc điểm của khoản đúng bị pha loãng bởi nhiều khoản không liên quan trong cùng Điều.
+\end{enumerate}
+
+Ba điểm nghẽn nêu trên chính là động lực trực tiếp định hình kiến trúc và chuỗi thuật toán tiến hóa bốn thế hệ được trình bày chi tiết trong Chương~\ref{ch:method}.

@@ -1,0 +1,1735 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-12-18T14:41:28.162901+00:00",
+    "sources": {
+      "ml_dir": "C:\\Users\\mrore\\ML",
+      "ollama_dir": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data"
+    },
+    "note": "100% programmatically extracted read-only from raw JSONs, PKL, SQLite, and executed notebook outputs."
+  },
+  "corpus_ml": {
+    "bo_luat_lao_dong_2019": {
+      "law_id": "45/2019/QH14",
+      "law_name": "Bộ luật Lao động 2019",
+      "articles": 220,
+      "clauses": 682,
+      "words": 38359,
+      "chapters": 17,
+      "parts": 0,
+      "file_bytes": 1016770,
+      "source": "C:\\Users\\mrore\\ML\\data\\01_luat_goc\\hien_hanh\\bo_luat_lao_dong_2019.json"
+    },
+    "bo_luat_dan_su_2015": {
+      "law_id": "91/2015/QH13",
+      "law_name": "Bộ luật Dân sự 2015",
+      "articles": 689,
+      "clauses": 1683,
+      "words": 74086,
+      "chapters": 27,
+      "parts": 6,
+      "file_bytes": 2310973,
+      "source": "C:\\Users\\mrore\\ML\\data\\01_luat_goc\\hien_hanh\\bo_luat_dan_su_2015.json"
+    },
+    "total": {
+      "articles": 909,
+      "clauses": 2365,
+      "words": 112445,
+      "chapters": 44,
+      "parts": 6
+    }
+  },
+  "datasets_ml": {
+    "bo_800_chuan_hoa": {
+      "source": "C:\\Users\\mrore\\ML\\data\\03_bo_thanh_phan_goc\\bo_800_chuan_hoa\\thong_ke.json",
+      "tong_pool_da_loc": 3938,
+      "tong_tuyen_chon": 800,
+      "1_hoi_dap_luat_hien_hanh_rag": {
+        "pool": 1742,
+        "tuyen_chon": 400,
+        "khop_ma_dieu_luat_corpus": 400,
+        "theo_nhom": {
+          "Bảo hiểm - An sinh": 40,
+          "Doanh nghiệp - Thương mại": 12,
+          "Dân sự": 120,
+          "Hôn nhân - Gia đình": 20,
+          "Lao động": 192,
+          "Đất đai - Nhà ở": 16
+        },
+        "theo_nam": {
+          "2023": 254,
+          "2024": 122,
+          "2025": 22,
+          "2026": 2
+        }
+      },
+      "2_hoi_dap_da_tinh_tiet": {
+        "pool": 1246,
+        "tuyen_chon": 200,
+        "theo_nhom": {
+          "Bảo hiểm - An sinh": 18,
+          "Doanh nghiệp - Thương mại": 10,
+          "Dân sự": 56,
+          "Hôn nhân - Gia đình": 24,
+          "Lao động": 50,
+          "Tố tụng": 10,
+          "Đất đai - Nhà ở": 32
+        }
+      },
+      "3_ban_an_toa_an_thuc_te": {
+        "pool": 950,
+        "tuyen_chon": 200,
+        "khop_ma_dieu_luat_corpus": 154,
+        "theo_loai_vu_viec": {
+          "Dân sự": 127,
+          "Hôn nhân - Gia đình": 36,
+          "Kinh doanh - Thương mại": 30,
+          "Lao động": 7
+        },
+        "theo_nam": {
+          "2020": 24,
+          "2021": 47,
+          "2022": 37,
+          "2023": 23,
+          "2025": 16,
+          "2024": 53
+        }
+      }
+    },
+    "bo_300_dan_su_va_lao_dong": {
+      "source": "C:\\Users\\mrore\\ML\\data\\03_bo_thanh_phan_goc\\bo_300_dan_su_va_lao_dong\\tinh_huong_dan_su_va_lao_dong_300.json",
+      "total": 300,
+      "by_nhom_luat": {
+        "Dân sự": 150,
+        "Lao động": 150
+      },
+      "by_chu_de_chi_tiet": {
+        "Thừa kế & Di chúc": 49,
+        "Hợp đồng & Vay nợ / Bồi thường": 25,
+        "Đất đai & Nhà ở": 36,
+        "Dân sự chung": 40,
+        "Giao kết & Hiệu lực hợp đồng lao động": 60,
+        "Chấm dứt hợp đồng lao động & Sa thải": 16,
+        "Bảo hiểm xã hội & Chế độ người lao động": 4,
+        "Tiền lương & Chế độ thanh toán": 68,
+        "Tranh chấp quyền & nghĩa vụ lao động": 2
+      }
+    },
+    "tinh_huong_thuc_te_tong_hop": {
+      "source": "C:\\Users\\mrore\\ML\\data\\tinh_huong_thuc_te_tong_hop.json",
+      "total": 1243,
+      "by_linh_vuc": {
+        "Thừa kế & Di chúc": 66,
+        "Hợp đồng & Vay nợ / Bồi thường": 50,
+        "Đất đai & Nhà ở": 44,
+        "Hôn nhân & Gia đình": 52,
+        "Lao động & Việc làm": 3,
+        "Doanh nghiệp & Thương mại": 3,
+        "Dân sự chung": 79,
+        "Hình sự & Xử phạt": 3,
+        "Lao động": 398,
+        "Bảo hiểm - An sinh": 58,
+        "Doanh nghiệp - Thương mại": 22,
+        "Dân sự": 300,
+        "Hôn nhân - Gia đình": 77,
+        "Đất đai - Nhà ở": 48,
+        "Tố tụng": 10,
+        "Kinh doanh - Thương mại": 30
+      }
+    }
+  },
+  "ollama_indexes_and_kg": {
+    "articles_merged": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\data\\processed\\articles_merged.json",
+      "total_articles": 909,
+      "total_clauses": 2365,
+      "by_law_name": {
+        "Bộ luật Dân sự 2015": 689,
+        "Bộ luật Lao động 2019": 220
+      }
+    },
+    "vector_db": {
+      "chroma_fixed_500_overlap_50": 1745,
+      "chroma_1_article_level": 909,
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\data\\vector_db"
+    },
+    "knowledge_graph": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\data\\graph\\legal_kg.pkl",
+      "total_nodes": 3489,
+      "total_edges": 10576,
+      "node_types": {
+        "Law": 2,
+        "Chapter": 44,
+        "Article": 909,
+        "Concept": 174,
+        "Clause": 2360
+      },
+      "edge_types": {
+        "PART_OF_LAW": 46,
+        "PART_OF_CHAPTER": 907,
+        "HAS_CONCEPT": 6180,
+        "HAS_CLAUSE": 2360,
+        "NEXT_IN_CHAPTER": 863,
+        "REFERENCES": 220
+      },
+      "top_referenced_articles_in_degree": [
+        {
+          "article_id": "91-2015-QH13-dieu-236",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "236",
+          "article_title": "Xác lập quyền sở hữu theo thời hiệu do chiếm hữu, được lợi về tài sản không có căn cứ pháp luật",
+          "in_degree": 7
+        },
+        {
+          "article_id": "91-2015-QH13-dieu-3",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "3",
+          "article_title": "Các nguyên tắc cơ bản của pháp luật dân sự",
+          "in_degree": 6
+        },
+        {
+          "article_id": "45-2019-QH14-dieu-188",
+          "law_id": "45/2019/QH14",
+          "law_name": "Bộ luật Lao động 2019",
+          "article_number": "188",
+          "article_title": "Trình tự, thủ tục hòa giải tranh chấp lao động cá nhân của hòa giải viên lao động",
+          "in_degree": 6
+        },
+        {
+          "article_id": "45-2019-QH14-dieu-36",
+          "law_id": "45/2019/QH14",
+          "law_name": "Bộ luật Lao động 2019",
+          "article_number": "36",
+          "article_title": "Quyền đơn phương chấm dứt hợp đồng lao động của người sử dụng lao động",
+          "in_degree": 5
+        },
+        {
+          "article_id": "45-2019-QH14-dieu-169",
+          "law_id": "45/2019/QH14",
+          "law_name": "Bộ luật Lao động 2019",
+          "article_number": "169",
+          "article_title": "Tuổi nghỉ hưu",
+          "in_degree": 4
+        },
+        {
+          "article_id": "91-2015-QH13-dieu-48",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "48",
+          "article_title": "Người giám hộ",
+          "in_degree": 3
+        },
+        {
+          "article_id": "91-2015-QH13-dieu-228",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "228",
+          "article_title": "Xác lập quyền sở hữu đối với tài sản vô chủ, tài sản không xác định được chủ sở hữu",
+          "in_degree": 3
+        },
+        {
+          "article_id": "91-2015-QH13-dieu-299",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "299",
+          "article_title": "Các trường hợp xử lý tài sản bảo đảm",
+          "in_degree": 3
+        },
+        {
+          "article_id": "91-2015-QH13-dieu-468",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "468",
+          "article_title": "Lãi suất",
+          "in_degree": 3
+        },
+        {
+          "article_id": "91-2015-QH13-dieu-652",
+          "law_id": "91/2015/QH13",
+          "law_name": "Bộ luật Dân sự 2015",
+          "article_number": "652",
+          "article_title": "Thừa kế thế vị",
+          "in_degree": 3
+        },
+        {
+          "article_id": "45-2019-QH14-dieu-34",
+          "law_id": "45/2019/QH14",
+          "law_name": "Bộ luật Lao động 2019",
+          "article_number": "34",
+          "article_title": "Các trường hợp chấm dứt hợp đồng lao động",
+          "in_degree": 3
+        },
+        {
+          "article_id": "45-2019-QH14-dieu-68",
+          "law_id": "45/2019/QH14",
+          "law_name": "Bộ luật Lao động 2019",
+          "article_number": "68",
+          "article_title": "Quyền thương lượng tập thể của tổ chức đại diện người lao động tại cơ sở trong doanh nghiệp",
+          "in_degree": 3
+        }
+      ]
+    },
+    "kg_triplets": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\data\\graph\\legal_kg_triplets.json",
+      "total_articles": 909,
+      "articles_with_triplets": 868,
+      "total_chunks": 909,
+      "total_triplets": 1893
+    }
+  },
+  "eval_datasets_ollama": {
+    "tinh_huong_400_de": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\data\\tinh_huong_400_de.json",
+      "num_cases": 400,
+      "linh_vuc": {
+        "Dân sự": 142,
+        "Lao động": 257,
+        "Lao động - Dân sự": 1
+      },
+      "gold_article_ids_stats": {
+        "min": 1,
+        "max": 3,
+        "avg": 1.4625,
+        "total": 585,
+        "distribution": {
+          "1": 230,
+          "2": 155,
+          "3": 15
+        }
+      },
+      "gold_law_article_refs": {
+        "BLDS 2015": 219,
+        "BLLĐ 2019": 366
+      },
+      "case_law_mix": {
+        "BLDS 2015": 142,
+        "BLLĐ 2019": 258
+      }
+    },
+    "tinh_huong_300_kho": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\data\\tinh_huong_300_kho.json",
+      "num_cases": 300,
+      "linh_vuc": {
+        "Dân sự": 81,
+        "Lao động": 172,
+        "Bảo hiểm - An sinh": 17,
+        "Doanh nghiệp - Thương mại": 10,
+        "Hôn nhân - Gia đình": 11,
+        "Thừa kế & Di chúc": 1,
+        "Đất đai - Nhà ở": 8
+      },
+      "gold_article_ids_stats": {
+        "min": 3,
+        "max": 22,
+        "avg": 5.0833,
+        "total": 1525,
+        "distribution": {
+          "3": 18,
+          "4": 125,
+          "5": 89,
+          "6": 27,
+          "7": 19,
+          "8": 8,
+          "9": 2,
+          "10": 6,
+          "11": 1,
+          "13": 1,
+          "14": 2,
+          "15": 1,
+          "22": 1
+        }
+      },
+      "gold_law_article_refs": {
+        "BLDS 2015": 547,
+        "BLLĐ 2019": 978
+      },
+      "case_law_mix": {
+        "BLDS 2015": 88,
+        "BLDS 2015 + BLLĐ 2019": 25,
+        "BLLĐ 2019": 187
+      },
+      "dieu_chinh_stats": {
+        "min": 1,
+        "max": 21,
+        "avg": 4.1967,
+        "total": 1259
+      },
+      "dieu_dan_chieu_stats": {
+        "min": 0,
+        "max": 12,
+        "avg": 0.8867,
+        "total": 266
+      }
+    }
+  },
+  "notebook_evaluations": {
+    "01_rag_normal": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\notebooks\\01_rag_normal.ipynb",
+      "eval_482": {
+        "avg_latency_ms": 88.97,
+        "num_cases": 482,
+        "by_k": {
+          "3": {
+            "recall": 0.3458,
+            "precision": 0.4094,
+            "f1": 0.3577,
+            "mrr": 0.6784,
+            "ndcg": 0.4427,
+            "hit_rate": 0.7718,
+            "full_set": 0.0726,
+            "matched": 1.2282
+          },
+          "5": {
+            "recall": 0.4226,
+            "precision": 0.3087,
+            "f1": 0.3411,
+            "mrr": 0.6882,
+            "ndcg": 0.4451,
+            "hit_rate": 0.8133,
+            "full_set": 0.1162,
+            "matched": 1.5436
+          },
+          "10": {
+            "recall": 0.489,
+            "precision": 0.184,
+            "f1": 0.2581,
+            "mrr": 0.6935,
+            "ndcg": 0.4713,
+            "hit_rate": 0.8485,
+            "full_set": 0.1556,
+            "matched": 1.8402
+          }
+        }
+      },
+      "eval_300_balanced": {
+        "avg_latency_ms": 146.48,
+        "num_cases": 300,
+        "by_k": {
+          "3": {
+            "recall": 0.7656,
+            "precision": 0.3089,
+            "f1": 0.4295,
+            "mrr": 0.7461,
+            "ndcg": 0.7342,
+            "hit_rate": 0.8467,
+            "full_set": 0.69,
+            "matched": 0.9267
+          },
+          "5": {
+            "recall": 0.8278,
+            "precision": 0.202,
+            "f1": 0.3182,
+            "mrr": 0.7581,
+            "ndcg": 0.7588,
+            "hit_rate": 0.9,
+            "full_set": 0.76,
+            "matched": 1.01
+          },
+          "10": {
+            "recall": 0.8661,
+            "precision": 0.1073,
+            "f1": 0.1883,
+            "mrr": 0.763,
+            "ndcg": 0.7725,
+            "hit_rate": 0.9333,
+            "full_set": 0.8033,
+            "matched": 1.0733
+          }
+        }
+      },
+      "eval_400_de": {
+        "avg_latency_ms": 122.46,
+        "num_cases": 400,
+        "by_k": {
+          "3": {
+            "recall": 0.7663,
+            "precision": 0.3558,
+            "f1": 0.4715,
+            "mrr": 0.7979,
+            "ndcg": 0.737,
+            "hit_rate": 0.8725,
+            "full_set": 0.6575,
+            "matched": 1.0675
+          },
+          "5": {
+            "recall": 0.8429,
+            "precision": 0.241,
+            "f1": 0.3656,
+            "mrr": 0.807,
+            "ndcg": 0.775,
+            "hit_rate": 0.9125,
+            "full_set": 0.77,
+            "matched": 1.205
+          },
+          "10": {
+            "recall": 0.8817,
+            "precision": 0.126,
+            "f1": 0.2169,
+            "mrr": 0.811,
+            "ndcg": 0.7892,
+            "hit_rate": 0.94,
+            "full_set": 0.815,
+            "matched": 1.26
+          }
+        }
+      },
+      "eval_300_kho": {
+        "avg_latency_ms": 139.24,
+        "num_cases": 300,
+        "by_k": {
+          "3": {
+            "recall": 0.2902,
+            "precision": 0.45,
+            "f1": 0.3478,
+            "mrr": 0.7194,
+            "ndcg": 0.4498,
+            "hit_rate": 0.8,
+            "full_set": 0.0067,
+            "matched": 1.35
+          },
+          "5": {
+            "recall": 0.3739,
+            "precision": 0.352,
+            "f1": 0.3568,
+            "mrr": 0.7313,
+            "ndcg": 0.4328,
+            "hit_rate": 0.85,
+            "full_set": 0.0267,
+            "matched": 1.76
+          },
+          "10": {
+            "recall": 0.4513,
+            "precision": 0.2157,
+            "f1": 0.2873,
+            "mrr": 0.7364,
+            "ndcg": 0.4618,
+            "hit_rate": 0.8833,
+            "full_set": 0.0667,
+            "matched": 2.1567
+          }
+        }
+      }
+    },
+    "02_rag_hard": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\notebooks\\02_rag_hard.ipynb",
+      "eval_482": {
+        "avg_latency_ms": 377.6,
+        "num_cases": 482,
+        "by_k": {
+          "3": {
+            "recall": 0.3719,
+            "precision": 0.4454,
+            "f1": 0.3879,
+            "mrr": 0.741,
+            "ndcg": 0.4832,
+            "hit_rate": 0.8237,
+            "full_set": 0.0685,
+            "matched": 1.3361
+          },
+          "5": {
+            "recall": 0.4585,
+            "precision": 0.3373,
+            "f1": 0.3725,
+            "mrr": 0.7498,
+            "ndcg": 0.4867,
+            "hit_rate": 0.8631,
+            "full_set": 0.1266,
+            "matched": 1.6867
+          },
+          "10": {
+            "recall": 0.5383,
+            "precision": 0.2031,
+            "f1": 0.2851,
+            "mrr": 0.7514,
+            "ndcg": 0.5176,
+            "hit_rate": 0.8755,
+            "full_set": 0.2095,
+            "matched": 2.0311
+          }
+        }
+      },
+      "eval_300_balanced": {
+        "avg_latency_ms": 430.07,
+        "num_cases": 300,
+        "by_k": {
+          "3": {
+            "recall": 0.8142,
+            "precision": 0.3289,
+            "f1": 0.457,
+            "mrr": 0.8294,
+            "ndcg": 0.7983,
+            "hit_rate": 0.9033,
+            "full_set": 0.7333,
+            "matched": 0.9867
+          },
+          "5": {
+            "recall": 0.8506,
+            "precision": 0.2113,
+            "f1": 0.331,
+            "mrr": 0.8349,
+            "ndcg": 0.8147,
+            "hit_rate": 0.9267,
+            "full_set": 0.78,
+            "matched": 1.0567
+          },
+          "10": {
+            "recall": 0.8828,
+            "precision": 0.1107,
+            "f1": 0.1937,
+            "mrr": 0.838,
+            "ndcg": 0.8259,
+            "hit_rate": 0.9467,
+            "full_set": 0.82,
+            "matched": 1.1067
+          }
+        }
+      },
+      "eval_400_de": {
+        "avg_latency_ms": 405.55,
+        "num_cases": 400,
+        "by_k": {
+          "3": {
+            "recall": 0.82,
+            "precision": 0.3842,
+            "f1": 0.5075,
+            "mrr": 0.8608,
+            "ndcg": 0.8015,
+            "hit_rate": 0.9075,
+            "full_set": 0.725,
+            "matched": 1.1525
+          },
+          "5": {
+            "recall": 0.86,
+            "precision": 0.245,
+            "f1": 0.3719,
+            "mrr": 0.8652,
+            "ndcg": 0.8206,
+            "hit_rate": 0.9275,
+            "full_set": 0.785,
+            "matched": 1.225
+          },
+          "10": {
+            "recall": 0.8983,
+            "precision": 0.1295,
+            "f1": 0.2227,
+            "mrr": 0.8672,
+            "ndcg": 0.8358,
+            "hit_rate": 0.9425,
+            "full_set": 0.85,
+            "matched": 1.295
+          }
+        }
+      },
+      "eval_300_kho": {
+        "avg_latency_ms": 462.4,
+        "num_cases": 300,
+        "by_k": {
+          "3": {
+            "recall": 0.3259,
+            "precision": 0.5011,
+            "f1": 0.3895,
+            "mrr": 0.8028,
+            "ndcg": 0.5042,
+            "hit_rate": 0.88,
+            "full_set": 0.0033,
+            "matched": 1.5033
+          },
+          "5": {
+            "recall": 0.4156,
+            "precision": 0.3893,
+            "f1": 0.3959,
+            "mrr": 0.8123,
+            "ndcg": 0.4826,
+            "hit_rate": 0.9233,
+            "full_set": 0.0267,
+            "matched": 1.9467
+          },
+          "10": {
+            "recall": 0.5065,
+            "precision": 0.2403,
+            "f1": 0.3212,
+            "mrr": 0.8135,
+            "ndcg": 0.5167,
+            "hit_rate": 0.9333,
+            "full_set": 0.1,
+            "matched": 2.4033
+          }
+        }
+      }
+    },
+    "03_graph_rag": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\notebooks\\03_graph_rag.ipynb",
+      "eval_482": {
+        "avg_latency_ms": 981.9,
+        "num_cases": 482,
+        "by_k": {
+          "3": {
+            "recall": 0.3575,
+            "precision": 0.4329,
+            "f1": 0.3751,
+            "mrr": 0.704,
+            "ndcg": 0.4637,
+            "hit_rate": 0.7884,
+            "full_set": 0.0664,
+            "matched": 1.2988
+          },
+          "5": {
+            "recall": 0.4457,
+            "precision": 0.3274,
+            "f1": 0.3616,
+            "mrr": 0.7167,
+            "ndcg": 0.4673,
+            "hit_rate": 0.8423,
+            "full_set": 0.1266,
+            "matched": 1.6369
+          },
+          "10": {
+            "recall": 0.5639,
+            "precision": 0.2129,
+            "f1": 0.2987,
+            "mrr": 0.7219,
+            "ndcg": 0.5138,
+            "hit_rate": 0.8797,
+            "full_set": 0.2552,
+            "matched": 2.1286
+          }
+        }
+      },
+      "eval_300_balanced": null,
+      "eval_400_de": {
+        "avg_latency_ms": 1018.9,
+        "num_cases": 400,
+        "by_k": {
+          "3": {
+            "recall": 0.8158,
+            "precision": 0.3808,
+            "f1": 0.5036,
+            "mrr": 0.8346,
+            "ndcg": 0.7803,
+            "hit_rate": 0.905,
+            "full_set": 0.72,
+            "matched": 1.1425
+          },
+          "5": {
+            "recall": 0.8558,
+            "precision": 0.2425,
+            "f1": 0.3687,
+            "mrr": 0.8392,
+            "ndcg": 0.7992,
+            "hit_rate": 0.925,
+            "full_set": 0.78,
+            "matched": 1.2125
+          },
+          "10": {
+            "recall": 0.8954,
+            "precision": 0.1285,
+            "f1": 0.2212,
+            "mrr": 0.8409,
+            "ndcg": 0.8146,
+            "hit_rate": 0.9375,
+            "full_set": 0.85,
+            "matched": 1.285
+          }
+        }
+      },
+      "eval_300_kho": {
+        "avg_latency_ms": 1176.58,
+        "num_cases": 300,
+        "by_k": {
+          "3": {
+            "recall": 0.3144,
+            "precision": 0.4878,
+            "f1": 0.377,
+            "mrr": 0.7494,
+            "ndcg": 0.4819,
+            "hit_rate": 0.84,
+            "full_set": 0.0033,
+            "matched": 1.4633
+          },
+          "5": {
+            "recall": 0.3988,
+            "precision": 0.3747,
+            "f1": 0.3802,
+            "mrr": 0.7604,
+            "ndcg": 0.4584,
+            "hit_rate": 0.8867,
+            "full_set": 0.0333,
+            "matched": 1.8733
+          },
+          "10": {
+            "recall": 0.5244,
+            "precision": 0.2497,
+            "f1": 0.3332,
+            "mrr": 0.7671,
+            "ndcg": 0.5059,
+            "hit_rate": 0.9333,
+            "full_set": 0.14,
+            "matched": 2.4967
+          }
+        }
+      },
+      "config": {
+        "seed_k": 5,
+        "ppr_alpha": 0.85,
+        "ppr_top_n": 8,
+        "ref_weight": 1.0,
+        "next_weight": 0.4,
+        "concept_min_weight": 0.2,
+        "concept_max_weight": 1.0,
+        "ppr_boost_weight": 0.15,
+        "promote_article_min_clauses": 2
+      }
+    },
+    "05_kg2rag": {
+      "source": "C:\\Users\\mrore\\MY_LEGAL_AI\\ollama_data\\notebooks\\05_kg2rag.ipynb",
+      "retriever_init": {
+        "seed_k": 12,
+        "use_tpt": false
+      },
+      "margin_pruning_grid_search_80_cases": {
+        "source_cell": 13,
+        "fixed_params": {
+          "lambda_ce": 0.75,
+          "max_repr_docs": 6
+        },
+        "selected_cfg_for_400_de": {
+          "margin_ratio": 0.55,
+          "min_score": 0.1,
+          "lambda_ce": 0.75,
+          "max_repr_docs": 6
+        },
+        "used_cfg_for_300_kho_fallback": {
+          "margin_ratio": 0.65,
+          "min_score": 0.15,
+          "lambda_ce": 0.75,
+          "max_repr_docs": 6
+        },
+        "results": [
+          {
+            "margin_ratio": 0.55,
+            "min_score": 0.1,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8431
+          },
+          {
+            "margin_ratio": 0.55,
+            "min_score": 0.15,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8431
+          },
+          {
+            "margin_ratio": 0.55,
+            "min_score": 0.2,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8431
+          },
+          {
+            "margin_ratio": 0.65,
+            "min_score": 0.1,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8431
+          },
+          {
+            "margin_ratio": 0.65,
+            "min_score": 0.15,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8431
+          },
+          {
+            "margin_ratio": 0.65,
+            "min_score": 0.2,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8431
+          },
+          {
+            "margin_ratio": 0.75,
+            "min_score": 0.1,
+            "recall_at_5": 0.8625,
+            "ndcg_at_5": 0.8382
+          },
+          {
+            "margin_ratio": 0.75,
+            "min_score": 0.15,
+            "recall_at_5": 0.8625,
+            "ndcg_at_5": 0.8382
+          },
+          {
+            "margin_ratio": 0.75,
+            "min_score": 0.2,
+            "recall_at_5": 0.8688,
+            "ndcg_at_5": 0.8412
+          }
+        ]
+      },
+      "eval_400_de": {
+        "baseline_orig": {
+          "strategy": "Baseline (orig_break)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.7675,
+              "full_set": 0.5575,
+              "recall": 0.6625,
+              "precision": 0.3058,
+              "f1": 0.406,
+              "mrr": 0.7292,
+              "ndcg": 0.6528,
+              "avg_clusters": 2.25,
+              "avg_ms": 842.2
+            },
+            "5": {
+              "hit_rate": 0.8075,
+              "full_set": 0.62,
+              "recall": 0.7146,
+              "precision": 0.2025,
+              "f1": 0.3079,
+              "mrr": 0.7192,
+              "ndcg": 0.6692,
+              "avg_clusters": 2.91,
+              "avg_ms": 835.1
+            },
+            "10": {
+              "hit_rate": 0.86,
+              "full_set": 0.7275,
+              "recall": 0.7967,
+              "precision": 0.1163,
+              "f1": 0.1996,
+              "mrr": 0.6639,
+              "ndcg": 0.6577,
+              "avg_clusters": 4.7,
+              "avg_ms": 784.9
+            }
+          }
+        },
+        "control_flat": {
+          "strategy": "Control (Hybrid+1hop+Flat)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.9075,
+              "full_set": 0.7325,
+              "recall": 0.8238,
+              "precision": 0.3867,
+              "f1": 0.5105,
+              "mrr": 0.8633,
+              "ndcg": 0.8048,
+              "avg_clusters": 0.0,
+              "avg_ms": 653.2
+            },
+            "5": {
+              "hit_rate": 0.925,
+              "full_set": 0.79,
+              "recall": 0.8613,
+              "precision": 0.245,
+              "f1": 0.3721,
+              "mrr": 0.8673,
+              "ndcg": 0.8227,
+              "avg_clusters": 0.0,
+              "avg_ms": 646.9
+            },
+            "10": {
+              "hit_rate": 0.945,
+              "full_set": 0.86,
+              "recall": 0.9046,
+              "precision": 0.1305,
+              "f1": 0.2244,
+              "mrr": 0.8701,
+              "ndcg": 0.8397,
+              "avg_clusters": 0.0,
+              "avg_ms": 648.1
+            }
+          }
+        },
+        "pa1_louvain_margin": {
+          "strategy": "PA1 (Hybrid+Louvain+Margin)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.8975,
+              "full_set": 0.7075,
+              "recall": 0.8054,
+              "precision": 0.3758,
+              "f1": 0.4972,
+              "mrr": 0.8487,
+              "ndcg": 0.787,
+              "avg_clusters": 13.73,
+              "avg_ms": 1109.5
+            },
+            "5": {
+              "hit_rate": 0.9075,
+              "full_set": 0.7825,
+              "recall": 0.8483,
+              "precision": 0.242,
+              "f1": 0.3672,
+              "mrr": 0.8514,
+              "ndcg": 0.809,
+              "avg_clusters": 13.6,
+              "avg_ms": 1102.0
+            },
+            "10": {
+              "hit_rate": 0.9325,
+              "full_set": 0.8325,
+              "recall": 0.8846,
+              "precision": 0.1273,
+              "f1": 0.2189,
+              "mrr": 0.8566,
+              "ndcg": 0.8236,
+              "avg_clusters": 20.48,
+              "avg_ms": 1213.9
+            }
+          }
+        },
+        "pa2_tagrel_margin": {
+          "strategy": "PA2 (Hybrid+TagRel+Margin)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.8925,
+              "full_set": 0.7025,
+              "recall": 0.8021,
+              "precision": 0.3758,
+              "f1": 0.4963,
+              "mrr": 0.8517,
+              "ndcg": 0.7876,
+              "avg_clusters": 9.32,
+              "avg_ms": 1009.2
+            },
+            "5": {
+              "hit_rate": 0.91,
+              "full_set": 0.7575,
+              "recall": 0.8375,
+              "precision": 0.238,
+              "f1": 0.3615,
+              "mrr": 0.8557,
+              "ndcg": 0.8048,
+              "avg_clusters": 9.32,
+              "avg_ms": 1006.3
+            },
+            "10": {
+              "hit_rate": 0.935,
+              "full_set": 0.84,
+              "recall": 0.8896,
+              "precision": 0.1283,
+              "f1": 0.2206,
+              "mrr": 0.8593,
+              "ndcg": 0.8267,
+              "avg_clusters": 16.93,
+              "avg_ms": 1127.3
+            }
+          }
+        }
+      },
+      "eval_300_kho": {
+        "baseline_orig": {
+          "strategy": "Baseline (orig_break)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.7133,
+              "full_set": 0.0,
+              "recall": 0.2271,
+              "precision": 0.3522,
+              "f1": 0.2726,
+              "mrr": 0.6544,
+              "ndcg": 0.3693,
+              "avg_clusters": 2.88,
+              "avg_ms": 861.5
+            },
+            "5": {
+              "hit_rate": 0.7833,
+              "full_set": 0.03,
+              "recall": 0.318,
+              "precision": 0.2953,
+              "f1": 0.3019,
+              "mrr": 0.6689,
+              "ndcg": 0.3752,
+              "avg_clusters": 3.63,
+              "avg_ms": 860.8
+            },
+            "10": {
+              "hit_rate": 0.87,
+              "full_set": 0.0733,
+              "recall": 0.4411,
+              "precision": 0.2077,
+              "f1": 0.2781,
+              "mrr": 0.6698,
+              "ndcg": 0.4282,
+              "avg_clusters": 5.52,
+              "avg_ms": 809.1
+            }
+          }
+        },
+        "control_flat": {
+          "strategy": "Control (Hybrid+1hop+Flat)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.8833,
+              "full_set": 0.0067,
+              "recall": 0.3312,
+              "precision": 0.5044,
+              "f1": 0.3946,
+              "mrr": 0.7883,
+              "ndcg": 0.5017,
+              "avg_clusters": 0.0,
+              "avg_ms": 686.5
+            },
+            "5": {
+              "hit_rate": 0.9133,
+              "full_set": 0.0367,
+              "recall": 0.4187,
+              "precision": 0.3893,
+              "f1": 0.3977,
+              "mrr": 0.795,
+              "ndcg": 0.4799,
+              "avg_clusters": 0.0,
+              "avg_ms": 685.1
+            },
+            "10": {
+              "hit_rate": 0.95,
+              "full_set": 0.1267,
+              "recall": 0.5323,
+              "precision": 0.2527,
+              "f1": 0.3374,
+              "mrr": 0.8001,
+              "ndcg": 0.528,
+              "avg_clusters": 0.0,
+              "avg_ms": 678.9
+            }
+          }
+        },
+        "pa1_louvain_margin": {
+          "strategy": "PA1 (Hybrid+Louvain+Margin)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.8767,
+              "full_set": 0.0067,
+              "recall": 0.3228,
+              "precision": 0.4956,
+              "f1": 0.3855,
+              "mrr": 0.7883,
+              "ndcg": 0.4944,
+              "avg_clusters": 14.05,
+              "avg_ms": 1203.8
+            },
+            "5": {
+              "hit_rate": 0.9133,
+              "full_set": 0.0333,
+              "recall": 0.4064,
+              "precision": 0.3793,
+              "f1": 0.3866,
+              "mrr": 0.7965,
+              "ndcg": 0.4681,
+              "avg_clusters": 13.9,
+              "avg_ms": 1288.9
+            },
+            "10": {
+              "hit_rate": 0.94,
+              "full_set": 0.1067,
+              "recall": 0.5075,
+              "precision": 0.241,
+              "f1": 0.3219,
+              "mrr": 0.7989,
+              "ndcg": 0.5105,
+              "avg_clusters": 20.28,
+              "avg_ms": 1387.5
+            }
+          }
+        },
+        "pa2_tagrel_margin": {
+          "strategy": "PA2 (Hybrid+TagRel+Margin)",
+          "by_k": {
+            "3": {
+              "hit_rate": 0.88,
+              "full_set": 0.0067,
+              "recall": 0.3198,
+              "precision": 0.49,
+              "f1": 0.3817,
+              "mrr": 0.7878,
+              "ndcg": 0.4886,
+              "avg_clusters": 10.04,
+              "avg_ms": 1040.1
+            },
+            "5": {
+              "hit_rate": 0.92,
+              "full_set": 0.0333,
+              "recall": 0.4057,
+              "precision": 0.3767,
+              "f1": 0.3848,
+              "mrr": 0.7973,
+              "ndcg": 0.4662,
+              "avg_clusters": 10.04,
+              "avg_ms": 1087.6
+            },
+            "10": {
+              "hit_rate": 0.9433,
+              "full_set": 0.1133,
+              "recall": 0.507,
+              "precision": 0.2413,
+              "f1": 0.3219,
+              "mrr": 0.8001,
+              "ndcg": 0.509,
+              "avg_clusters": 16.93,
+              "avg_ms": 1267.8
+            }
+          }
+        }
+      }
+    }
+  },
+  "comparison_7_methods": {
+    "eval_400_de": [
+      {
+        "method": "Naive Dense",
+        "avg_latency_ms_overall": 122.46,
+        "by_k": {
+          "3": {
+            "recall": 0.7663,
+            "precision": 0.3558,
+            "f1": 0.4715,
+            "mrr": 0.7979,
+            "ndcg": 0.737,
+            "hit_rate": 0.8725,
+            "full_set": 0.6575,
+            "matched": 1.0675,
+            "avg_ms": 122.46
+          },
+          "5": {
+            "recall": 0.8429,
+            "precision": 0.241,
+            "f1": 0.3656,
+            "mrr": 0.807,
+            "ndcg": 0.775,
+            "hit_rate": 0.9125,
+            "full_set": 0.77,
+            "matched": 1.205,
+            "avg_ms": 122.46
+          },
+          "10": {
+            "recall": 0.8817,
+            "precision": 0.126,
+            "f1": 0.2169,
+            "mrr": 0.811,
+            "ndcg": 0.7892,
+            "hit_rate": 0.94,
+            "full_set": 0.815,
+            "matched": 1.26,
+            "avg_ms": 122.46
+          }
+        }
+      },
+      {
+        "method": "Hybrid RAG",
+        "avg_latency_ms_overall": 405.55,
+        "by_k": {
+          "3": {
+            "recall": 0.82,
+            "precision": 0.3842,
+            "f1": 0.5075,
+            "mrr": 0.8608,
+            "ndcg": 0.8015,
+            "hit_rate": 0.9075,
+            "full_set": 0.725,
+            "matched": 1.1525,
+            "avg_ms": 405.55
+          },
+          "5": {
+            "recall": 0.86,
+            "precision": 0.245,
+            "f1": 0.3719,
+            "mrr": 0.8652,
+            "ndcg": 0.8206,
+            "hit_rate": 0.9275,
+            "full_set": 0.785,
+            "matched": 1.225,
+            "avg_ms": 405.55
+          },
+          "10": {
+            "recall": 0.8983,
+            "precision": 0.1295,
+            "f1": 0.2227,
+            "mrr": 0.8672,
+            "ndcg": 0.8358,
+            "hit_rate": 0.9425,
+            "full_set": 0.85,
+            "matched": 1.295,
+            "avg_ms": 405.55
+          }
+        }
+      },
+      {
+        "method": "Weighted PPR GraphRAG",
+        "avg_latency_ms_overall": 1018.9,
+        "by_k": {
+          "3": {
+            "recall": 0.8158,
+            "precision": 0.3808,
+            "f1": 0.5036,
+            "mrr": 0.8346,
+            "ndcg": 0.7803,
+            "hit_rate": 0.905,
+            "full_set": 0.72,
+            "matched": 1.1425,
+            "avg_ms": 1018.9
+          },
+          "5": {
+            "recall": 0.8558,
+            "precision": 0.2425,
+            "f1": 0.3687,
+            "mrr": 0.8392,
+            "ndcg": 0.7992,
+            "hit_rate": 0.925,
+            "full_set": 0.78,
+            "matched": 1.2125,
+            "avg_ms": 1018.9
+          },
+          "10": {
+            "recall": 0.8954,
+            "precision": 0.1285,
+            "f1": 0.2212,
+            "mrr": 0.8409,
+            "ndcg": 0.8146,
+            "hit_rate": 0.9375,
+            "full_set": 0.85,
+            "matched": 1.285,
+            "avg_ms": 1018.9
+          }
+        }
+      },
+      {
+        "method": "KG2 Baseline",
+        "notebook_strategy_name": "Baseline (orig_break)",
+        "avg_latency_ms_at_k5": 835.1,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.7675,
+            "full_set": 0.5575,
+            "recall": 0.6625,
+            "precision": 0.3058,
+            "f1": 0.406,
+            "mrr": 0.7292,
+            "ndcg": 0.6528,
+            "avg_clusters": 2.25,
+            "avg_ms": 842.2
+          },
+          "5": {
+            "hit_rate": 0.8075,
+            "full_set": 0.62,
+            "recall": 0.7146,
+            "precision": 0.2025,
+            "f1": 0.3079,
+            "mrr": 0.7192,
+            "ndcg": 0.6692,
+            "avg_clusters": 2.91,
+            "avg_ms": 835.1
+          },
+          "10": {
+            "hit_rate": 0.86,
+            "full_set": 0.7275,
+            "recall": 0.7967,
+            "precision": 0.1163,
+            "f1": 0.1996,
+            "mrr": 0.6639,
+            "ndcg": 0.6577,
+            "avg_clusters": 4.7,
+            "avg_ms": 784.9
+          }
+        }
+      },
+      {
+        "method": "KG2 Control",
+        "notebook_strategy_name": "Control (Hybrid+1hop+Flat)",
+        "avg_latency_ms_at_k5": 646.9,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.9075,
+            "full_set": 0.7325,
+            "recall": 0.8238,
+            "precision": 0.3867,
+            "f1": 0.5105,
+            "mrr": 0.8633,
+            "ndcg": 0.8048,
+            "avg_clusters": 0.0,
+            "avg_ms": 653.2
+          },
+          "5": {
+            "hit_rate": 0.925,
+            "full_set": 0.79,
+            "recall": 0.8613,
+            "precision": 0.245,
+            "f1": 0.3721,
+            "mrr": 0.8673,
+            "ndcg": 0.8227,
+            "avg_clusters": 0.0,
+            "avg_ms": 646.9
+          },
+          "10": {
+            "hit_rate": 0.945,
+            "full_set": 0.86,
+            "recall": 0.9046,
+            "precision": 0.1305,
+            "f1": 0.2244,
+            "mrr": 0.8701,
+            "ndcg": 0.8397,
+            "avg_clusters": 0.0,
+            "avg_ms": 648.1
+          }
+        }
+      },
+      {
+        "method": "KG2 PA1",
+        "notebook_strategy_name": "PA1 (Hybrid+Louvain+Margin)",
+        "avg_latency_ms_at_k5": 1102.0,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.8975,
+            "full_set": 0.7075,
+            "recall": 0.8054,
+            "precision": 0.3758,
+            "f1": 0.4972,
+            "mrr": 0.8487,
+            "ndcg": 0.787,
+            "avg_clusters": 13.73,
+            "avg_ms": 1109.5
+          },
+          "5": {
+            "hit_rate": 0.9075,
+            "full_set": 0.7825,
+            "recall": 0.8483,
+            "precision": 0.242,
+            "f1": 0.3672,
+            "mrr": 0.8514,
+            "ndcg": 0.809,
+            "avg_clusters": 13.6,
+            "avg_ms": 1102.0
+          },
+          "10": {
+            "hit_rate": 0.9325,
+            "full_set": 0.8325,
+            "recall": 0.8846,
+            "precision": 0.1273,
+            "f1": 0.2189,
+            "mrr": 0.8566,
+            "ndcg": 0.8236,
+            "avg_clusters": 20.48,
+            "avg_ms": 1213.9
+          }
+        }
+      },
+      {
+        "method": "KG2 PA2",
+        "notebook_strategy_name": "PA2 (Hybrid+TagRel+Margin)",
+        "avg_latency_ms_at_k5": 1006.3,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.8925,
+            "full_set": 0.7025,
+            "recall": 0.8021,
+            "precision": 0.3758,
+            "f1": 0.4963,
+            "mrr": 0.8517,
+            "ndcg": 0.7876,
+            "avg_clusters": 9.32,
+            "avg_ms": 1009.2
+          },
+          "5": {
+            "hit_rate": 0.91,
+            "full_set": 0.7575,
+            "recall": 0.8375,
+            "precision": 0.238,
+            "f1": 0.3615,
+            "mrr": 0.8557,
+            "ndcg": 0.8048,
+            "avg_clusters": 9.32,
+            "avg_ms": 1006.3
+          },
+          "10": {
+            "hit_rate": 0.935,
+            "full_set": 0.84,
+            "recall": 0.8896,
+            "precision": 0.1283,
+            "f1": 0.2206,
+            "mrr": 0.8593,
+            "ndcg": 0.8267,
+            "avg_clusters": 16.93,
+            "avg_ms": 1127.3
+          }
+        }
+      }
+    ],
+    "eval_300_kho": [
+      {
+        "method": "Naive Dense",
+        "avg_latency_ms_overall": 139.24,
+        "by_k": {
+          "3": {
+            "recall": 0.2902,
+            "precision": 0.45,
+            "f1": 0.3478,
+            "mrr": 0.7194,
+            "ndcg": 0.4498,
+            "hit_rate": 0.8,
+            "full_set": 0.0067,
+            "matched": 1.35,
+            "avg_ms": 139.24
+          },
+          "5": {
+            "recall": 0.3739,
+            "precision": 0.352,
+            "f1": 0.3568,
+            "mrr": 0.7313,
+            "ndcg": 0.4328,
+            "hit_rate": 0.85,
+            "full_set": 0.0267,
+            "matched": 1.76,
+            "avg_ms": 139.24
+          },
+          "10": {
+            "recall": 0.4513,
+            "precision": 0.2157,
+            "f1": 0.2873,
+            "mrr": 0.7364,
+            "ndcg": 0.4618,
+            "hit_rate": 0.8833,
+            "full_set": 0.0667,
+            "matched": 2.1567,
+            "avg_ms": 139.24
+          }
+        }
+      },
+      {
+        "method": "Hybrid RAG",
+        "avg_latency_ms_overall": 462.4,
+        "by_k": {
+          "3": {
+            "recall": 0.3259,
+            "precision": 0.5011,
+            "f1": 0.3895,
+            "mrr": 0.8028,
+            "ndcg": 0.5042,
+            "hit_rate": 0.88,
+            "full_set": 0.0033,
+            "matched": 1.5033,
+            "avg_ms": 462.4
+          },
+          "5": {
+            "recall": 0.4156,
+            "precision": 0.3893,
+            "f1": 0.3959,
+            "mrr": 0.8123,
+            "ndcg": 0.4826,
+            "hit_rate": 0.9233,
+            "full_set": 0.0267,
+            "matched": 1.9467,
+            "avg_ms": 462.4
+          },
+          "10": {
+            "recall": 0.5065,
+            "precision": 0.2403,
+            "f1": 0.3212,
+            "mrr": 0.8135,
+            "ndcg": 0.5167,
+            "hit_rate": 0.9333,
+            "full_set": 0.1,
+            "matched": 2.4033,
+            "avg_ms": 462.4
+          }
+        }
+      },
+      {
+        "method": "Weighted PPR GraphRAG",
+        "avg_latency_ms_overall": 1176.58,
+        "by_k": {
+          "3": {
+            "recall": 0.3144,
+            "precision": 0.4878,
+            "f1": 0.377,
+            "mrr": 0.7494,
+            "ndcg": 0.4819,
+            "hit_rate": 0.84,
+            "full_set": 0.0033,
+            "matched": 1.4633,
+            "avg_ms": 1176.58
+          },
+          "5": {
+            "recall": 0.3988,
+            "precision": 0.3747,
+            "f1": 0.3802,
+            "mrr": 0.7604,
+            "ndcg": 0.4584,
+            "hit_rate": 0.8867,
+            "full_set": 0.0333,
+            "matched": 1.8733,
+            "avg_ms": 1176.58
+          },
+          "10": {
+            "recall": 0.5244,
+            "precision": 0.2497,
+            "f1": 0.3332,
+            "mrr": 0.7671,
+            "ndcg": 0.5059,
+            "hit_rate": 0.9333,
+            "full_set": 0.14,
+            "matched": 2.4967,
+            "avg_ms": 1176.58
+          }
+        }
+      },
+      {
+        "method": "KG2 Baseline",
+        "notebook_strategy_name": "Baseline (orig_break)",
+        "avg_latency_ms_at_k5": 860.8,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.7133,
+            "full_set": 0.0,
+            "recall": 0.2271,
+            "precision": 0.3522,
+            "f1": 0.2726,
+            "mrr": 0.6544,
+            "ndcg": 0.3693,
+            "avg_clusters": 2.88,
+            "avg_ms": 861.5
+          },
+          "5": {
+            "hit_rate": 0.7833,
+            "full_set": 0.03,
+            "recall": 0.318,
+            "precision": 0.2953,
+            "f1": 0.3019,
+            "mrr": 0.6689,
+            "ndcg": 0.3752,
+            "avg_clusters": 3.63,
+            "avg_ms": 860.8
+          },
+          "10": {
+            "hit_rate": 0.87,
+            "full_set": 0.0733,
+            "recall": 0.4411,
+            "precision": 0.2077,
+            "f1": 0.2781,
+            "mrr": 0.6698,
+            "ndcg": 0.4282,
+            "avg_clusters": 5.52,
+            "avg_ms": 809.1
+          }
+        }
+      },
+      {
+        "method": "KG2 Control",
+        "notebook_strategy_name": "Control (Hybrid+1hop+Flat)",
+        "avg_latency_ms_at_k5": 685.1,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.8833,
+            "full_set": 0.0067,
+            "recall": 0.3312,
+            "precision": 0.5044,
+            "f1": 0.3946,
+            "mrr": 0.7883,
+            "ndcg": 0.5017,
+            "avg_clusters": 0.0,
+            "avg_ms": 686.5
+          },
+          "5": {
+            "hit_rate": 0.9133,
+            "full_set": 0.0367,
+            "recall": 0.4187,
+            "precision": 0.3893,
+            "f1": 0.3977,
+            "mrr": 0.795,
+            "ndcg": 0.4799,
+            "avg_clusters": 0.0,
+            "avg_ms": 685.1
+          },
+          "10": {
+            "hit_rate": 0.95,
+            "full_set": 0.1267,
+            "recall": 0.5323,
+            "precision": 0.2527,
+            "f1": 0.3374,
+            "mrr": 0.8001,
+            "ndcg": 0.528,
+            "avg_clusters": 0.0,
+            "avg_ms": 678.9
+          }
+        }
+      },
+      {
+        "method": "KG2 PA1",
+        "notebook_strategy_name": "PA1 (Hybrid+Louvain+Margin)",
+        "avg_latency_ms_at_k5": 1288.9,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.8767,
+            "full_set": 0.0067,
+            "recall": 0.3228,
+            "precision": 0.4956,
+            "f1": 0.3855,
+            "mrr": 0.7883,
+            "ndcg": 0.4944,
+            "avg_clusters": 14.05,
+            "avg_ms": 1203.8
+          },
+          "5": {
+            "hit_rate": 0.9133,
+            "full_set": 0.0333,
+            "recall": 0.4064,
+            "precision": 0.3793,
+            "f1": 0.3866,
+            "mrr": 0.7965,
+            "ndcg": 0.4681,
+            "avg_clusters": 13.9,
+            "avg_ms": 1288.9
+          },
+          "10": {
+            "hit_rate": 0.94,
+            "full_set": 0.1067,
+            "recall": 0.5075,
+            "precision": 0.241,
+            "f1": 0.3219,
+            "mrr": 0.7989,
+            "ndcg": 0.5105,
+            "avg_clusters": 20.28,
+            "avg_ms": 1387.5
+          }
+        }
+      },
+      {
+        "method": "KG2 PA2",
+        "notebook_strategy_name": "PA2 (Hybrid+TagRel+Margin)",
+        "avg_latency_ms_at_k5": 1087.6,
+        "by_k": {
+          "3": {
+            "hit_rate": 0.88,
+            "full_set": 0.0067,
+            "recall": 0.3198,
+            "precision": 0.49,
+            "f1": 0.3817,
+            "mrr": 0.7878,
+            "ndcg": 0.4886,
+            "avg_clusters": 10.04,
+            "avg_ms": 1040.1
+          },
+          "5": {
+            "hit_rate": 0.92,
+            "full_set": 0.0333,
+            "recall": 0.4057,
+            "precision": 0.3767,
+            "f1": 0.3848,
+            "mrr": 0.7973,
+            "ndcg": 0.4662,
+            "avg_clusters": 10.04,
+            "avg_ms": 1087.6
+          },
+          "10": {
+            "hit_rate": 0.9433,
+            "full_set": 0.1133,
+            "recall": 0.507,
+            "precision": 0.2413,
+            "f1": 0.3219,
+            "mrr": 0.8001,
+            "ndcg": 0.509,
+            "avg_clusters": 16.93,
+            "avg_ms": 1267.8
+          }
+        }
+      }
+    ]
+  }
+}

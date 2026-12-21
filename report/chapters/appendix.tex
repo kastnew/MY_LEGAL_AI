@@ -1,0 +1,228 @@
+\section{Tổ chức Chương trình và Cấu trúc Mã nguồn}
+\label{app:codebase}
+
+Toàn bộ mã nguồn thực thi, chỉ mục cục bộ và kịch bản đánh giá của \texttt{MY\_LEGAL\_AI} được tổ chức module hóa trong \texttt{ollama\_data/}, tách biệt tầng tiền xử lý, lưu trữ, các bộ truy xuất (\texttt{BaseRetriever}), định dạng -- sinh lập luận IRAC và đánh giá tự động:
+
+\begin{lstlisting}[style=codebox, basicstyle=\ttfamily\scriptsize, aboveskip=2pt, belowskip=2pt]
+ollama_data/
+|-- src/
+|   |-- config.py              # Cau hinh he thong va duong dan (.env)
+|   |-- pipeline.py            # LegalRAGPipeline: retrieve->format->IRAC
+|   |-- core/                  # schema.py, embeddings.py, reranker.py
+|   |-- ingestion/             # loader.py, chunker.py, preprocessor.py
+|   |-- stores/                # vector_store, bm25_store, graph_store.py
+|   |-- retrievers/            # base..kg2rag_retriever.py (6 files)
+|   |-- generation/            # formatter.py, prompts.py, llm_client.py
+|   |-- evaluation/            # metrics.py, runner.py
+|   `-- utils/exporter.py      # Xuat ket qua & lap luan ra tep .txt
+|-- external/KG2RAG/code/util/ # kg_post_processor.py & kg_strategies/
+|-- scripts/                   # build_indexes.py, ask.py (CLI)
+|-- notebooks/                 # 01_rag_normal.ipynb .. 05_kg2rag.ipynb
+`-- data/                  # processed/articles_merged.json, vector_db/
+                           # graph/legal_kg.pkl, legal_kg_triplets.json
+                           # bm25/bm25_index.pkl
+                           # tinh_huong_400_de.json, tinh_huong_300_kho.json
+\end{lstlisting}
+
+\begin{table}[H]
+\centering
+\caption{Tổ chức các phân hệ mã nguồn và chức năng chính trong \texttt{ollama\_data/}}
+\label{tab:app_codebase}
+{\footnotesize\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.01}
+\begin{tabularx}{\textwidth}{@{}L{3.2cm} L{4.6cm} Y@{}}
+\toprule
+\textbf{Thư mục / Tệp} & \textbf{Thành phần / Tệp chính} & \textbf{Chức năng cốt lõi trong hệ thống} \\
+\midrule
+\texttt{src/} (Điều phối) & \texttt{pipeline.py}, \texttt{config.py} & Điều phối \texttt{LegalRAGPipeline} và quản lý siêu tham số cục bộ \\
+\texttt{src/core/} & \texttt{schema.py}, \texttt{embeddings.py}, \texttt{reranker.py} & Cấu trúc dữ liệu chuẩn và Singleton FP16 cho BGE-M3 / Reranker \\
+\texttt{src/ingestion/} & \texttt{loader.py}, \texttt{chunker.py}, \texttt{preprocessor.py} & Hợp nhất 909 điều luật, tách đoạn (\textit{Fixed}/\textit{Article}), tách từ \\
+\texttt{src/stores/} & \texttt{vector\_store.py}, \texttt{bm25\_store.py}, \texttt{graph\_store.py} & Quản lý chỉ mục ChromaDB, BM25Okapi và Đồ thị NetworkX \\
+\texttt{src/retrievers/} & \texttt{dense.py}, \texttt{sparse.py}, \texttt{hybrid.py}, \texttt{graph.py}, \texttt{kg2rag\_retriever.py} & Triển khai 4 thế hệ truy xuất kế thừa \texttt{BaseRetriever} \\
+\texttt{src/generation/} & \texttt{formatter.py}, \texttt{prompts.py}, \texttt{llm\_client.py} & Đóng gói ngữ cảnh phân cấp và sinh IRAC qua \texttt{llama3.1:8b} \\
+\texttt{src/evaluation/} & \texttt{metrics.py}, \texttt{runner.py} & Tính các độ đo (Full, Recall, Prec, F1, NDCG) và xuất báo cáo \\
+\texttt{external/KG2RAG/} & \texttt{kg\_post\_processor.py}, \texttt{kg\_strategies/} (\texttt{graph\_builder}, \texttt{grouping}, \texttt{selector}) & Khung KG2RAG cùng 3 chiến lược tối ưu hóa đồ thị, gom cụm và chọn lọc \\
+\texttt{scripts/}, \texttt{notebooks/} & \texttt{build\_indexes.py}, \texttt{ask.py}, \texttt{01..05.ipynb} & Dựng chỉ mục ngoại tuyến, CLI hỏi -- đáp và thực nghiệm 7 phương pháp \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\section{Đặc tả JSON Schema Dữ liệu Pháp luật và Tình huống}
+\label{app:schema}
+
+Mục này trình bày đặc tả cấu trúc JSON chuẩn hóa của phân hệ \texttt{ML} (đã vượt qua kiểm định KCS trong \texttt{validate\_dataset.py}), bao gồm Schema 24 trường cho kho văn bản quy phạm pháp luật gốc và Schema dữ liệu tình huống thực tế.
+
+\subsection{Đặc tả Schema 24 trường của Văn bản Quy phạm Pháp luật}
+
+Mỗi điều luật trong \texttt{bo\_\allowbreak luat\_\allowbreak dan\_\allowbreak su\_\allowbreak 2015.json} và \texttt{bo\_\allowbreak luat\_\allowbreak lao\_\allowbreak dong\_\allowbreak 2019.json} được lưu trữ thống nhất với 24 trường dữ liệu nhằm phục vụ đồng thời cả tìm kiếm Vector, lọc siêu dữ liệu hiệu lực và dựng Đồ thị Tri thức (Bảng~\ref{tab:app_law_schema}).
+
+\begin{table}[htbp]
+\centering
+\caption{Đặc tả chi tiết 24 trường dữ liệu của một bản ghi Điều luật chuẩn hóa}
+\label{tab:app_law_schema}
+{\footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.10}
+\begin{tabularx}{\textwidth}{@{}C{0.65cm} L{2.7cm} L{2.15cm} L{4.05cm} Y@{}}
+\toprule
+\textbf{STT} & \textbf{Tên trường} & \textbf{Kiểu dữ liệu} & \textbf{Ví dụ giá trị} & \textbf{Ý nghĩa sử dụng trong hệ thống} \\
+\midrule
+1 & \texttt{id} & \texttt{string} & \texttt{91-2015-QH13-dieu-468} & Mã định danh duy nhất toàn hệ thống \\
+2 & \texttt{law\_id} & \texttt{string} & \texttt{91/2015/QH13} & Số hiệu văn bản quy phạm pháp luật \\
+3 & \texttt{law\_name} & \texttt{string} & Bộ luật Dân sự 2015 & Tên đầy đủ của bộ luật \\
+4 & \texttt{law\_type} & \texttt{string} & Bộ luật & Phân loại văn bản (Bộ luật / Luật) \\
+5 & \texttt{article\_number} & \texttt{string} & \texttt{468} & Số hiệu điều luật phục vụ đối chiếu \\
+6 & \texttt{article\_title} & \texttt{string} & Lãi suất & Tên/tiêu đề điều luật \\
+7 & \texttt{chapter} & \texttt{string} & Chương XVI & Ký hiệu Chương trong cây phân cấp \\
+8 & \texttt{chapter\_title} & \texttt{string} & Một Số Hợp Đồng Thông Dụng & Tiêu đề Chương (kế thừa từ State Machine) \\
+9 & \texttt{section} & \texttt{string | null} & Mục 4 & Ký hiệu Mục (nếu Chương có chia Mục) \\
+10 & \texttt{section\_title} & \texttt{string | null} & Hợp Đồng Vay Tài Sản & Tiêu đề Mục \\
+11 & \texttt{content} & \texttt{string} & 1. Lãi suất vay do các bên... & Nội dung văn bản thuần chuẩn Unicode NFC \\
+12 & \texttt{content\_html} & \texttt{string} & \texttt{<p>1. Lãi suất vay...</p>} & HTML gốc đã khử mã độc phục vụ hiển thị \\
+13 & \texttt{clauses} & \texttt{list[dict]} & \texttt{[\{"clause\_\allowbreak number":"1",...\}]} & Danh sách Khoản/Điểm bóc tách phục vụ Clause GraphRAG \\
+14 & \texttt{effective\_date} & \texttt{string} & \texttt{2017-01-01} & Ngày bắt đầu có hiệu lực thi hành \\
+15 & \texttt{expiry\_date} & \texttt{string | null} & \texttt{null} & Ngày hết hiệu lực (\texttt{null} nếu còn sống) \\
+16 & \texttt{status} & \texttt{string} & \texttt{active} & Trạng thái hiệu lực dùng làm bộ lọc RAG \\
+17 & \texttt{replaces} & \texttt{list[string]} & \texttt{["33/2005/QH11"]} & Danh sách mã hiệu văn bản cũ bị thay thế \\
+18 & \texttt{related\_\allowbreak articles} & \texttt{list[string]} & \texttt{["Điều 357"]} & Các điều luật viện dẫn chéo trích xuất tự động \\
+19 & \texttt{tags} & \texttt{list[string]} & \texttt{["dan\_su", "lai\_suat"]} & Nhãn ngữ nghĩa tạo nút \texttt{Concept} và \texttt{tag\_rel\_graph} \\
+20 & \texttt{keywords} & \texttt{list[string]} & \texttt{["lãi suất", "20\%/năm"]} & Từ khóa đặc trưng miền pháp lý \\
+21 & \texttt{source\_url} & \texttt{string} & \texttt{https://vbpl.vn/...} & Liên kết nguồn chính thống phục vụ truy xuất nguồn gốc \\
+22 & \texttt{crawled\_at} & \texttt{string} & \texttt{2026-10-05T09:13:21Z} & Dấu thời gian thu thập chuẩn ISO-8601 UTC \\
+23 & \texttt{language} & \texttt{string} & \texttt{vi} & Ngôn ngữ văn bản \\
+24 & \texttt{checksum} & \texttt{string} & \texttt{sha256:d8a5f7...39e1} & Mã băm toàn vẹn \texttt{SHA-256} của \texttt{content} \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\begin{monobox}[Ví dụ bản ghi Điều 468 Bộ luật Dân sự 2015 theo Schema 24 trường]
+{\ttfamily\small
+\{\\
+\hspace*{1em}"id": "91-2015-QH13-dieu-468",\\
+\hspace*{1em}"law\_id": "91/2015/QH13", "law\_name": "Bộ luật Dân sự 2015", "law\_type": "Bộ luật",\\
+\hspace*{1em}"article\_number": "468", "article\_title": "Lãi suất",\\
+\hspace*{1em}"chapter": "Chương XVI", "chapter\_title": "Một Số Hợp Đồng Thông Dụng",\\
+\hspace*{1em}"section": "Mục 4", "section\_title": "Hợp Đồng Vay Tài Sản",\\
+\hspace*{1em}"content": "1. Lãi suất vay do các bên thỏa thuận. Trường hợp các bên có thỏa thuận về lãi suất thì lãi suất theo thỏa thuận không được vượt quá 20\%/năm của khoản tiền vay...",\\
+\hspace*{1em}"clauses": [\{"clause\_number": "1", "content": "..."\}, \{"clause\_number": "2", "content": "..."\}],\\
+\hspace*{1em}"effective\_date": "2017-01-01", "expiry\_date": null, "status": "active",\\
+\hspace*{1em}"replaces": ["33/2005/QH11"], "related\_articles": [],\\
+\hspace*{1em}"tags": ["dan\_su", "hop\_dong\_vay", "lai\_suat"],\\
+\hspace*{1em}"keywords": ["lãi suất", "vay tài sản", "20\%/năm", "tranh chấp lãi"],\\
+\hspace*{1em}"source\_url": "https://vbpl.vn/van-ban/chi-tiet/91-2015-qh13",\\
+\hspace*{1em}"crawled\_at": "2026-10-05T09:13:21Z", "language": "vi",\\
+\hspace*{1em}"checksum": "sha256:d8a5f7...39e1"\\
+\}
+}
+\end{monobox}
+
+\subsection{Đặc tả Schema Dữ liệu Tình huống Thực tế}
+
+Đối với tập tình huống thực tế, bộ 300 tình huống cân bằng sử dụng cấu trúc 11 trường chi tiết phục vụ thẩm định chuyên gia, tệp hợp nhất $1.243$ ca sử dụng cấu trúc rút gọn 7 cột (\texttt{id}, \texttt{linh\_vuc}, \texttt{chu\_de}, \texttt{tinh\_huong}, \texttt{giai\_dap}, \texttt{can\_cu\_phap\_ly}, \texttt{nguon\_du\_lieu}), và hai tập benchmark \texttt{tinh\_huong\_400\_de.json}, \texttt{tinh\_huong\_300\_kho.json} bổ sung trường \texttt{gold\_article\_ids} cùng \texttt{relevance\_grades} phục vụ chấm điểm \texttt{NDCG@K}.
+
+\begin{monobox}[Ví dụ bản ghi Tình huống thực tế \texttt{DS-001} trong bộ dữ liệu nguồn]
+{\ttfamily\small
+\{\\
+\hspace*{1em}"id": "DS-001",\\
+\hspace*{1em}"bo\_luat": "Bộ luật Dân sự 2015",\\
+\hspace*{1em}"nhom\_luat": "Dân sự",\\
+\hspace*{1em}"chu\_de\_chi\_tiet": "Thừa kế \& Di chúc",\\
+\hspace*{1em}"tieu\_de": "Tranh chấp hiệu lực giữa bản di chúc năm 2012 và năm 2013",\\
+\hspace*{1em}"tinh\_huong": "Bà nội tôi năm nay 81 tuổi. Năm 2012, bà làm di chúc viết tay để lại căn nhà cho cô Năm. Đến năm 2013, bà lại đổi ý và làm di chúc khác để lại căn nhà trên cho tôi...",\\
+\hspace*{1em}"cau\_hoi": "Hai bản di chúc đó thì bản nào có hiệu lực? Cô tôi có thể đi kiện đòi chia lại nhà được không?",\\
+\hspace*{1em}"giai\_dap": "Theo quy định tại khoản 5 Điều 643 Bộ luật Dân sự 2015, khi một người để lại nhiều bản di chúc đối với một tài sản thì chỉ bản di chúc sau cùng có hiệu lực pháp luật...",\\
+\hspace*{1em}"can\_cu\_phap\_ly": "Khoản 5 Điều 643 Bộ luật Dân sự 2015",\\
+\hspace*{1em}"ma\_dieu\_luat\_anh\_xa": ["91-2015-QH13-dieu-643"],\\
+\hspace*{1em}"loai\_du\_lieu": "hoi\_dap\_nguoi\_dan"\\
+\}
+}
+\end{monobox}
+
+\section{Tổng hợp Siêu tham số Cấu hình Hệ thống}
+\label{app:hyperparams}
+
+Bảng~\ref{tab:app_hyperparams} tổng hợp các siêu tham số thực tế được khai báo trong \texttt{src/\allowbreak config.py}, các bộ truy xuất (\texttt{hybrid.py}, \texttt{graph.py}, \texttt{kg2rag\_\allowbreak retriever.py}) và \texttt{kg\_\allowbreak strategies}.
+
+\begin{table}[htbp]
+\centering
+\caption{Bảng tổng hợp siêu tham số cấu hình của toàn bộ hệ thống \texttt{MY\_LEGAL\_AI}}
+\label{tab:app_hyperparams}
+{\footnotesize\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.10}
+\begin{tabularx}{\textwidth}{@{}L{1.65cm} L{3.95cm} L{2.35cm} L{2.95cm} Y@{}}
+\toprule
+\textbf{Phân hệ} & \textbf{Tham số} & \textbf{Giá trị mặc định} & \textbf{Tệp định nghĩa} & \textbf{Vai trò điều chỉnh} \\
+\midrule
+Phân đoạn & \texttt{chunk\_size} & $500$ ký tự & \texttt{src/config.py} & Kích thước đoạn cho Naive Dense (\texttt{chroma}) \\
+Phân đoạn & \texttt{chunk\_overlap} & $50$ ký tự & \texttt{src/config.py} & Độ chồng lấp giữa các chunk liên tiếp \\
+\midrule
+Hybrid RAG & \texttt{bm25\_k} / \texttt{dense\_k} & $20$ / $20$ & \texttt{hybrid.py} & Số lượng ứng viên lấy từ mỗi nhánh trước RRF \\
+Hybrid RAG & \texttt{rrf\_k} & $60$ & \texttt{src/config.py} & Hằng số làm mượt hạng trong công thức RRF \\
+Hybrid RAG & \texttt{fusion\_k} & $10$ & \texttt{hybrid.py} & Số ứng viên giữ lại sau RRF đưa qua Cross-Encoder \\
+\midrule
+GraphRAG & \texttt{seed\_k} & $5$ & \texttt{graph.py} & Số điều luật hạt giống khởi tạo từ Hybrid (no-rerank) \\
+GraphRAG & \texttt{ppr\_alpha} & $0,85$ & \texttt{graph.py} & Hệ số tắt dần (\textit{damping factor}) của Personalized PageRank \\
+GraphRAG & \texttt{ppr\_top\_n} & $8$ & \texttt{graph.py} & Số lượng điều luật tối đa mở rộng thêm từ đồ thị PPR \\
+GraphRAG & \texttt{ref\_weight} / \texttt{next\_weight} & $1,0$ / $0,4$ & \texttt{graph.py} & Trọng số cạnh \texttt{REFERENCES} và \texttt{NEXT\_IN\_CHAPTER} \\
+GraphRAG & \texttt{concept\_weight} & $[0,2; 1,0]$ & \texttt{graph.py} & Khoảng trọng số cạnh \texttt{HAS\_CONCEPT} tỉ lệ nghịch tần suất \\
+GraphRAG & \texttt{ppr\_boost\_weight} ($\beta$) & $0,15$ & \texttt{graph.py} & Trọng số kết hợp điểm PPR chuẩn hóa với điểm Rerank \\
+GraphRAG & \texttt{clause\_\allowbreak expand\_\allowbreak min\_\allowbreak clauses} & $2$ & \texttt{graph.py} & Ngưỡng số khoản tối thiểu để bung cấp Khoản khi rerank \\
+GraphRAG & \texttt{promote\_threshold} ($\theta$) & $0,55$ ($\ge 2$ khoản) & \texttt{graph.py} & Điều kiện nâng cấp điều mở rộng thành điều chính \\
+\midrule
+KG2RAG & \texttt{seed\_k} & $12$ & \texttt{kg2rag\_\allowbreak retriever.py} & Số hạt giống đầu vào trước mở rộng 1-hop bộ ba \\
+KG2RAG & \texttt{hub\_global} / \texttt{hub\_local} & $25$ / $\max(4, |V|/4)$ & \texttt{graph\_builder.py} & Ngưỡng nhận diện thực thể Hub trong \texttt{tag\_rel\_graph} \\
+KG2RAG & \texttt{alpha} / \texttt{beta\_rel} / \texttt{gamma\_tag} & $1,0$ / $0,35$ / $0,35$ & \texttt{graph\_builder.py} & Trọng số nút gốc, quan hệ \texttt{rel} và nhãn \texttt{art\_tags} \\
+KG2RAG & \texttt{louvain\_resolution} & $1,2$ & \texttt{grouping.py} & Độ phân giải tách cộng đồng trong \texttt{hub\_louvain\_mst} \\
+KG2RAG & \texttt{margin\_ratio} ($r$) / \texttt{min\_score} ($\tau$) & $0,65$ / $0,15$ & \texttt{selector.py} & Ngưỡng cắt biên độ (tinh chỉnh lưới: $r=0,55, \tau=0,10$) \\
+KG2RAG & \texttt{lambda\_ce} & $0,75$ & \texttt{selector.py} & Trọng số điểm Cross-Encoder trong điểm lai cụm \\
+\midrule
+Sinh văn bản & \texttt{model\_name} & \texttt{llama3.1:8b} & \texttt{src/config.py} & Mô hình ngôn ngữ cục bộ chạy qua Ollama \\
+Sinh văn bản & \texttt{llm\_temperature} / \texttt{num\_ctx} & $0,2$ / $8192$ & \texttt{src/config.py} & Độ sáng tạo thấp bảo đảm bám sát điều luật và ngữ cảnh \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\section{Minh họa Đầu ra Lập luận Chuẩn IRAC Thực tế}
+\label{app:irac}
+
+Mục này ghi nhận nguyên văn kết quả truy xuất và lập luận IRAC thực tế từ mô hình \texttt{llama3.1:8b} được lưu trong nhật ký thực thi của các notebook \texttt{01\_rag\_normal.ipynb} và \texttt{03\_graph\_rag.ipynb} cho cùng một câu hỏi tình huống lao động phổ biến.
+
+\subsection{Đầu ra của Naive Dense RAG (\texttt{01\_rag\_normal.ipynb})}
+
+\begin{monobox}[Truy vấn đầu vào và Kết quả Truy xuất + Sinh IRAC của Naive Dense]
+{\linespread{0.97}\selectfont
+\textbf{Câu hỏi:} \textit{``Tôi làm việc 2 năm, bị công ty sa thải không báo trước 30 ngày. Tôi có được bồi thường không?''}\\[1pt]
+\textbf{Danh sách truy xuất (5 chunks, \texttt{chroma} 500 ký tự):}
+\begin{itemize}[leftmargin=5mm, nosep]
+    \item Điều 41 (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{score=0.6093}
+    \item Điều 129 (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{score=0.6004}
+    \item Điều 423 (Bộ luật Dân sự 2015) [\texttt{primary}] \texttt{score=0.5888} \textit{(nhiễu chéo bộ luật)}
+    \item Điều 129 (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{score=0.5880} \textit{(trùng lặp mảnh chunk)}
+    \item Điều 40 (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{score=0.5846}
+\end{itemize}
+\vspace{1pt}
+\textbf{Phản hồi IRAC sinh bởi \texttt{llama3.1:8b}:}\\
+\textbf{Issue:} Người dùng muốn biết liệu họ có được bồi thường khi bị công ty sa thải không báo trước 30 ngày.\\
+\textbf{Rule:} Điều 41 Bộ luật Lao động 2019 quy định về trường hợp người sử dụng lao động vi phạm quy định về thời hạn báo trước. Cụ thể, nếu người sử dụng lao động vi phạm quy định về thời hạn báo trước, họ phải trả một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước.\\
+\textbf{Application:} Trong tình huống này, người dùng bị công ty sa thải không báo trước 30 ngày. Theo Điều 41 Bộ luật Lao động 2019, người sử dụng lao động phải trả một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước. Do đó, người dùng có quyền được bồi thường.\\
+\textbf{Conclusion:} Người dùng có được bồi thường khi bị công ty sa thải không báo trước 30 ngày. Cụ thể, người sử dụng lao động phải trả một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước.\\
+\textit{Nhận xét:} Do phân mảnh 500 ký tự cắt rời Điều 41, mô hình bị thiếu phần quy định tại Khoản 1 Điều 41 về khoản bồi thường tối thiểu \textit{``ít nhất bằng 02 tháng tiền lương''} và tiền lương những ngày không được làm việc.\par}
+\end{monobox}
+
+\subsection{Đầu ra của Weighted PPR Clause-Level GraphRAG (\texttt{03\_graph\_rag.ipynb})}
+
+\begin{monobox}[Kết quả Truy xuất có Cấu trúc và Sinh IRAC của Weighted PPR GraphRAG]
+{\linespread{0.97}\selectfont
+\textbf{Câu hỏi:} \textit{``Tôi làm việc 2 năm, bị công ty sa thải không báo trước 30 ngày. Tôi có được bồi thường không?''}\\[1pt]
+\textbf{Danh sách truy xuất sau nâng cấp Clause Expansion \& Promotion (Top-5, \texttt{chroma\_1} + \texttt{legal\_kg.pkl}):}
+\begin{itemize}[leftmargin=4mm, nosep]
+    \item Điều 41 (Khoản 1) (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{final=0.9840 | rerank=0.6060 | ppr=0.03739}
+    \item Điều 36 (Khoản 2) (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{final=0.3386 | rerank=0.1352 | ppr=0.04160}
+    \item Điều 35 (Khoản 1) (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{final=0.3363 | rerank=0.1338 | ppr=0.04153}
+    \item Điều 219 (Khoản 1) (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{final=0.2315 | rerank=0.0615 | ppr=0.04056}
+    \item Điều 125 (Khoản 4) (Bộ luật Lao động 2019) [\texttt{primary}] \texttt{final=0.1909 | rerank=0.0293 | ppr=0.04186}
+\end{itemize}
+\textit{Ghi chú đối chiếu:} So với đồ thị cơ sở ($1$-hop \texttt{REFERENCES}) từng kéo vào các điều ít liên quan trực tiếp (Điều 169, 16, 97, 29), bản nâng cấp Weighted PPR + Clause đã định vị chính xác \textbf{Điều 41 (Khoản 1)} ở Top-1 và \textbf{Điều 36 (Khoản 2)} (thời hạn báo trước của NSDLĐ) ở Top-2.\\[1pt]
+\textbf{Phản hồi IRAC sinh bởi \texttt{llama3.1:8b}:}\\
+\textbf{Issue:} Tôi có được bồi thường khi bị công ty sa thải không báo trước 30 ngày không?\\
+\textbf{Rule:} Điều 41 Bộ luật Lao động 2019 quy định về nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật.\\
+\textbf{Application:} Theo Điều 41, người sử dụng lao động phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động.\\
+\textbf{Conclusion:} Tôi có quyền được bồi thường khi bị công ty sa thải không báo trước 30 ngày. Theo Điều 41, công ty phải trả cho tôi một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động.\\
+\textbf{Trích dẫn điều luật:} Điều 41 Bộ luật Lao động 2019: \textit{``1. Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động.''}\par}
+\end{monobox}

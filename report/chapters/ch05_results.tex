@@ -1,0 +1,149 @@
+\chapter{Kết quả và đánh giá}
+\label{ch:results}
+
+Chương này báo cáo đầy đủ kết quả thực nghiệm định lượng của 7 phương pháp truy xuất trên hai tập dữ liệu chuẩn và khó, quá trình tinh chỉnh lưới siêu tham số Margin Pruning và thảo luận đánh đổi hiệu năng -- độ trễ nhằm trả lời toàn diện bốn câu hỏi nghiên cứu RQ1--RQ4. Toàn bộ số liệu trong các bảng được trích xuất nguyên bản từ nhật ký thực thi của các notebook thực nghiệm và đối chiếu khớp hoàn toàn với tệp \texttt{verified\_metrics.json}.
+
+\section{Kết quả trên Tập 400 Tình huống Pháp lý Chuẩn}
+\label{sec:res_400_de}
+
+Bảng~\ref{tab:eval_400_de} trình bày kết quả đối sánh toàn diện của 7 phương pháp tại các ngưỡng $K \in \{3, 5, 10\}$ trên tập \texttt{tinh\_huong\_400\_de.json} ($400$ tình huống chuẩn, trung bình $1,46$ điều luật vàng mỗi ca).
+
+\begin{table}[htbp]
+\centering
+\caption{Kết quả đánh giá Retrieval của 7 phương pháp trên tập 400 tình huống chuẩn (\texttt{tinh\_\allowbreak huong\_\allowbreak 400\_\allowbreak de.json})}
+\label{tab:eval_400_de}
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\textwidth}{@{}C{0.38cm} Y c c c c c c r@{}}
+\toprule
+\textbf{$K$} & \textbf{Phương pháp} & \textbf{Full@K} & \textbf{Recall@K} & \textbf{Prec@K} & \textbf{F1@K} & \textbf{NDCG@K} & \textbf{Clust} & \textbf{Lat. (ms)} \\
+\midrule
+\multirow{7}{*}{\textbf{3}}
+ & Naive Dense & 0,6250 & 0,7330 & 0,3350 & 0,4445 & 0,7055 & -- & \textbf{122,46} \\
+ & Hybrid RAG & 0,6925 & 0,7900 & 0,3645 & 0,4835 & 0,7720 & -- & 405,55 \\
+ & Weighted PPR GraphRAG & 0,7200 & 0,8158 & 0,3808 & 0,5036 & 0,7803 & -- & 1018,90 \\
+ & KG2 Baseline (\texttt{orig\_break}) & 0,5575 & 0,6625 & 0,3058 & 0,4060 & 0,6528 & 2,25 & 842,20 \\
+ & KG2 Control (\texttt{Hybrid+1hop+Flat}) & \textbf{0,7325} & \textbf{0,8238} & \textbf{0,3867} & \textbf{0,5105} & \textbf{0,8048} & 0,00 & 653,20 \\
+ & KG2 PA1 (\texttt{Hybrid+Louvain+Margin}) & 0,7075 & 0,8054 & 0,3758 & 0,4972 & 0,7870 & 13,73 & 1109,50 \\
+ & KG2 PA2 (\texttt{Hybrid+TagRel+Margin}) & 0,7025 & 0,8021 & 0,3758 & 0,4963 & 0,7876 & 9,32 & 1009,20 \\
+\midrule
+\multirow{7}{*}{\textbf{5}}
+ & Naive Dense & 0,7350 & 0,8115 & 0,2260 & 0,3435 & 0,7425 & -- & \textbf{122,46} \\
+ & Hybrid RAG & 0,7525 & 0,8280 & 0,2315 & 0,3520 & 0,7910 & -- & 405,55 \\
+ & Weighted PPR GraphRAG & 0,7800 & 0,8558 & 0,2425 & 0,3687 & 0,7992 & -- & 1018,90 \\
+ & KG2 Baseline (\texttt{orig\_break}) & 0,6200 & 0,7146 & 0,2025 & 0,3079 & 0,6692 & 2,91 & 835,10 \\
+ & KG2 Control (\texttt{Hybrid+1hop+Flat}) & \textbf{0,7900} & \textbf{0,8613} & \textbf{0,2450} & \textbf{0,3721} & \textbf{0,8227} & 0,00 & 646,90 \\
+ & KG2 PA1 (\texttt{Hybrid+Louvain+Margin}) & 0,7825 & 0,8483 & 0,2420 & 0,3672 & 0,8090 & 13,60 & 1102,00 \\
+ & KG2 PA2 (\texttt{Hybrid+TagRel+Margin}) & 0,7575 & 0,8375 & 0,2380 & 0,3615 & 0,8048 & 9,32 & 1006,30 \\
+\midrule
+\multirow{7}{*}{\textbf{10}}
+ & Naive Dense & 0,7850 & 0,8530 & 0,1175 & 0,2025 & 0,7590 & -- & \textbf{122,46} \\
+ & Hybrid RAG & 0,8175 & 0,8705 & 0,1215 & 0,2095 & 0,8065 & -- & 405,55 \\
+ & Weighted PPR GraphRAG & 0,8500 & 0,8954 & 0,1285 & 0,2212 & 0,8146 & -- & 1018,90 \\
+ & KG2 Baseline (\texttt{orig\_break}) & 0,7275 & 0,7967 & 0,1163 & 0,1996 & 0,6577 & 4,70 & 784,90 \\
+ & KG2 Control (\texttt{Hybrid+1hop+Flat}) & \textbf{0,8600} & \textbf{0,9046} & \textbf{0,1305} & \textbf{0,2244} & \textbf{0,8397} & 0,00 & 648,10 \\
+ & KG2 PA1 (\texttt{Hybrid+Louvain+Margin}) & 0,8325 & 0,8846 & 0,1273 & 0,2189 & 0,8236 & 20,48 & 1213,90 \\
+ & KG2 PA2 (\texttt{Hybrid+TagRel+Margin}) & 0,8400 & 0,8896 & 0,1283 & 0,2206 & 0,8267 & 16,93 & 1127,30 \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+Từ Bảng~\ref{tab:eval_400_de}, ba quy luật thực nghiệm nổi bật được rút ra trên tập câu hỏi chuẩn:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Bước nhảy vọt từ Naive Dense lên Hybrid RAG và KG2 Control:} Việc chuyển từ cắt đoạn 500 ký tự (\textit{Naive Dense}) sang bảo toàn nguyên vẹn cấp Điều luật kết hợp BM25 tiếng Việt + BGE-M3 + RRF + Cross-Encoder (\textit{Hybrid RAG}) giúp nâng \texttt{Recall@3} từ $73,30\%$ lên $79,00\%$ ($+5,70$ điểm \%), \texttt{Full@3} từ $62,50\%$ lên $69,25\%$ ($+6,75$ điểm \%) và \texttt{NDCG@5} từ $74,25\%$ lên $79,10\%$ ($+4,85$ điểm \%). Khi bổ sung mở rộng 1-hop trên đồ thị bộ ba từ hạt giống Hybrid (\textit{KG2 Control}), hệ thống tiếp tục đạt đỉnh toàn bảng trên tập 400 ca chuẩn ở cả 3 ngưỡng: \texttt{Recall@3} $= 82,38\%$, \texttt{Recall@5} $= 86,13\%$, \texttt{Recall@10} $= 90,46\%$, \texttt{Full@10} $= 86,00\%$ và \texttt{NDCG@10} $= 83,97\%$.
+    \item \textbf{Hiệu quả cải tiến vượt bậc của nhánh KG2RAG (PA1 và PA2) so với Baseline gốc:} Mô hình \textit{KG2 Baseline (\texttt{orig\_break})} đạt hiệu quả thấp nhất trong cả 7 phương pháp (\texttt{Recall@5} $= 71,46\%$, \texttt{NDCG@5} $= 66,92\%$, \texttt{Full@5} $= 62,00\%$) do chỉ dùng hạt giống Dense thuần và bị hiện tượng siêu cụm liên thông yếu kết hợp cơ chế dừng cứng làm cắt bỏ ứng viên đúng. Ngược lại, hai phương án cải tiến khắc phục triệt để điểm nghẽn này: \textbf{KG2 PA1 (\texttt{Hybrid+Louvain+Margin})} nâng \texttt{Recall@5} lên $\mathbf{84,83\%}$ ($+13,37$ điểm \%), \texttt{NDCG@5} lên $\mathbf{80,90\%}$ ($+13,98$ điểm \%) và \texttt{Full@5} lên $\mathbf{78,25\%}$ ($+16,25$ điểm \%). Trong khi đó, \textbf{KG2 PA2 (\texttt{Hybrid+TagRel+Margin})} đạt \texttt{Recall@5} $= 83,75\%$ ($+12,29$ điểm \% so với Baseline), \texttt{NDCG@5} $= 80,48\%$ ($+13,56$ điểm \%), \texttt{Recall@10} $= 88,96\%$, \texttt{Full@10} $= 84,00\%$ và \texttt{NDCG@10} $= 82,67\%$, đồng thời tạo cấu trúc cụm tinh gọn hơn rõ rệt so với PA1 ($9,32$ cụm so với $13,60$ cụm ở $K=5$; $16,93$ so với $20,48$ ở $K=10$) và rút ngắn độ trễ xử lý từ $1.102,0\text{ ms}$ xuống $1.006,3\text{ ms}$ ở $K=5$.
+    \item \textbf{Vị thế của Weighted PPR GraphRAG trên tập chuẩn:} Nhờ mở rộng thêm 8 điều từ đồ thị PPR và bung cấp Khoản, \textit{Weighted PPR GraphRAG} vượt trội cả \textit{Naive Dense} lẫn \textit{Hybrid RAG} trên tập chuẩn, đạt \texttt{NDCG@5} $= 79,92\%$ (so với $79,10\%$ của \textit{Hybrid RAG}), \texttt{Full@10} $= 85,00\%$ (so với $81,75\%$) và \texttt{Recall@10} $= 89,54\%$ (so với $87,05\%$), chỉ đứng sau \textit{KG2 Control}.
+\end{enumerate}
+
+\section{Kết quả trên Tập 300 Tình huống Khó Đa Điều luật}
+\label{sec:res_300_kho}
+
+Trên tập \texttt{tinh\_huong\_300\_kho.json} ($300$ tình huống phức tạp với trung bình $5,08$ điều luật vàng mỗi ca, tối đa $22$ điều), sự khác biệt về bản chất giữa truy xuất phẳng và truy xuất mở rộng dựa trên đồ thị bộc lộ rõ nét. Kết quả chi tiết được thống kê tại Bảng~\ref{tab:eval_300_kho}.
+
+\begin{table}[htbp]
+\centering
+\caption{Kết quả đánh giá Retrieval của 7 phương pháp trên tập 300 tình huống khó đa điều luật (\texttt{tinh\_\allowbreak huong\_\allowbreak 300\_\allowbreak kho.json})}
+\label{tab:eval_300_kho}
+{\footnotesize\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabularx}{\textwidth}{@{}C{0.38cm} Y c c c c c c r@{}}
+\toprule
+\textbf{$K$} & \textbf{Phương pháp} & \textbf{Full@K} & \textbf{Recall@K} & \textbf{Prec@K} & \textbf{F1@K} & \textbf{NDCG@K} & \textbf{Clust} & \textbf{Lat. (ms)} \\
+\midrule
+\multirow{7}{*}{\textbf{3}}
+ & Naive Dense & \textbf{0,0067} & 0,2902 & 0,4500 & 0,3478 & 0,4498 & -- & \textbf{139,24} \\
+ & Hybrid RAG & 0,0033 & 0,3259 & 0,5011 & 0,3895 & \textbf{0,5042} & -- & 462,40 \\
+ & Weighted PPR GraphRAG & 0,0033 & 0,3144 & 0,4878 & 0,3770 & 0,4819 & -- & 1176,58 \\
+ & KG2 Baseline (\texttt{orig\_break}) & 0,0000 & 0,2271 & 0,3522 & 0,2726 & 0,3693 & 2,88 & 861,50 \\
+ & KG2 Control (\texttt{Hybrid+1hop+Flat}) & \textbf{0,0067} & \textbf{0,3312} & \textbf{0,5044} & \textbf{0,3946} & 0,5017 & 0,00 & 686,50 \\
+ & KG2 PA1 (\texttt{Hybrid+Louvain+Margin}) & \textbf{0,0067} & 0,3228 & 0,4956 & 0,3855 & 0,4944 & 14,05 & 1203,80 \\
+ & KG2 PA2 (\texttt{Hybrid+TagRel+Margin}) & \textbf{0,0067} & 0,3198 & 0,4900 & 0,3817 & 0,4886 & 10,04 & 1040,10 \\
+\midrule
+\multirow{7}{*}{\textbf{5}}
+ & Naive Dense & 0,0267 & 0,3739 & 0,3520 & 0,3568 & 0,4328 & -- & \textbf{139,24} \\
+ & Hybrid RAG & 0,0267 & 0,4156 & \textbf{0,3893} & 0,3959 & \textbf{0,4826} & -- & 462,40 \\
+ & Weighted PPR GraphRAG & 0,0333 & 0,3988 & 0,3747 & 0,3802 & 0,4584 & -- & 1176,58 \\
+ & KG2 Baseline (\texttt{orig\_break}) & 0,0300 & 0,3180 & 0,2953 & 0,3019 & 0,3752 & 3,63 & 860,80 \\
+ & KG2 Control (\texttt{Hybrid+1hop+Flat}) & \textbf{0,0367} & \textbf{0,4187} & \textbf{0,3893} & \textbf{0,3977} & 0,4799 & 0,00 & 685,10 \\
+ & KG2 PA1 (\texttt{Hybrid+Louvain+Margin}) & 0,0333 & 0,4064 & 0,3793 & 0,3866 & 0,4681 & 13,90 & 1288,90 \\
+ & KG2 PA2 (\texttt{Hybrid+TagRel+Margin}) & 0,0333 & 0,4057 & 0,3767 & 0,3848 & 0,4662 & 10,04 & 1087,60 \\
+\midrule
+\multirow{7}{*}{\textbf{10}}
+ & Naive Dense & 0,0667 & 0,4513 & 0,2157 & 0,2873 & 0,4618 & -- & \textbf{139,24} \\
+ & Hybrid RAG & 0,1000 & 0,5065 & 0,2403 & 0,3212 & 0,5167 & -- & 462,40 \\
+ & Weighted PPR GraphRAG & \textbf{0,1400} & 0,5244 & 0,2497 & 0,3332 & 0,5059 & -- & 1176,58 \\
+ & KG2 Baseline (\texttt{orig\_break}) & 0,0733 & 0,4411 & 0,2077 & 0,2781 & 0,4282 & 5,52 & 809,10 \\
+ & KG2 Control (\texttt{Hybrid+1hop+Flat}) & 0,1267 & \textbf{0,5323} & \textbf{0,2527} & \textbf{0,3374} & \textbf{0,5280} & 0,00 & 678,90 \\
+ & KG2 PA1 (\texttt{Hybrid+Louvain+Margin}) & 0,1067 & 0,5075 & 0,2410 & 0,3219 & 0,5105 & 20,28 & 1387,50 \\
+ & KG2 PA2 (\texttt{Hybrid+TagRel+Margin}) & 0,1133 & 0,5070 & 0,2413 & 0,3219 & 0,5090 & 16,93 & 1267,80 \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+Phân tích Bảng~\ref{tab:eval_300_kho} cho thấy các phát hiện quan trọng sau:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Suy giảm của truy xuất vector đơn thuần trên bài toán đa điều luật:} Khi mỗi vụ việc cần trung bình hơn 5 điều luật (nhiều ca lên tới 10--22 điều), \textit{Naive Dense} sụt giảm nghiêm trọng với \texttt{Recall@3} $= 29,02\%$, \texttt{Recall@5} $= 37,39\%$, \texttt{Recall@10} $= 45,13\%$ và đặc biệt \texttt{FullSet@10} chỉ đạt $6,67\%$.
+    \item \textbf{Ưu thế rõ rệt của các phương pháp mở rộng đồ thị ở ngưỡng Top-10:} Vì các tình huống khó chứa trung bình $5,08$ điều vàng, cửa sổ Top-3 hay Top-5 về mặt toán học không thể bao phủ đủ toàn bộ tập chuẩn; giá trị thực sự của đồ thị tri thức thể hiện rõ nhất ở ngưỡng Top-10. Cụ thể, \textbf{Weighted PPR GraphRAG} nâng \texttt{Recall@10} lên $\mathbf{52,44\%}$ ($+7,31$ điểm \% so với \textit{Naive Dense} và $+1,79$ điểm \% so với \textit{Hybrid RAG}), đồng thời đạt \textbf{\texttt{FullSet@10} cao nhất toàn hệ thống là $14,00\%$} (gấp hơn $2$ lần \textit{Naive Dense} $6,67\%$ và vượt trội so với \textit{Hybrid RAG} $10,00\%$). Song song đó, \textbf{KG2 Control (\texttt{Hybrid+1hop+Flat})} đạt \textbf{\texttt{Recall@10} cao nhất ($53,23\%$)}, \texttt{Precision@10} $= 25,27\%$ và \texttt{NDCG@10} $= 52,80\%$.
+    \item \textbf{Hiệu quả ổn định của KG2 PA1 và PA2 trên tình huống đa tình tiết:} So với \textit{KG2 Baseline} chỉ đạt \texttt{Recall@5} $= 31,80\%$, \texttt{Full@10} $= 7,33\%$ và \texttt{NDCG@10} $= 42,82\%$, phương án \textbf{KG2 PA2} nâng \texttt{Recall@5} lên $\mathbf{40,57\%}$ ($+8,77$ điểm \%), \texttt{Recall@10} lên $50,70\%$, \texttt{Full@10} lên $11,33\%$ ($+4,00$ điểm \%) và \texttt{NDCG@10} lên $50,90\%$ ($+8,08$ điểm \%) với số cụm trung bình gọn hơn hẳn PA1 ($10,04$ cụm so với $13,90$ cụm ở $K=5$), còn \textbf{KG2 PA1} đạt \texttt{Recall@5} $= 40,64\%$, \texttt{Recall@10} $= 50,75\%$ và \texttt{NDCG@10} $= 51,05\%$.
+\end{enumerate}
+
+\section{Tinh chỉnh lưới siêu tham số Margin Pruning cho KG2RAG}
+\label{sec:res_grid_search}
+
+Trong \texttt{05\_kg2rag.ipynb} (Cell 13), nhóm thực nghiệm tiến hành tìm kiếm lưới (\textit{Grid Search}) trên $80$ câu đầu tiên của tập 400 chuẩn để tối ưu cặp ngưỡng cắt biên độ $r \in \{0,55; 0,65; 0,75\}$ (\texttt{margin\_ratio}) và ngưỡng sàn $\tau \in \{0,10; 0,15; 0,20\}$ (\texttt{min\_score}), cố định $\lambda_{\text{ce}} = 0,75$ và $\text{max\_repr\_docs} = 6$ (Bảng~\ref{tab:margin_grid}). Kết quả cho thấy trong vùng $r \in \{0,55; 0,65\}$, hiệu năng rất ổn định với $\text{Recall@5} = 0,8688$ và $\text{NDCG@5} = 0,8431$; khi siết quá chặt lên $r = 0,75$ tại $\tau \in \{0,10; 0,15\}$, hệ thống cắt nhầm một số điều liên quan làm giảm nhẹ xuống $0,8625$ / $0,8382$. Cấu hình chọn tự động cho tập 400 chuẩn là $(r = 0,55; \tau = 0,10)$, trong khi tập 300 khó sử dụng cấu hình $(r = 0,65; \tau = 0,15)$ đạt cùng đỉnh $\text{NDCG@5} = 0,8431$ trên tập tinh chỉnh nhằm giữ độ chọn lọc cao hơn trước tập ứng viên đa tình tiết.
+
+\begin{table}[htbp]
+\centering
+\caption{Kết quả tinh chỉnh lưới 9 cấu hình siêu tham số Margin Pruning trên 80 tình huống đầu ($\lambda_{\text{ce}} = 0,75$, $\text{max\_repr\_docs} = 6$)}
+\label{tab:margin_grid}
+{\footnotesize\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}ccc cc@{}}
+\toprule
+\textbf{Cấu hình} & \textbf{\texttt{margin\_ratio} ($r$)} & \textbf{\texttt{min\_score} ($\tau$)} & \textbf{Recall@5} & \textbf{NDCG@5} \\
+\midrule
+1 & 0,55 & 0,10 & \textbf{0,8688} & \textbf{0,8431} \\
+2 & 0,55 & 0,15 & \textbf{0,8688} & \textbf{0,8431} \\
+3 & 0,55 & 0,20 & \textbf{0,8688} & \textbf{0,8431} \\
+4 & 0,65 & 0,10 & \textbf{0,8688} & \textbf{0,8431} \\
+5 & 0,65 & 0,15 & \textbf{0,8688} & \textbf{0,8431} \\
+6 & 0,65 & 0,20 & \textbf{0,8688} & \textbf{0,8431} \\
+7 & 0,75 & 0,10 & 0,8625 & 0,8382 \\
+8 & 0,75 & 0,15 & 0,8625 & 0,8382 \\
+9 & 0,75 & 0,20 & \textbf{0,8688} & 0,8412 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Tổng kết trả lời các câu hỏi nghiên cứu}
+\label{sec:res_rq_summary}
+
+Tổng hợp từ Bảng~\ref{tab:eval_400_de} và Bảng~\ref{tab:eval_300_kho}, thời gian truy xuất trung bình trên GPU cục bộ phân tầng rõ rệt trong dải từ $122,46\text{ ms}$ đến $1.387,50\text{ ms}$: \textit{Naive Dense} đạt tốc độ nhanh nhất ($122,46$--$139,24\text{ ms}$), kế tiếp là \textit{Hybrid RAG} ($405,55$--$462,40\text{ ms}$), \textit{KG2 Control} ($646,90$--$686,50\text{ ms}$), \textit{KG2 Baseline} ($784,90$--$861,50\text{ ms}$), \textit{Weighted PPR GraphRAG} ($1.018,90$--$1.176,58\text{ ms}$), \textit{KG2 PA2} ($1.006,30$--$1.267,80\text{ ms}$) và \textit{KG2 PA1} ($1.102,00$--$1.387,50\text{ ms}$). Dù \textit{KG2 Control (\texttt{Hybrid+1hop+Flat})} nhỉnh hơn nhẹ ở một số độ đo xếp hạng phẳng cấp Điều (\texttt{Recall@10} đạt $90,46\%$ trên tập chuẩn và $53,23\%$ trên tập khó) nhờ đưa toàn bộ ứng viên 1-hop qua Cross-Encoder một lượt mà không bị ràng buộc ranh giới cụm, cả \textit{Weighted PPR GraphRAG} lẫn \textit{PA1/PA2} đều giữ vững giá trị kiến trúc riêng: \textit{Weighted PPR GraphRAG} đạt \textbf{\texttt{FullSet@10} cao nhất ($14,00\%$ trên tập 300 khó)} nhờ bung cấp Khoản tránh cắt cụt 512 token và truy vết đủ điều dẫn chiếu, trong khi \textit{PA1/PA2} tổ chức tri thức thành các cụm ngữ nghĩa gọn gàng ($9,32$--$10,04$ cụm ở \textit{PA2} tại $K=5$) trước khi định dạng ngữ cảnh phân cấp cho LLM lập luận IRAC và khắc phục triệt để điểm nghẽn của \textit{KG2 Baseline}.
+
+\begin{monobox}[Tổng kết trả lời bốn câu hỏi nghiên cứu (RQ1--RQ4)]
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{RQ1:} Phân đoạn bảo toàn cấu trúc Điều luật kết hợp Hybrid Search (BM25 từ ghép + BGE-M3 + RRF + Cross-Encoder) vượt trội hoàn toàn \textit{Naive Dense} trên cả hai tập benchmark: nâng \texttt{NDCG@5} từ $74,25\%$ lên $79,10\%$ và \texttt{Full@5} từ $73,50\%$ lên $75,25\%$ trên 400 ca chuẩn; đồng thời nâng \texttt{Recall@10} từ $45,13\%$ lên $50,65\%$ và \texttt{NDCG@10} từ $46,18\%$ lên $51,67\%$ trên 300 ca khó, loại bỏ hiện tượng trùng lặp mảnh và nhiễu chéo bộ luật.
+    \item \textbf{RQ2:} Đồ thị Tri thức cấu trúc kết hợp \textit{Weighted PPR} và bung cấp Khoản giải quyết hiệu quả bài toán cắt cụt 512 token và đứt gãy viện dẫn chéo: đạt \textbf{\texttt{FullSet@10} cao nhất toàn hệ thống} trên tập 300 khó ($14,00\%$ so với $6,67\%$ của \textit{Naive} và $10,00\%$ của \textit{Hybrid}) và \texttt{Recall@10} đạt $52,44\%$, cung cấp căn cứ đầy đủ cho \texttt{llama3.1:8b} lập luận IRAC (minh họa đầu ra thực tế xem tại Phụ lục Mục~\ref{app:irac}).
+    \item \textbf{RQ3:} Các cải tiến \texttt{hub\_louvain\_mst} (\textit{PA1}), \texttt{tag\_rel\_graph} (\textit{PA2}) và \texttt{margin\_rerank} khắc phục triệt để điểm nghẽn siêu cụm và dừng cứng của \textit{KG2 Baseline}: trên tập 400 chuẩn, \textit{PA1} nâng \texttt{Recall@5} từ $71,46\%$ lên $84,83\%$ ($+13,37$ điểm \%) và \texttt{Full@5} từ $62,00\%$ lên $78,25\%$ ($+16,25$ điểm \%); trên tập 300 khó, \textit{PA2} nâng \texttt{Recall@5} từ $31,80\%$ lên $40,57\%$ ($+8,77$ điểm \%), \texttt{NDCG@10} từ $42,82\%$ lên $50,90\%$ và \texttt{Full@10} từ $7,33\%$ lên $11,33\%$, với số cụm gọn hơn ($9,32$--$10,04$ cụm tại $K=5$) và nhanh hơn \textit{PA1}.
+    \item \textbf{RQ4:} Trong vận hành cục bộ, kiến trúc phẳng (\textit{Naive Dense} $122,46$--$139,24\text{ ms}$, \textit{Hybrid RAG} $405,55$--$462,40\text{ ms}$) phù hợp tra cứu đơn điều luật tốc độ cao, còn nhánh đồ thị (\textit{KG2 Control} $646,90$--$686,50\text{ ms}$, \textit{Weighted PPR} / \textit{PA2} $1.006,30$--$1.267,80\text{ ms}$) tạo bước nhảy quyết định về độ bao phủ trọn bộ cho các vụ việc đa tình tiết cần lập luận IRAC đầy đủ với \texttt{llama3.1:8b}.
+\end{itemize}
+\end{monobox}

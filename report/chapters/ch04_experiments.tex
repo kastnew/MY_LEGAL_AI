@@ -1,0 +1,312 @@
+\chapter{Dữ liệu, Thiết lập và Kịch bản Thực nghiệm}
+\label{ch:experiments}
+
+Chương này trình bày chi tiết quy trình thu thập, làm sạch và kiểm định chất lượng dữ liệu từ phân hệ \texttt{ML}, cấu hình môi trường phần mềm -- mô hình cục bộ, thiết kế kịch bản thực nghiệm đối sánh 7 phương pháp truy xuất cùng bộ công thức độ đo định lượng, và quy trình triển khai hệ thống hoàn chỉnh \texttt{MY\_LEGAL\_AI}.
+
+\section{Thu thập, Tải và Tiền xử lý Dữ liệu Pháp luật (Từ phân hệ \texttt{ML})}
+\label{sec:exp_data_ml}
+
+Trong các hệ thống hỏi -- đáp pháp lý, chất lượng dữ liệu đầu vào quyết định trực tiếp tính chính xác pháp lý và khả năng hạn chế ảo giác của mô hình ngôn ngữ. Phân hệ thu thập và chuẩn hóa dữ liệu (\texttt{ML}) được thiết kế theo kiến trúc hướng nguồn chính thống, kết hợp khai thác trực tiếp cổng thông tin điện tử của cơ quan nhà nước và sàng lọc tình huống tranh chấp đời thực từ hỏi -- đáp chuyên gia cùng bản án Tòa án nhân dân (TAND). Bảng~\ref{tab:ml_sources} tổng hợp bốn nguồn dữ liệu nền tảng đã được khai thác.
+
+\begin{table}[htbp]
+\centering
+\caption{Tổng hợp các nguồn dữ liệu chính thống được khai thác trong phân hệ \texttt{ML}}
+\label{tab:ml_sources}
+{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{3.6cm} L{3.9cm} L{3.8cm} Y@{}}
+\toprule
+\textbf{Nguồn dữ liệu} & \textbf{Địa chỉ / Cơ chế truy cập} & \textbf{Loại dữ liệu} & \textbf{Vai trò trong hệ thống} \\
+\midrule
+Cơ sở Dữ liệu Quốc gia về Văn bản Pháp luật (VBPL -- Bộ Tư pháp) & \texttt{vbpl.vn} thông qua giao thức Next.js Server Action (\texttt{POST}, Item \texttt{95942}) & Văn bản quy phạm pháp luật chính thức: Bộ luật Dân sự 2015 (\texttt{91/2015/QH13}) \cite{blds2015} & Kho tri thức chuẩn mực, giá trị pháp lý cao nhất, đang có hiệu lực \\
+\addlinespace[4pt]
+Cổng Công báo Quốc gia \& Wikisource Pháp luật & Duyệt cấu trúc DOM 17 Chương bằng \texttt{BeautifulSoup} & Văn bản toàn văn phân chương: Bộ luật Lao động 2019 (\texttt{45/2019/QH14}) \cite{blld2019} & Kho tri thức chuyên ngành lao động phân tách rõ Chương/Mục/Điều/Khoản \\
+\addlinespace[4pt]
+Cổng Thông tin Bản án / Án lệ TAND Tối cao & \texttt{anle.toaan.gov.vn} (streaming tệp Parquet) & Bản án sơ thẩm, phúc thẩm, giám đốc thẩm thực tế (2020--2025) & Cung cấp tình huống tranh chấp có thật, lập luận thẩm phán và phán quyết \\
+\addlinespace[4pt]
+Chuyên mục Tư vấn \& Hỏi đáp Pháp luật & \texttt{thuvienphapluat.vn} (streaming Parquet + bộ lọc thực tiễn) & Các tình huống hỏi -- đáp giữa người dân và luật sư (2021--2026) & Truy vấn ngôn ngữ tự nhiên đời thường gắn ánh xạ điều luật \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\subsection{Tải và Bóc tách Bộ luật Dân sự 2015 và Bộ luật Lao động 2019}
+\label{subsec:exp_crawl_laws}
+
+Quá trình thu thập kho văn bản quy phạm pháp luật gốc được tự động hóa thông qua hai bộ trích xuất chuyên biệt:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Thu thập Bộ luật Dân sự 2015 (\texttt{fetch\_civil\_code.py}):} Trong giai đoạn khảo sát ban đầu, liên kết mặc định tại mã định danh VBPL Item \texttt{9683} trỏ tới Bộ luật Dân sự năm 1995 vốn đã hết hiệu lực thi hành. Để đảm bảo tính cập nhật và giá trị pháp lý, bộ trích xuất đã loại bỏ văn bản cũ và chuyển sang khai thác trực tiếp \textbf{Bộ luật Dân sự năm 2015} (Luật số \texttt{91/2015/QH13}, có hiệu lực từ ngày 01/01/2017, VBPL Item \texttt{95942}) tại cổng \texttt{vbpl.vn}. Thay vì sử dụng trình duyệt giả lập nặng nề, script gửi trực tiếp yêu cầu \texttt{POST} theo giao thức Next.js Server Action để thu nhận HTML nguyên bản từ Bộ Tư pháp, sau đó vận hành máy trạng thái phân cấp (\textit{Context State Machine}) kết hợp các biểu thức chính quy có biên giới nghiêm ngặt (\texttt{PART\_RE}, \texttt{CHAP\_RE}, \texttt{SEC\_RE}, \texttt{ART\_RE}, \texttt{CLAUSE\_RE}). Khi gặp chỉ thị Phần hoặc Chương mới, trạng thái cây gia phả tự động đặt lại (\textit{reset}) các cấp con và kế thừa chính xác ngữ cảnh cho từng Điều và Khoản. Kết quả thu thập đạt độ phủ tuyệt đối \textbf{689/689 Điều luật} (từ Điều 1 đến Điều 689), thuộc 6 Phần, 27 Chương, bóc tách thành \textbf{1.683 Khoản}, tổng cộng \textbf{74.086 từ} với dung lượng tệp JSON chuẩn hóa là \textbf{2,20 MB}.
+    \item \textbf{Thu thập Bộ luật Lao động 2019 (\texttt{fetch\_labor\_code.py}):} Khai thác \textbf{Bộ luật Lao động năm 2019} (Luật số \texttt{45/2019/QH14}, có hiệu lực từ ngày 01/01/2021) từ Công báo Quốc gia và Wikisource Pháp luật. Script duyệt tuần tự qua danh mục 17 Chương chính thức (cùng bảng ánh xạ Mục trong các Chương III, V, VII, VIII, XI, XIV), dùng \texttt{BeautifulSoup} loại bỏ thẻ điều hướng, chú thích thừa và phân tách từng Điều thành danh sách các Khoản độc lập kèm từ khóa, nhãn ngữ nghĩa và liên kết tham chiếu chéo. Kết quả bóc tách đạt trọn vẹn \textbf{220/220 Điều luật}, tương ứng \textbf{682 Khoản} và \textbf{38.359 từ} (dung lượng \textbf{1,02 MB}).
+\end{enumerate}
+
+Tổng hợp cả hai bộ luật trụ cột, kho tri thức nền tảng đạt quy mô \textbf{909/909 Điều luật} ($100\%$ văn bản đang có hiệu lực, không có bản ghi lỗi hay thiếu hụt), \textbf{2.365 Khoản} và \textbf{112.445 từ} (tổng dung lượng 3,22 MB), đồng thời được xuất thành 909 tệp JSON độc lập phục vụ đối chiếu RAG. Bảng~\ref{tab:corpus_stats} tóm tắt các chỉ số kỹ thuật của kho văn bản luật gốc.
+
+\begin{table}[htbp]
+\centering
+\caption{Thống kê kho tri thức văn bản quy phạm pháp luật gốc trong phân hệ \texttt{ML}}
+\label{tab:corpus_stats}
+{\footnotesize\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{4.8cm} C{3.4cm} C{3.4cm} Z@{}}
+\toprule
+\textbf{Chỉ số kỹ thuật} & \textbf{Bộ luật Lao động 2019} & \textbf{Bộ luật Dân sự 2015} & \textbf{Tổng toàn hệ thống} \\
+\midrule
+Mã hiệu văn bản & \texttt{45/2019/QH14} & \texttt{91/2015/QH13} & 2 Bộ luật trụ cột \\
+Trạng thái hiệu lực & Đang có hiệu lực & Đang có hiệu lực & $100\%$ văn bản hiện hành \\
+Cấu trúc Phần / Chương & 17 Chương & 6 Phần, 27 Chương & 44 Chương \\
+Số Điều luật thu thập & 220 / 220 ($100\%$) & 689 / 689 ($100\%$) & \textbf{909 / 909 ($100\%$)} \\
+Tổng số Khoản (\textit{Clauses}) & 682 & 1.683 & \textbf{2.365} \\
+Tổng số từ (\textit{Word count}) & 38.359 & 74.086 & \textbf{112.445} \\
+Dung lượng JSON chuẩn hóa & 1,02 MB & 2,20 MB & \textbf{3,22 MB} \\
+Kiểm tra Checksum SHA-256 & 220 / 220 hợp lệ & 689 / 689 hợp lệ & $100\%$ toàn vẹn \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\subsection{Thu thập Tình huống Thực tế và Bản án Tòa án}
+\label{subsec:exp_cases}
+
+Để kiểm chứng hệ thống trên ngôn ngữ đời thường thay vì các truy vấn tổng hợp nhân tạo, tập dữ liệu tình huống thực tế được xây dựng qua các kịch bản \texttt{build\_\allowbreak tinh\_\allowbreak huong\_\allowbreak dataset.py}, \texttt{fetch\_\allowbreak real\_\allowbreak cases.py}, \texttt{export\_\allowbreak dan\_\allowbreak su\_\allowbreak va\_\allowbreak lao\_\allowbreak dong.py} và \texttt{merge\_\allowbreak tinh\_\allowbreak huong\_\allowbreak json.py}:
+
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Khai thác hỏi -- đáp từ Thư Viện Pháp Luật:} Đọc dạng luồng (\textit{streaming}) các tệp Parquet và áp dụng hàm lọc \texttt{is\_practical\_scenario} nhằm chỉ giữ các câu hỏi có đại từ nhân xưng thực tế (\textit{``tôi'', ``vợ chồng'', ``công ty tôi'', ``bố mẹ''...}) gắn với hành vi pháp lý cụ thể (\textit{``sa thải'', ``nợ lương'', ``đặt cọc'', ``lập di chúc'', ``mua bán giấy tay''...}), đồng thời loại bỏ câu hỏi thuần lý thuyết hoặc thủ tục hành chính chung.
+    \item \textbf{Khai thác Bản án TAND Tối cao (\texttt{anle.toaan.gov.vn}):} Streaming tệp Parquet các bản án giai đoạn 2020--2025, sử dụng biểu thức chính quy bóc tách rạch ròi 3 cấu phần tư pháp: \textit{Nội dung vụ án} (làm đề bài tình huống), \textit{Nhận định của Tòa án} (làm chuỗi lập luận tham chiếu) và \textit{Quyết định} (làm kết luận chuẩn).
+    \item \textbf{Cơ cấu tuyển chọn 800 tình huống chuẩn hóa (\texttt{thong\_ke.json}):} Từ pool tổng hợp gồm \textbf{3.938 mẫu thực tế} (1.742 mẫu Hỏi-Đáp luật hiện hành, 1.246 mẫu Hỏi-Đáp đa tình tiết, 950 mẫu Bản án TAND), hệ thống tuyển chọn chuẩn \textbf{800 tình huống}:
+    \begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+        \item \textit{Tập 1 -- 400 Hỏi-Đáp luật hiện hành (2023--2026):} $100\%$ tình huống (400/400) được ánh xạ chính xác tới mã điều luật trong corpus (254 ca năm 2023, 122 ca năm 2024, 22 ca năm 2025, 2 ca năm 2026; phân bổ theo nhóm: Lao động 192, Dân sự 120, Bảo hiểm -- An sinh 40, Hôn nhân -- Gia đình 20, Đất đai -- Nhà ở 16, Doanh nghiệp -- Thương mại 12).
+        \item \textit{Tập 2 -- 200 Hỏi-Đáp đa tình tiết (2021--2025):} Các trường hợp phức tạp giao thoa nhiều quan hệ pháp luật (Dân sự 56, Lao động 50, Đất đai -- Nhà ở 32, Hôn nhân -- Gia đình 24, Bảo hiểm -- An sinh 18, Doanh nghiệp -- Thương mại 10, Tố tụng 10).
+        \item \textit{Tập 3 -- 200 Bản án TAND thực tế (2020--2025):} Có 154/200 vụ án khớp trực tiếp mã điều luật corpus (Dân sự 127, Hôn nhân -- Gia đình 36, Kinh doanh -- Thương mại 30, Lao động 7; phân bổ năm: 2020 có 24, 2021 có 47, 2022 có 37, 2023 có 23, 2024 có 53, 2025 có 16).
+    \end{enumerate}
+    \item \textbf{Bộ cân bằng 300 ca và Tập hợp nhất 1.243 ca:} Kịch bản \texttt{export\_\allowbreak dan\_\allowbreak su\_\allowbreak va\_\allowbreak lao\_\allowbreak dong.py} trích xuất bộ đối chứng cân bằng gồm \textbf{150 tình huống Dân sự} (Thừa kế \& di chúc 49, Quyền sở hữu \& đất đai 36, Hợp đồng vay \& bồi thường 25, Dân sự chung 40) và \textbf{150 tình huống Lao động} (Tiền lương 68, Giao kết \& hiệu lực HĐLĐ 60, Sa thải \& kỷ luật 16, BHXH 6). Sau đó, \texttt{merge\_\allowbreak tinh\_\allowbreak huong\_\allowbreak json.py} hợp nhất 3 bộ thành phần (300 \texttt{TH-*}, 150 \texttt{LD-*}, 800 ca chuẩn hóa; loại bỏ 150 \texttt{DS-*} trùng nguồn \texttt{TH-*} và khử trùng lặp nội dung), tạo thành tệp hợp nhất sạch 7 cột gồm \textbf{1.243 tình huống thực tế}.
+\end{itemize}
+
+\subsection{Chu trình 7 bước Tiền xử lý, Ẩn danh PII và Kiểm định KCS}
+\label{subsec:exp_preprocess_kcs}
+
+Toàn bộ dữ liệu thô được xử lý qua chuỗi 7 bước chuẩn hóa tự động: (1) Chuẩn hóa bảng mã Unicode về dạng dựng sẵn \texttt{NFC} (\texttt{unicodedata.normalize("NFC", text)}) nhằm loại bỏ sai lệch tìm kiếm giữa tổ hợp NFD và NFC; (2) Khử nhiễu HTML, khoảng trắng không ngắt \texttt{\textbackslash xa0}, ký tự điều khiển ẩn và tiêu đề/chân trang; (3) Bóc tách phân cấp cấu trúc \textit{Phần $\rightarrow$ Chương $\rightarrow$ Mục $\rightarrow$ Điều $\rightarrow$ Khoản $\rightarrow$ Điểm}; (4) Ẩn danh thông tin định danh cá nhân (\textit{PII Masking}) bằng Regex để thay thế số điện thoại bằng \texttt{[số điện thoại]}, địa chỉ thư điện tử bằng \texttt{[email]} và số CCCD/CMND 9 hoặc 12 chữ số bằng \texttt{[số định danh cá nhân]}; (5) Phân loại lĩnh vực pháp luật và gán từ khóa/nhãn ngữ nghĩa; (6) Trích xuất căn cứ tham chiếu chéo (\texttt{related\_articles}); và (7) Đóng gói JSON Schema 24 trường (chi tiết tại Mục~\ref{app:schema} trong Phụ lục Kỹ thuật) kèm mã băm toàn vẹn \texttt{SHA-256}.
+
+Kịch bản kiểm định chất lượng tự động \texttt{validate\_dataset.py} thực thi 6 bài kiểm tra KCS: \textit{Schema Integrity Test} (kiểm tra đủ 24 trường bắt buộc), \textit{Completeness \& Coverage Test} (kiểm tra tính liên tục số hiệu từ Điều 1 đến Điều cuối), \textit{Data Anomaly Detection} (không rỗng và không trùng \texttt{id}), \textit{NFC Encoding Validation}, \textit{Checksum Verification} (tính lại SHA-256 đối chiếu từng điều), và \textit{Ground-truth Mapping Test}. Kết quả nghiệm thu trên cả hai bộ luật gốc đạt \textbf{PASS 100\% với 0 lỗi schema, 0 lỗi checksum và 0 điều luật bị thiếu}. Kiến trúc pipeline thu thập, chu trình 7 bước tiền xử lý và thống kê phân bố dữ liệu được minh họa tại Hình~\ref{fig:pipeline_thu_thap}, Hình~\ref{fig:pipeline_tien_xu_ly} và Hình~\ref{fig:corpus_distribution}.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\scriptsize\sffamily,
+    stage/.style={
+        font=\scriptsize\bfseries\sffamily, align=center, text=black
+    },
+    box/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.65pt,
+        fill=white, align=center, minimum height=1.08cm, inner sep=4pt
+    },
+    boxfill/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.65pt,
+        fill=black!5, align=center, minimum height=1.08cm, inner sep=4pt
+    },
+    tallbox/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.65pt,
+        fill=white, align=left, inner sep=5pt
+    },
+    arrow/.style={-{Latex[length=1.9mm,width=1.4mm]}, thick, color=black}
+]
+
+% Stage headers
+\node[stage] at (0.0, 1.22) {1. NGUỒN CHÍNH THỐNG};
+\node[stage] at (4.6, 1.22) {2. BỘ TRÍCH XUẤT};
+\node[stage] at (9.0, 1.22) {3. TIỀN XỬ LÝ 7 BƯỚC};
+\node[stage] at (13.0, 1.22) {4. KIỂM ĐỊNH KCS};
+\node[stage] at (17.0, 1.22) {5. DỮ LIỆU CHUẨN HÓA};
+
+% Column 1: 4 official sources (ZERO OCR)
+\node[boxfill, text width=3.60cm, minimum height=1.50cm] (src1) at (0.0, 0.0) {\textbf{Cổng VBPL (Bộ Tư pháp)}\\\texttt{vbpl.vn} (Item \texttt{95942})\\Bộ luật Dân sự 2015};
+\node[boxfill, text width=3.60cm, minimum height=1.50cm] (src2) at (0.0, -1.95) {\textbf{Công báo \& Wikisource}\\Cấu trúc DOM 17 Chương\\Bộ luật Lao động 2019};
+\node[boxfill, text width=3.60cm, minimum height=1.50cm] (src3) at (0.0, -3.90) {\textbf{Thư Viện Pháp Luật}\\Parquet hỏi -- đáp thực tế\\(giai đoạn 2021--2026)};
+\node[boxfill, text width=3.60cm, minimum height=1.50cm] (src4) at (0.0, -5.85) {\textbf{Cổng TAND Tối cao}\\\texttt{anle.toaan.gov.vn}\\Bản án (2020--2025)};
+
+% Column 2: Specialized extractors
+\node[box, text width=3.70cm, minimum height=1.50cm] (ext1) at (4.6, 0.0) {\textbf{\texttt{fetch\_civil\_code.py}}\\Server Action + State Machine\\689 Điều / 1.683 Khoản};
+\node[box, text width=3.70cm, minimum height=1.50cm] (ext2) at (4.6, -1.95) {\textbf{\texttt{fetch\_labor\_code.py}}\\DOM Parser 17 Chương\\220 Điều / 682 Khoản};
+\node[box, text width=3.70cm, minimum height=3.45cm] (ext3) at (4.6, -4.875) {\textbf{Case Streaming \& Filter}\\[4pt]\texttt{build\_tinh\_huong\_}\\\texttt{dataset.py}\\\texttt{fetch\_real\_cases.py}\\[4pt]Lọc pool 3.938 $\to$ 800 ca};
+
+% Column 3: 7-step preprocessing
+\node[tallbox, text width=3.25cm, minimum height=7.35cm] (prep) at (9.0, -2.925) {%
+\makebox[\linewidth]{\textbf{Chuẩn hóa tự động}}\\[5pt]
+1. Chuẩn hóa Unicode NFC\\[2pt]
+2. Khử nhiễu HTML / rác\\[2pt]
+3. Phân cấp Phần $\to$ Điểm\\[2pt]
+4. Ẩn danh PII (Regex)\\[2pt]
+5. Gán nhãn lĩnh vực\\[2pt]
+6. Trích dẫn chiếu chéo\\[2pt]
+7. Schema 24 trường +\\
+\hspace*{0.7em}mã băm \texttt{SHA-256}};
+
+% Column 4: validate_dataset.py 6-test KCS
+\node[tallbox, fill=black!4, text width=3.05cm, minimum height=7.35cm] (kcs) at (13.0, -2.925) {%
+\makebox[\linewidth]{\textbf{\texttt{validate\_dataset.py}}}\\
+\makebox[\linewidth]{(6 bài kiểm tra KCS)}\\[5pt]
+$\bullet$ Schema Integrity (24)\\[2pt]
+$\bullet$ Completeness (100\%)\\[2pt]
+$\bullet$ Anomaly / Duplicate\\[2pt]
+$\bullet$ NFC Encoding Check\\[2pt]
+$\bullet$ SHA-256 Checksum\\[2pt]
+$\bullet$ Ground-truth Mapping\\[8pt]
+\makebox[\linewidth]{\textbf{$\Rightarrow$ PASS 100\% (0 lỗi)}}};
+
+% Column 5: 909 Active Articles & 400/300 Benchmarks
+\node[boxfill, text width=3.40cm, minimum height=2.90cm] (out1) at (17.0, -1.30) {\textbf{Kho luật nền tảng}\\[4pt]\textbf{909 Điều} (\texttt{status="active"})\\2.365 Khoản $\bullet$ 112.445 từ\\BLDS 2015 \& BLLĐ 2019};
+\node[boxfill, text width=3.40cm, minimum height=2.90cm] (out2) at (17.0, -4.55) {\textbf{Bộ dữ liệu Benchmark}\\[4pt]$\bullet$ \textbf{400 ca chuẩn} (TB 1,46 điều)\\$\bullet$ \textbf{300 ca khó} (TB 5,08 điều)\\Đánh giá 4 thế hệ RAG};
+
+% Connections
+\draw[arrow] (src1.east) -- (ext1.west);
+\draw[arrow] (src2.east) -- (ext2.west);
+\draw[arrow] (src3.east) -- (src3.east -| ext3.west);
+\draw[arrow] (src4.east) -- (src4.east -| ext3.west);
+
+\draw[arrow] (ext1.east) -- (ext1.east -| prep.west);
+\draw[arrow] (ext2.east) -- (ext2.east -| prep.west);
+\draw[arrow] (ext3.east) -- (ext3.east -| prep.west);
+
+\draw[arrow] (prep.east) -- (kcs.west);
+
+\draw[arrow] (kcs.east) -- ++(0.28,0) |- (out1.west);
+\draw[arrow] (kcs.east) -- ++(0.28,0) |- (out2.west);
+
+\end{tikzpicture}%
+}
+\caption{Kiến trúc tổng thể pipeline thu thập, trích xuất, tiền xử lý 7 bước và kiểm định KCS dữ liệu pháp luật trong phân hệ \texttt{ML}.}
+\label{fig:pipeline_thu_thap}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/so_do_tien_xu_ly.png}
+\caption{Chu trình 7 bước tiền xử lý, ẩn danh PII và bảo toàn toàn vẹn dữ liệu bằng mã băm \texttt{SHA-256}.}
+\label{fig:pipeline_tien_xu_ly}
+\end{figure}
+
+\subsection{Các tập dữ liệu Benchmark cho Pha Đánh giá Retrieval}
+\label{subsec:exp_benchmarks}
+
+Để đánh giá công bằng và toàn diện năng lực truy xuất trong \texttt{ollama\_data}, hai tập dữ liệu benchmark chuẩn hóa được đưa vào thực nghiệm:
+
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Tập 400 tình huống chuẩn (\texttt{tinh\_huong\_400\_de.json}):} Gồm 400 câu hỏi tình huống thực tế tập trung vào một hoặc một nhóm nhỏ điều luật đặc trưng (257 tình huống Lao động, 142 Dân sự, 1 liên ngành Lao động -- Dân sự). Số điều luật chuẩn (\texttt{gold\_article\_ids}) mỗi ca dao động từ $1$ đến $3$ điều, trung bình $\mathbf{1,46}$ điều/tình huống. Tập này kiểm tra độ chính xác xếp hạng Top đầu (\texttt{NDCG@K}, \texttt{Recall@K}, \texttt{FullSet@K}) khi người dân hỏi trực diện vào một chế định cụ thể.
+    \item \textbf{Tập 300 tình huống khó đa điều luật (\texttt{tinh\_huong\_300\_kho.json}):} Gồm 300 vụ việc phức tạp, đan xen nhiều quan hệ pháp luật (Lao động 172, Dân sự 81, Bảo hiểm -- An sinh 17, Hôn nhân -- Gia đình 11, Doanh nghiệp -- Thương mại 10, Đất đai -- Nhà ở 8, Thừa kế \& Di chúc 1; xét theo bộ luật gốc có 187 ca BLLĐ 2019, 88 ca BLDS 2015 và 25 ca liên bộ luật). Số điều luật vàng mỗi tình huống trải rộng từ $\mathbf{3}$ đến $\mathbf{22}$ điều, trung bình $\mathbf{5,08}$ điều/tình huống (tổng $1.525$ lượt gán nhãn, gồm $1.259$ điều chính và $266$ điều dẫn chiếu). Đây là phép thử khắt khe nhằm đo lường khả năng mở rộng đa bước, truy vết viện dẫn chéo và chống bỏ sót của các kiến trúc Graph-based RAG.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/fig_corpus_distribution.png}
+\caption{Quy mô kho tri thức 909 điều luật (BLLĐ 2019 và BLDS 2015), cơ cấu tuyển chọn 800 tình huống từ pool 3.938 mẫu và phân phối số lượng điều luật chuẩn (\texttt{gold\_article\_ids}) giữa tập 400 tình huống chuẩn và tập 300 tình huống khó.}
+\label{fig:corpus_distribution}
+\end{figure}
+
+\section{Môi trường, Công cụ và Cấu hình Mô hình}
+\label{sec:exp_env}
+
+Toàn bộ hệ thống \texttt{MY\_LEGAL\_AI} được triển khai và đánh giá cục bộ nhằm đảm bảo quyền riêng tư dữ liệu pháp lý và khả năng tái lập hoàn toàn. Các thành phần công nghệ cốt lõi được cấu hình đồng nhất theo \texttt{src/config.py} và \texttt{requirements.txt}:
+
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Kho lưu trữ Vector (ChromaDB):} Sử dụng độ đo tương đồng Cosine trên hai cơ sở dữ liệu tách biệt: (i) \texttt{chroma} chứa $\mathbf{1.745}$ đoạn văn bản cắt cố định (\texttt{chunk\_size = 500} ký tự, \texttt{chunk\_overlap = 50} ký tự) cho phương pháp nền \textit{Naive Dense RAG}; và (ii) \texttt{chroma\_1} chứa chính xác $\mathbf{909}$ đoạn nguyên vẹn cấp Điều luật (\textit{Article-level}) cho các phương pháp \textit{Hybrid RAG}, \textit{Weighted PPR GraphRAG} và \textit{KG2RAG}.
+    \item \textbf{Chỉ mục Từ khóa Thưa (\texttt{BM25Store}):} Xây dựng bằng \texttt{rank-bm25} (\texttt{BM25Okapi}) kết hợp bộ tách từ tiếng Việt \texttt{underthesea} \cite{underthesea2018} để giữ nguyên các từ ghép pháp lý đặc thù (như \textit{``hợp\_đồng\_lao\_động''}, \textit{``đơn\_phương\_chấm\_dứt''}, \textit{``bồi\_thường\_thiệt\_hại''}).
+    \item \textbf{Đồ thị Tri thức Cấu trúc (\texttt{legal\_kg.pkl}):} Lưu trữ bằng \texttt{NetworkX DiGraph}, gồm $\mathbf{3.489}$ đỉnh phân bổ thành 5 loại: $2$ đỉnh \textit{Law}, $44$ đỉnh \textit{Chapter}, $909$ đỉnh \textit{Article}, $174$ đỉnh \textit{Concept} và $2.360$ đỉnh \textit{Clause}; cùng $\mathbf{10.576}$ cạnh thuộc 6 loại quan hệ: $46$ \texttt{PART\_OF\_LAW}, $907$ \texttt{PART\_OF\_CHAPTER}, $6.180$ \texttt{HAS\_CONCEPT}, $2.360$ \texttt{HAS\_CLAUSE}, $863$ \texttt{NEXT\_IN\_CHAPTER} và $220$ \texttt{REFERENCES} (Hình~\ref{fig:kg_structure}). Trong đó, các điều luật trung tâm có bậc viện dẫn vào (\textit{in-degree}) cao nhất gồm Điều 236 BLDS 2015 ($7$ lần), Điều 3 BLDS 2015 ($6$ lần), Điều 188 BLLĐ 2019 ($6$ lần), Điều 36 BLLĐ 2019 ($5$ lần) và Điều 169 BLLĐ 2019 ($4$ lần).
+    \item \textbf{Đồ thị Bộ ba Tri thức KG2RAG (\texttt{legal\_kg\_triplets.json}):} Bao gồm $\mathbf{1.893}$ bộ ba $(h, r, t)$ trích xuất trên $\mathbf{868/909}$ điều luật (41 điều luật ngắn hoặc mang tính định nghĩa cấu trúc không phát sinh bộ ba).
+    \item \textbf{Mô hình Nhúng, Tái xếp hạng và Sinh văn bản:} Mô hình nhúng đa ngôn ngữ \texttt{BAAI/bge-m3} \cite{chen2024bgem3} (nạp ở độ chính xác bán phần \texttt{FP16} trên GPU CUDA nếu khả dụng, chuẩn hóa vector L2) và mô hình Cross-Encoder \texttt{BAAI/bge-reranker-v2-m3} (\texttt{FP16}, \texttt{max\_length = 512}) được quản lý theo mẫu thiết kế \textit{Singleton Cache} trên VRAM để tái sử dụng giữa các truy vấn. Tầng sinh lập luận sử dụng mô hình \texttt{llama3.1:8b} \cite{dubey2024llama3} chạy cục bộ qua Ollama (\texttt{http://localhost:11434}) với \texttt{temperature = 0.2} và cửa sổ ngữ cảnh \texttt{num\_ctx = 8192}.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/fig_kg_structure.png}
+\caption{Cấu trúc Đồ thị Tri thức Pháp lý \texttt{legal\_kg.pkl} gồm 3.489 đỉnh, 10.576 cạnh theo loại và các điều luật trung tâm có tần suất được viện dẫn (\texttt{REFERENCES}) cao nhất.}
+\label{fig:kg_structure}
+\end{figure}
+
+Bảng~\ref{tab:env_stack} tổng hợp toàn bộ ngăn xếp công nghệ và cấu hình mặc định của hệ thống.
+
+\begin{table}[htbp]
+\centering
+\caption{Thông số kỹ thuật môi trường, thư viện và cấu hình mô hình trong \texttt{MY\_LEGAL\_AI}}
+\label{tab:env_stack}
+{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{3.4cm} L{4.6cm} Y@{}}
+\toprule
+\textbf{Thành phần} & \textbf{Công cụ / Mô hình} & \textbf{Cấu hình triển khai thực tế} \\
+\midrule
+Ngôn ngữ \& Môi trường & Python 3.11+, \texttt{torch} $\ge 2.0$, \texttt{tqdm} & Nạp mô hình GPU \texttt{torch.float16} (FP16) qua Singleton Cache \\
+Vector Store & \texttt{ChromaDB} ($\ge 1.0.0$) & Cosine similarity; \texttt{chroma} (1.745 chunks 500/50) và \texttt{chroma\_1} (909 điều) \\
+Sparse Retriever & \texttt{rank-bm25}, \texttt{underthesea} \cite{underthesea2018} & \texttt{BM25Okapi} trên văn bản tách từ ghép tiếng Việt \\
+Graph Store & \texttt{NetworkX} ($\ge 3.2$) & \texttt{legal\_kg.pkl} (3.489 đỉnh, 10.576 cạnh); \texttt{legal\_kg\_triplets.json} (1.893 bộ ba) \\
+Embedding Model & \texttt{BAAI/bge-m3} \cite{chen2024bgem3} & FP16, \texttt{batch\_size = 16}, \texttt{normalize\_embeddings = True} \\
+Cross-Encoder Reranker & \texttt{BAAI/bge-reranker-v2-m3} & FP16, \texttt{max\_length = 512}, dùng chung qua \texttt{compute\_score} \\
+LLM Generation & \texttt{Ollama} (\texttt{llama3.1:8b}) \cite{dubey2024llama3} & Cục bộ, \texttt{temperature = 0.2}, \texttt{num\_ctx = 8192}, chuẩn IRAC \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\section{Kịch bản Thực nghiệm và Độ đo Đánh giá}
+\label{sec:exp_scenarios_metrics}
+
+\subsection{Bảy cấu hình phương pháp đối sánh}
+\label{subsec:exp_7_methods}
+
+Để trả lời toàn diện bốn câu hỏi nghiên cứu RQ1--RQ4, thực nghiệm đối sánh 7 cấu hình truy xuất đại diện cho bốn thế hệ kiến trúc (từ RAG phẳng đến Đồ thị Cấu trúc và Đồ thị Bộ ba cải tiến), được liệt kê tại Bảng~\ref{tab:exp_7_methods}. Trong tất cả các phép thử, bộ lọc hiệu lực được cố định ở \texttt{filters = \{"status": "active"\}} và danh sách ứng viên trả về được quy đổi về tập mã điều luật duy nhất (\texttt{extract\_\allowbreak unique\_\allowbreak article\_\allowbreak ids}) giữ nguyên thứ hạng xuất hiện đầu tiên.
+
+\begin{table}[htbp]
+\centering
+\caption{Mô tả cấu hình 7 phương pháp truy xuất đưa vào đối sánh thực nghiệm}
+\label{tab:exp_7_methods}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{3.5cm} L{2.8cm} L{3.8cm} Y@{}}
+\toprule
+\textbf{Tên phương pháp} & \textbf{Chỉ mục / Nguồn} & \textbf{Cấu hình chính} & \textbf{Đặc điểm cơ chế} \\
+\midrule
+\textbf{1. Naive Dense} (\texttt{normal}) & \texttt{chroma} (1.745 chunks) & \texttt{bge-m3} Cosine, không rerank & Cắt đoạn cố định 500 ký tự (overlap 50), truy xuất vector đơn thuần \\
+\textbf{2. Hybrid RAG} (\texttt{hard}) & \texttt{chroma\_1} (909 điều) + \texttt{BM25} & $k_{\text{bm25}}=20$, $k_{\text{dense}}=20$, RRF ($k=60$, top $10$) + Cross-Encoder & Bảo toàn toàn vẹn Điều luật, kết hợp từ khóa và ngữ nghĩa rồi tái xếp hạng \\
+\textbf{3. Weighted PPR GraphRAG} (\texttt{graph}) & \texttt{Hybrid} + \texttt{legal\_\allowbreak kg.pkl} & Seed $k=5$, PPR $\alpha=0,85$, mở rộng 8 điều, bung khoản $\ge 2$, $\beta=0,15$ & Lan truyền Personalized PageRank có trọng số kết hợp tái xếp hạng cấp Khoản và nâng cấp Điều \\
+\textbf{4. KG2 Baseline}\newline(\texttt{orig\_\allowbreak break}) & \texttt{chroma\_1} + bộ ba $(h,r,t)$ & Seed Dense $k=12$, đồ thị mặc định, \texttt{wcc\_mst}, \texttt{gt\_\allowbreak topk\_\allowbreak rerank} & Nguyên bản KG2RAG: WCC + MST + dừng cứng ngay khi đủ $K$ phần tử \\
+\textbf{5. KG2 Control}\newline(\texttt{Hybrid+\allowbreak 1hop+\allowbreak Flat}) & \texttt{chroma\_1} + \texttt{BM25} + bộ ba & Seed Hybrid $k=12$, mở rộng 1-hop, \texttt{flat\_all} + \texttt{flat\_\allowbreak rerank} & Mở rộng đồ thị 1-hop từ tập hạt giống Hybrid rồi tái xếp hạng phẳng toàn bộ ứng viên \\
+\textbf{6. KG2 PA1}\newline(\texttt{Hybrid+\allowbreak Louvain+\allowbreak Margin}) & \texttt{chroma\_1} + \texttt{BM25} + bộ ba & Seed Hybrid $k=12$, đồ thị mặc định, \texttt{hub\_\allowbreak louvain\_\allowbreak mst}, \texttt{margin\_\allowbreak rerank} & Loại đỉnh Hub tạm thời, tách cụm lớn bằng Louvain + MST, chọn lọc theo biên độ \\
+\textbf{7. KG2 PA2}\newline(\texttt{Hybrid+\allowbreak TagRel+\allowbreak Margin}) & \texttt{chroma\_1} + \texttt{BM25} + bộ ba & Seed Hybrid $k=12$, \texttt{tag\_\allowbreak rel\_\allowbreak graph}, \texttt{wcc\_mst}, \texttt{margin\_\allowbreak rerank} & Tách đỉnh Hub theo nhãn \texttt{art\_tags}, trọng số cạnh theo quan hệ + nhãn IDF, chọn theo biên độ \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\subsection{Hệ thống độ đo đánh giá định lượng}
+\label{subsec:exp_metrics}
+
+Dựa trên cài đặt chính thức trong \texttt{src/evaluation/metrics.py}, với mỗi câu hỏi tình huống $q$, gọi $\mathcal{G}(q)$ là tập điều luật chuẩn (\textit{gold articles}) cần thiết để giải quyết tình huống, $y_d \in \{1, 2\}$ là nhãn mức độ liên quan trong \texttt{relevance\_grades} ($y_d = 2$ cho điều luật chính, $y_d = 1$ cho điều dẫn chiếu, mặc định $y_d = 1$ nếu $d \in \mathcal{G}(q)$ và $y_d = 0$ nếu $d \notin \mathcal{G}(q)$), và $\mathcal{R}_K(q) = (d_1, \dots, d_K)$ là danh sách có thứ tự gồm tối đa $K$ điều luật duy nhất đứng đầu mà hệ thống trả về tại các ngưỡng $K \in \{3, 5, 10\}$. Chất lượng truy xuất được đo qua hệ thống các chỉ số dưới đây (khi báo cáo toàn tập, mỗi chỉ số lấy giá trị trung bình cộng trên tất cả các tình huống):
+
+\begin{itemize}[leftmargin=6mm, itemsep=3pt]
+    \item \textbf{FullSet@K (\texttt{Full@K}):}
+    \begin{equation}
+        \text{Full@K}(q) = \mathbb{I}\!\left(\mathcal{G}(q) \subseteq \mathcal{R}_K(q)\right)
+    \end{equation}
+    \noindent\textbf{Trong đó:} $\mathcal{G}(q) \subseteq \mathcal{R}_K(q)$ biểu thị \textit{toàn bộ} các điều luật chuẩn đều nằm gọn trong Top-$K$ trả về.\\
+    \noindent\textbf{Ý nghĩa:} Độ đo khắt khe nhất trong tư vấn pháp lý đa điều luật --- phản ánh tỷ lệ vụ việc mà hệ thống cấp đủ $100\%$ căn cứ pháp lý (kể cả điều dẫn chiếu) để LLM không bỏ sót chế tài.
+
+    \item \textbf{Recall@K, Precision@K và F1@K:}
+    \begin{gather}
+        \text{Recall@K}(q) = \frac{|\mathcal{R}_K(q) \cap \mathcal{G}(q)|}{|\mathcal{G}(q)|}, \qquad \text{Precision@K}(q) = \frac{|\mathcal{R}_K(q) \cap \mathcal{G}(q)|}{K}, \\
+        \text{F1@K}(q) = \frac{2 \cdot \text{Precision@K}(q) \cdot \text{Recall@K}(q)}{\text{Precision@K}(q) + \text{Recall@K}(q)}
+    \end{gather}
+    \noindent\textbf{Trong đó:} $|\mathcal{G}(q)|$ là tổng số điều luật chuẩn của tình huống $q$; $K$ là số lượng kết quả hệ thống trả về ở ngưỡng đang xét.\\
+    \noindent\textbf{Ý nghĩa:} \texttt{Recall@K} đo mức độ \textit{đầy đủ} (tìm được bao nhiêu phần trăm điều đúng trên tổng số điều cần tìm); \texttt{Precision@K} đo độ \textit{tinh sạch} (trong $K$ kết quả có bao nhiêu phần trăm thực sự hữu ích, càng ít điều nhiễu càng cao); \texttt{F1@K} là trung bình điều hòa cân bằng giữa hai đại lượng trên. (Lưu ý: với bài toán dễ chỉ có $1\text{--}2$ điều chuẩn nhưng xét ở $K = 10$, \texttt{Precision@10} tự nhiên nhỏ vì mẫu số là $10$.)
+
+    \item \textbf{Normalized Discounted Cumulative Gain (\texttt{NDCG@K}):}
+    \begin{equation}
+        \text{DCG@K}(q) = \sum_{i=1}^{K} \frac{2^{y_{d_i}} - 1}{\log_2(i + 1)}, \qquad \text{NDCG@K}(q) = \frac{\text{DCG@K}(q)}{\text{IDCG@K}(q)}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $y_{d_i} \in \{0, 1, 2\}$ là điểm liên quan của điều luật đứng ở hạng $i$; tử số $2^{y_{d_i}} - 1$ thưởng mạnh cho điều luật chính ($y = 2 \to 3$ điểm) hơn điều dẫn chiếu ($y = 1 \to 1$ điểm) và $0$ cho điều sai; mẫu số $\log_2(i + 1)$ là hệ số chiết khấu vị trí (điều đúng xếp càng thấp càng bị trừ điểm nhiều); và $\text{IDCG@K}(q)$ là giá trị $\text{DCG@K}$ lý tưởng lớn nhất đạt được nếu sắp xếp hoàn hảo các điều chuẩn lên đầu danh sách.\\
+    \noindent\textbf{Ý nghĩa:} $\text{NDCG@K} \in [0, 1]$ là thước đo tổng hợp khắt khe nhất về \textit{cả thứ hạng lẫn mức độ quan trọng} của từng điều luật truy xuất được.
+
+    \item \textbf{Avg Latency (ms):} Thời gian thực thi truy xuất trung bình (mili-giây) trên mỗi truy vấn, đo bằng đồng hồ độ phân giải cao \texttt{time.perf\_counter()} (chỉ tính pha truy xuất, không tính thời gian sinh câu trả lời của LLM).
+\end{itemize}
+
+\section{Quy trình Triển khai Hệ thống}
+\label{sec:exp_deployment}
+
+Quy trình triển khai phần mềm trong \texttt{MY\_LEGAL\_AI} được tổ chức thành ba pha tách biệt rõ ràng giữa xử lý ngoại tuyến (\textit{offline}), đánh giá tái lập (\textit{benchmarking}) và phục vụ hỏi -- đáp tương tác (\textit{inference}):
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Pha 1 -- Lập chỉ mục ngoại tuyến (\texttt{scripts/\allowbreak build\_\allowbreak indexes.py}):} Lệnh \texttt{python scripts/\allowbreak build\_\allowbreak indexes.py --all} thực thi tuần tự: gộp kho văn bản gốc thành \texttt{articles\_\allowbreak merged.json} (909 điều luật), tạo chỉ mục từ khóa thưa \texttt{BM25Store} (\texttt{bm25\_\allowbreak index.pkl}), dựng Đồ thị Tri thức \texttt{NetworkXGraphStore} (\texttt{legal\_\allowbreak kg.pkl}: 3.489 đỉnh, 10.576 cạnh), và nạp vector nhúng \texttt{BAAI/bge-m3} vào hai kho ChromaDB \texttt{chroma\_1} (909 chunk cấp Điều) và \texttt{chroma} (1.745 chunk kích thước cố định 500 ký tự).
+    \item \textbf{Pha 2 -- Thực nghiệm tái lập qua hệ thống Notebooks:} Quá trình đánh giá được tự động hóa qua \texttt{src/\allowbreak evaluation/\allowbreak runner.py} (hỗ trợ cơ chế \texttt{resume} lưu từng dòng \texttt{.jsonl}) và 5 notebook chuyên biệt: \texttt{01\_\allowbreak rag\_\allowbreak normal.ipynb} (Naive Dense), \texttt{02\_\allowbreak rag\_\allowbreak hard.ipynb} (Hybrid RAG), \texttt{03\_\allowbreak graph\_\allowbreak rag.ipynb} (Weighted PPR GraphRAG), \texttt{04\_\allowbreak benchmark.ipynb} (đối chiếu định tính trường hợp điển hình) và \texttt{05\_\allowbreak kg2rag.ipynb} (tinh chỉnh lưới siêu tham số Margin Pruning trên 80 ca và đánh giá 4 chiến lược KG2RAG trên bộ 400 chuẩn và 300 khó).
+    \item \textbf{Pha 3 -- Triển khai giao diện hỏi -- đáp CLI (\texttt{scripts/ask.py}):} Người dùng hoặc chuyên viên pháp lý khởi chạy hệ thống tương tác bằng lệnh \texttt{python scripts/ask.py --mode <mode> --top-k 5} (hỗ trợ 4 chế độ \texttt{normal}, \texttt{hard}, \texttt{graph}, \texttt{kg2rag}). Hệ thống chỉ nạp mô hình nhúng và Cross-Encoder một lần duy nhất vào bộ nhớ, sau đó điều phối qua \texttt{LegalRAGPipeline} để truy xuất, định dạng ngữ cảnh phân cấp Chương/Điều qua \texttt{ContextFormatter} và gọi \texttt{OllamaClient} (\texttt{llama3.1:8b}) sinh câu trả lời theo chuẩn IRAC.
+\end{enumerate}

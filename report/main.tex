@@ -1,0 +1,299 @@
+\documentclass[11pt,a4paper]{report}
+
+% ==============================================================================
+% 1. FONT & NGÔN NGỮ (XeLaTeX / LuaLaTeX / pdfLaTeX tương thích Tiếng Việt)
+% ==============================================================================
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}
+  \setsansfont[Scale=MatchLowercase]{Arial}
+  \setmonofont[Scale=MatchLowercase]{Consolas}
+\else\ifLuaTeX
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}
+  \setsansfont[Scale=MatchLowercase]{Arial}
+  \setmonofont[Scale=MatchLowercase]{Consolas}
+\else
+  \usepackage[utf8]{inputenc}
+  \usepackage[vietnamese]{babel}
+  \usepackage[T5,T1]{fontenc}
+  \usepackage{mathptmx}
+\fi\fi
+
+\AtBeginDocument{
+  \renewcommand{\contentsname}{Mục lục}
+  \renewcommand{\listfigurename}{Danh mục Hình vẽ}
+  \renewcommand{\listtablename}{Danh mục Bảng biểu}
+  \renewcommand{\tablename}{Bảng}
+  \renewcommand{\figurename}{Hình}
+  \renewcommand{\bibname}{Tài liệu tham khảo}
+  \renewcommand{\chaptername}{Chương}
+  \renewcommand{\appendixname}{Phụ lục}
+}
+
+% ==============================================================================
+% 2. BỐ CỤC TRANG, BẢNG BIỂU & TOÁN HỌC
+% ==============================================================================
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{Z}{>{\centering\arraybackslash}X}
+\usepackage[top=2.0cm,bottom=2.0cm,left=2.4cm,right=1.9cm]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{pdflscape}
+\usepackage{needspace}
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=2pt,parsep=0pt}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{etoolbox}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc, fit}
+
+\usepackage[hidelinks]{hyperref}
+\def\UrlBreaks{\do\/\do-\do.\do_\do:}
+
+% ==============================================================================
+% 3. HEADER / FOOTER & KIỂM SOÁT TRÌNH BÀY HỌC THUẬT
+% ==============================================================================
+\setlength{\headheight}{14.5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{Báo cáo Hệ thống Hỏi -- Đáp Pháp lý Việt Nam (\texttt{MY\_LEGAL\_AI})}}
+\fancyhead[R]{\small\textit{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\chaptermark}[1]{\markboth{Chương \thechapter. #1}{}}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.80}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\patchcmd{\l@chapter}{1.0em}{0.02em}{}{}
+\makeatother
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\emergencystretch}{2.0em}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\linespread{1.08}
+
+\titleformat{\chapter}[hang]
+  {\normalfont\Large\bfseries\raggedright}{CHƯƠNG \thechapter.}{0.6em}{\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{-16pt}{8pt}
+
+\titleformat{\section}
+  {\normalfont\large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}
+  {\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries\itshape}{\thesubsubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt plus 2pt minus 2pt}{3pt plus 1pt minus 1pt}
+\titlespacing*{\subsection}{0pt}{4pt plus 1pt minus 1pt}{2pt plus 1pt minus 1pt}
+\pretocmd{\section}{\FloatBarrier\needspace{4\baselineskip}}{}{}
+
+% ==============================================================================
+% 4. HỘP KHUNG ĐƠN SẮC & MÃ NGUỒN (ĐỒNG BỘ PHONG CÁCH PROJECT I)
+% ==============================================================================
+\newtcolorbox{monobox}[1][]{
+  breakable,
+  colback=white,
+  colframe=black,
+  fontupper=\small,
+  fonttitle=\bfseries,
+  coltitle=black,
+  colbacktitle=white,
+  title=#1,
+  boxrule=0.8pt,
+  arc=0mm,
+  left=3mm, right=3mm, top=1.3mm, bottom=1.3mm
+}
+
+\lstdefinestyle{codebox}{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{black},
+  backgroundcolor=\color{white},
+  columns=fullflexible,
+  keepspaces=true
+}
+
+% ==============================================================================
+% 5. NỘI DUNG BÁO CÁO
+% ==============================================================================
+\begin{document}
+
+% ------------------------------------------------------------------------------
+% TRANG BÌA (COVER PAGE)
+% ------------------------------------------------------------------------------
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture, overlay]
+  \draw[line width=1.6pt]
+    ($(current page.north west) + (1.6cm,-1.6cm)$) rectangle
+    ($(current page.south east) + (-1.6cm,1.6cm)$);
+  \draw[line width=0.5pt]
+    ($(current page.north west) + (1.78cm,-1.78cm)$) rectangle
+    ($(current page.south east) + (-1.78cm,1.78cm)$);
+\end{tikzpicture}
+
+\begin{center}
+  \vspace*{0.4cm}
+  {\large \textbf{DỰ ÁN NGHIÊN CỨU VÀ TRIỂN KHAI HỆ THỐNG}}\\[0.18cm]
+  {\large \textbf{TRỢ LÝ PHÁP LÝ VIỆT NAM (\texttt{MY\_LEGAL\_AI})}}\\[0.5cm]
+  \rule{6.5cm}{0.6pt}\\[1.4cm]
+
+  {\Large \textbf{BÁO CÁO NGHIÊN CỨU KHOA HỌC VÀ TRIỂN KHAI}}\\[1.4cm]
+
+  \rule{\textwidth}{1.0pt}\\[0.55cm]
+  {\LARGE \textbf{HỆ THỐNG HỎI -- ĐÁP VÀ PHÂN TÍCH TÌNH HUỐNG\\[0.2cm]
+  PHÁP LÝ VIỆT NAM DỰA TRÊN ĐỒ THỊ TRI THỨC}}\\[0.35cm]
+  {\large \textbf{(Legal Hybrid GraphRAG $\times$ KG2RAG + Lập luận IRAC)}}\\[0.45cm]
+  {\normalsize \textit{Vietnamese Legal Question Answering and Case Analysis System\\
+  (Legal Hybrid GraphRAG \& KG2RAG with IRAC Reasoning)}}\\[0.35cm]
+  \rule{\textwidth}{1.0pt}\\[1.6cm]
+
+  \begin{tabular}{@{}r@{\hspace{0.5cm}}L{9.2cm}@{}}
+    \textbf{Phạm vi pháp lý:} & Bộ luật Dân sự 2015 (\texttt{91/2015/QH13}) \& Bộ luật Lao động 2019 (\texttt{45/2019/QH14}) \\[0.24cm]
+    \textbf{Phân hệ dữ liệu:} & Kho tri thức chuẩn hóa 909 điều luật \& tập tình huống thực tế (\texttt{ML}) \\[0.24cm]
+    \textbf{Kiến trúc truy xuất:} & Naive Dense, Hybrid RAG, Weighted PPR GraphRAG, KG2RAG (PA1/PA2) \\[0.24cm]
+    \textbf{Mô hình ngôn ngữ:} & \texttt{llama3.1:8b} (Ollama cục bộ) theo chuẩn lập luận IRAC \\[0.24cm]
+    \textbf{Tập đánh giá:} & 400 tình huống chuẩn \& 300 tình huống khó đa điều luật \\
+  \end{tabular}
+
+  \vfill
+  {\normalsize \textbf{Hà Nội, tháng 12 năm 2026}}
+  \vspace*{0.4cm}
+\end{center}
+\end{titlepage}
+
+% ------------------------------------------------------------------------------
+% PHẦN MỞ ĐẦU (FRONT MATTER)
+% ------------------------------------------------------------------------------
+\pagenumbering{roman}
+\pagestyle{plain}
+
+\chapter*{Tóm tắt}
+\addcontentsline{toc}{chapter}{Tóm tắt}
+
+{\small\linespread{1.06}\selectfont
+\noindent\textbf{Tóm tắt:} Trong lĩnh vực hỏi -- đáp pháp luật Việt Nam, các mô hình ngôn ngữ lớn (LLM) thuần túy thường mắc hiện tượng ảo giác trích dẫn điều luật, nhầm lẫn văn bản hết hiệu lực và suy luận rời rạc khi tình huống đòi hỏi tổng hợp nhiều điều khoản liên kết chéo. Báo cáo này trình bày quá trình nghiên cứu, thiết kế và đánh giá thực nghiệm hệ thống hỏi -- đáp và phân tích tình huống pháp lý Việt Nam \texttt{MY\_LEGAL\_AI} trên kho tri thức chuẩn hóa gồm $909$ điều luật đang có hiệu lực thuộc Bộ luật Dân sự 2015 ($689$ điều) và Bộ luật Lao động 2019 ($220$ điều), vận hành hoàn toàn cục bộ.
+
+Trọng tâm của báo cáo là lộ trình tiến hóa thuật toán truy xuất qua \textbf{bốn thế hệ kiến trúc}: (1) \textbf{RAG cơ bản (\textit{Naive Dense RAG})} dùng phân đoạn cố định $500$ ký tự và tương đồng Cosine với \texttt{BAAI/bge-m3}; (2) \textbf{RAG nâng cao (\textit{Hybrid RAG})} bảo toàn trọn vẹn cấu trúc Điều luật, kết hợp tìm kiếm từ khóa tiếng Việt \texttt{BM25Okapi} với tìm kiếm ngữ nghĩa dày qua \textit{Reciprocal Rank Fusion} (RRF) và tái xếp hạng bằng Cross-Encoder \texttt{BAAI/bge-reranker-v2-m3}; (3) \textbf{Weighted PPR Clause-Level GraphRAG} xây dựng Đồ thị Tri thức Cấu trúc Pháp lý ($3.489$ đỉnh, $10.576$ cạnh), sử dụng lan truyền \textit{Weighted Personalized PageRank} (PPR) kèm trọng số độ hiếm \textit{Log-IDF}, bung ứng viên xuống cấp Khoản nhằm khắc phục giới hạn cắt cụt $512$ token và tự động nâng cấp lên cấp Điều khi nhiều khoản cùng đạt ngưỡng cao; và (4) \textbf{KG2RAG cải tiến} trên đồ thị bộ ba tri thức $(h, r, t)$ với các cải tiến hạt giống lai (\textit{Hybrid Seed}), tách đỉnh bậc cao kết hợp phân rã cộng đồng Louvain và cây khung cực đại (\texttt{hub\_louvain\_mst}), đồ thị liên kết nhãn ngữ nghĩa (\texttt{tag\_rel\_graph}) cùng cơ chế chọn lọc biên độ động (\texttt{margin\_rerank}). Ngữ cảnh truy xuất có cấu trúc phân cấp sau đó được truyền cho mô hình cục bộ \texttt{llama3.1:8b} để sinh lập luận minh bạch theo chuẩn \textbf{IRAC} (\textit{Issue -- Rule -- Application -- Conclusion}).
+
+Các thực nghiệm định lượng trên hai bộ benchmark gồm $400$ tình huống chuẩn và $300$ tình huống khó đa điều luật khẳng định bước tiến rõ rệt về độ chính xác, độ bao phủ trọn bộ điều luật và chất lượng lập luận của các phương pháp đề xuất. Toàn bộ công thức toán học, quy trình thuật toán và các quyết định thiết kế đều được giải thích chi tiết kèm ví dụ minh họa và phân tích đánh đổi độ chính xác -- độ trễ.
+
+\smallskip
+\noindent\textbf{Từ khóa:} Hỏi -- Đáp Pháp lý Việt Nam, Retrieval-Augmented Generation (RAG), Hybrid Search, Đồ thị Tri thức Pháp lý, Weighted Personalized PageRank, KG2RAG, Bộ luật Dân sự 2015, Bộ luật Lao động 2019, Lập luận IRAC.
+}
+
+\clearpage
+{\footnotesize\linespread{0.92}\selectfont
+\tableofcontents
+}
+\clearpage
+
+\phantomsection
+\addcontentsline{toc}{chapter}{Danh mục Hình vẽ}
+\listoffigures
+{\let\clearpage\relax\let\cleardoublepage\relax\vspace{10pt}
+\phantomsection
+\addcontentsline{toc}{chapter}{Danh mục Bảng biểu}
+\listoftables}
+\clearpage
+
+\chapter*{Danh mục Thuật ngữ và Chữ viết tắt}
+\addcontentsline{toc}{chapter}{Danh mục Thuật ngữ và Chữ viết tắt}
+
+\begin{table}[H]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{2.8cm} L{5.2cm} Y@{}}
+\toprule
+\textbf{Ký hiệu / Thuật ngữ} & \textbf{Tên đầy đủ (Tiếng Anh / Việt)} & \textbf{Giải nghĩa trong Báo cáo} \\
+\midrule
+\textbf{BLDS / BLLĐ} & Bộ luật Dân sự 2015 / Bộ luật Lao động 2019 & Hai bộ luật trụ cột gồm $689$ điều (\texttt{91/2015/QH13}) và $220$ điều (\texttt{45/2019/QH14}), tổng cộng $909$ điều luật \\
+\textbf{VBPL} & Cơ sở Dữ liệu Quốc gia về Văn bản Pháp luật & Cổng thông tin pháp luật chính thức của Bộ Tư pháp (\texttt{vbpl.vn}) \\
+\textbf{RAG} & Retrieval-Augmented Generation & Kiến trúc tạo sinh tăng cường truy xuất ngữ cảnh từ kho văn bản chuẩn \\
+\textbf{IRAC} & Issue -- Rule -- Application -- Conclusion & Chuẩn cấu trúc lập luận pháp lý bốn bước (Vấn đề -- Quy phạm -- Áp dụng -- Kết luận) \\
+\textbf{BM25} & Best Matching 25 (Okapi BM25) & Thuật toán tìm kiếm từ khóa thưa dựa trên tần suất từ ghép tiếng Việt \\
+\textbf{BGE-M3} & BAAI General Embedding M3 & Mô hình nhúng vector dày đa ngữ ($1024$ chiều) và mô hình tái xếp hạng Cross-Encoder \\
+\textbf{RRF} & Reciprocal Rank Fusion & Thuật toán hợp nhất danh sách xếp hạng không phụ thuộc thang đo điểm thô \\
+\textbf{IDF / Log-IDF} & Inverse Document Frequency & Trọng số độ hiếm dùng kìm nhiễu các khái niệm/nhãn phổ biến trong đồ thị \\
+\textbf{PPR} & Personalized PageRank & Thuật toán lan truyền điểm cá nhân hóa từ tập điều luật hạt giống trên đồ thị \\
+\textbf{KG2RAG} & Knowledge Graph-Guided RAG & Khung truy xuất và tái xếp hạng cụm ngữ cảnh dựa trên đồ thị bộ ba $(h, r, t)$ \\
+\textbf{WCC / MST} & Weakly Connected Components / Maximum Spanning Tree & Thành phần liên thông yếu và cây khung cực đại dùng gom cụm ứng viên KG2RAG \\
+\textbf{Louvain} & Thuật toán phát hiện cộng đồng Louvain & Tối ưu hóa hàm Modularity $Q$ để tách siêu cụm lớn thành các tiểu cụm gọn chủ đề \\
+\textbf{PII / KCS} & Personally Identifiable Information / Kiểm tra chất lượng & Ẩn danh thông tin cá nhân và kiểm định toàn vẹn dữ liệu 6 bước (SHA-256) \\
+\textbf{LLM / FP16} & Large Language Model / Half-Precision Floating Point & Mô hình ngôn ngữ lớn cục bộ (\texttt{llama3.1:8b}) và suy luận độ chính xác bán đơn \\
+\textbf{Full / Recall / NDCG} & FullSet@K, Recall@K, NDCG@K & Các độ đo chuẩn đánh giá độ bao phủ trọn bộ, độ phủ hồi tưởng và chất lượng xếp hạng Top-$K$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ------------------------------------------------------------------------------
+% NỘI DUNG CHÍNH (ĐÁNH SỐ TRANG Ả RẬP)
+% ------------------------------------------------------------------------------
+\clearpage
+\pagenumbering{arabic}
+\pagestyle{fancy}
+
+\input{chapters/ch01_introduction}
+\input{chapters/ch02_related_work}
+\input{chapters/ch03_methodology}
+\input{chapters/ch04_experiments}
+\input{chapters/ch05_results}
+\input{chapters/ch06_conclusion}
+
+% ------------------------------------------------------------------------------
+% TÀI LIỆU THAM KHẢO
+% ------------------------------------------------------------------------------
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{\bibname}
+\bibliographystyle{ieeetr}
+\bibliography{references}
+
+% ------------------------------------------------------------------------------
+% PHỤ LỤC KỸ THUẬT
+% ------------------------------------------------------------------------------
+\clearpage
+\appendix
+\setcounter{chapter}{1}
+\setcounter{section}{0}
+\setcounter{table}{0}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\thetable}{PL.\arabic{table}}
+\phantomsection
+\chapter*{Phụ lục Kỹ thuật}
+\addcontentsline{toc}{chapter}{Phụ lục Kỹ thuật}
+\markboth{Phụ lục Kỹ thuật}{}
+\input{chapters/appendix}
+
+\end{document}

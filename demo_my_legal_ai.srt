@@ -1,0 +1,59 @@
+1
+00:00:03,600 --> 00:00:08,201
+Giao diện Web Demo MY_LEGAL_AI — kết nối trực tiếp kho
+909 điều luật hiện hành và mô hình llama3.1:8b cục bộ.
+
+2
+00:00:08,381 --> 00:00:15,654
+Hỗ trợ hoán đổi trực tiếp 4 thế hệ truy xuất: Naive
+RAG, Hybrid RAG, KG2RAG và Weighted PPR GraphRAG.
+
+3
+00:00:15,834 --> 00:00:20,920
+Thử nghiệm tình huống thực tế: Sa thải không báo trước 30
+ngày ở chế độ GraphRAG (Top-5, lọc điều luật còn hiệu lực).
+
+4
+00:00:21,100 --> 00:00:23,748
+Hệ thống đang truy xuất đồ thị Weighted PPR cấp Khoản
+và sinh lập luận IRAC cục bộ bằng llama3.1:8b...
+
+5
+00:00:23,928 --> 00:00:34,373
+Kết quả lập luận chuẩn IRAC gồm 4 phần (Issue – Rule –
+Application – Conclusion), trích dẫn đúng căn cứ pháp lý.
+
+6
+00:00:34,553 --> 00:00:43,092
+Cột phải liệt kê đầy đủ các điều luật liên quan kèm nhãn vai
+trò đồ thị (Điều chính, Dẫn chiếu/Mở rộng) và điểm xếp hạng.
+
+7
+00:00:43,272 --> 00:00:48,435
+Nhấn "Xem toàn văn" để đối chiếu nguyên văn từng
+Khoản và đoạn trích đã đưa vào ngữ cảnh LLM.
+
+8
+00:00:48,615 --> 00:00:59,513
+Hỗ trợ nhảy trực tiếp sang các điều luật viện dẫn
+chéo trên Đồ thị Tri thức và quay lại dễ dàng.
+
+9
+00:00:59,693 --> 00:01:03,420
+Đổi sang phương pháp Hybrid RAG (BM25 + Dense bge-m3 +
+RRF + Cross-Encoder) và chạy lại ngay trên cùng câu hỏi.
+
+10
+00:01:03,600 --> 00:01:06,201
+Đang chạy lại câu hỏi bằng Hybrid RAG để so sánh kết quả và độ trễ...
+
+11
+00:01:06,381 --> 00:01:12,951
+Lịch sử phiên làm việc lưu lại các lần thử nghiệm,
+giúp chuyển đổi và so sánh nhanh giữa các phương pháp.
+
+12
+00:01:13,131 --> 00:01:34,388
+Tích hợp công cụ Tra cứu toàn văn 909 điều luật theo
+số điều, từ khóa và bộ luật (BLDS 2015 & BLLĐ 2019).
+

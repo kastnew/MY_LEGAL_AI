@@ -1,0 +1,689 @@
+\chapter{Phương pháp đề xuất và Thuật toán}
+\label{ch:method}
+
+Chương này là trọng tâm kỹ thuật của báo cáo, trình bày chi tiết kiến trúc phần mềm hợp nhất và bốn thế hệ thuật toán truy xuất trong hệ thống \texttt{MY\_LEGAL\_AI}: (1) RAG cơ bản (Naive Dense RAG), (2) RAG nâng cao (Hybrid RAG), (3) Đồ thị Tri thức Cấu trúc (Weighted PPR Clause-Level GraphRAG) và (4) KG2RAG cải tiến trên đồ thị bộ ba tri thức $(h, r, t)$. Mọi công thức toán học đều đi kèm phần giải thích ký hiệu, ý nghĩa trực quan và ví dụ minh họa cụ thể. (Quy trình thu thập, chuẩn hóa văn bản, ẩn danh PII và kiểm định chất lượng KCS dữ liệu nguồn được trình bày tách biệt ở Chương~\ref{ch:experiments} để giữ mạch kỹ thuật rõ ràng.)
+
+\section{Ý tưởng cốt lõi và Kiến trúc Tổng thể Hệ thống}
+\label{sec:method_arch}
+
+Ý tưởng chủ đạo của đề tài là kết hợp tính chính xác xác định của cấu trúc pháp lý Việt Nam với khả năng mở rộng liên kết đa chiều của Đồ thị Tri thức và năng lực hiểu ngữ nghĩa sâu của các mô hình Bi-Encoder/Cross-Encoder đa ngữ. Về thiết kế phần mềm, hệ thống được module hóa hướng giao diện xoay quanh ba lớp trừu tượng: \texttt{BaseChunker} (phân đoạn văn bản), \texttt{BaseGraphStore} (quản lý đồ thị) và \texttt{BaseRetriever} (truy xuất). Lớp điều phối trung tâm \texttt{LegalRAGPipeline} nhận vào một thể hiện bất kỳ kế thừa \texttt{BaseRetriever} --- tương ứng với một trong bốn thế hệ kiến trúc (Naive Dense RAG, Hybrid RAG, Weighted PPR GraphRAG hoặc KG2RAG cải tiến) --- để thực thi chu trình khép kín từ truy vấn $q$ qua bộ định dạng ngữ cảnh \texttt{ContextFormatter} tới mô hình \texttt{llama3.1:8b} sinh lập luận chuẩn IRAC, bảo đảm sự công bằng tuyệt đối khi hoán đổi và đối sánh các thế hệ thuật toán.
+
+Hình~\ref{fig:arch_pipeline} minh họa kiến trúc tổng thể gồm pha lập chỉ mục đa tầng ngoại tuyến (\textit{Offline Multi-Indexing}) và pha truy xuất -- sinh lập luận trực tuyến (\textit{Online LegalRAGPipeline}) với bốn nhánh \texttt{BaseRetriever} hoán đổi được.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    font=\small\sffamily,
+    box/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.7pt,
+        fill=white, align=center, minimum height=0.95cm, inner sep=4.5pt
+    },
+    store/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.7pt,
+        fill=black!5, align=center, text width=4.0cm, minimum height=1.1cm, inner sep=4pt
+    },
+    gen/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.75pt,
+        fill=white, align=center, text width=4.0cm, minimum height=1.45cm, inner sep=4pt
+    },
+    arrow/.style={-{Latex[length=2.1mm,width=1.5mm]}, thick, color=black},
+    darrow/.style={-{Latex[length=1.9mm,width=1.4mm]}, dashed, thick, color=black!75}
+]
+
+% --- PHA 1: OFFLINE MULTI-INDEXING ---
+\node[box, fill=black!5, text width=5.0cm] (raw) at (2.4, 0) {Kho luật chuẩn hóa (\texttt{status="active"})\\909 Điều (BLDS 2015 \& BLLĐ 2019)};
+\node[box, text width=6.6cm] (prep) at (11.2, 0) {Phân đoạn \& Trích xuất ngoại tuyến\\\texttt{FixedSize} / \texttt{ArticleChunker} $\bullet$ \texttt{underthesea} + Regex / LLM};
+
+\draw[arrow] (raw) -- (prep);
+
+\node[store] (s1) at (0.0, -2.15) {\textbf{ChromaDB \texttt{chroma}}\\1.745 mảnh (\texttt{bge-m3})};
+\node[store] (s2) at (4.8, -2.15) {\textbf{\texttt{BM25Store} \& \texttt{chroma\_1}}\\909 Điều tách từ / vector};
+\node[store] (s3) at (9.6, -2.15) {\textbf{Đồ thị cấu trúc}\\\texttt{legal\_kg.pkl} ($3.489$ đỉnh)};
+\node[store] (s4) at (14.4, -2.15) {\textbf{Đồ thị bộ ba}\\\texttt{legal\_kg\_\allowbreak triplets.json}};
+
+\draw[arrow] (prep.south) -- ++(0,-0.25) -| (s1.north);
+\draw[arrow] (prep.south) -- ++(0,-0.25) -| (s2.north);
+\draw[arrow] (prep.south) -- ++(0,-0.25) -| (s3.north);
+\draw[arrow] (prep.south) -- ++(0,-0.25) -| (s4.north);
+
+\node[draw=black!65, dashed, rounded corners=2mm, inner xsep=9pt, inner ysep=10pt,
+      fit=(raw)(prep)(s1)(s4),
+      label={[font=\footnotesize\bfseries\sffamily, fill=white, inner sep=2pt]above:PHA 1: OFFLINE MULTI-INDEXING}] (phase1) {};
+
+% --- PHA 2: ONLINE LEGALRAGPIPELINE ---
+\node[box, fill=black!5, text width=3.2cm, inner sep=5pt] (query) at (-4.3, -3.85) {Truy vấn $q$\\(\texttt{status="active"})};
+
+\node[gen] (g1) at (0.0, -5.35) {\textbf{Thế hệ 1: Naive Dense}\\\texttt{DenseRetriever}\\Top-$K$ Cosine (\texttt{chroma})};
+\node[gen] (g2) at (4.8, -5.35) {\textbf{Thế hệ 2: Hybrid RAG}\\\texttt{BM25} + \texttt{Dense} $\to$ RRF\\Cross-Encoder ($512$ tok)};
+\node[gen] (g3) at (9.6, -5.35) {\textbf{Thế hệ 3: Weighted PPR}\\\texttt{Hybrid Seed} $\to$ PPR ($\alpha=0{,}85$)\\Clause Rerank + Promote};
+\node[gen] (g4) at (14.4, -5.35) {\textbf{Thế hệ 4: KG2RAG cải tiến}\\\texttt{Hybrid Seed} $\to$ $1$-hop\\PA1/PA2 + Margin Pruning};
+
+% Dashed data connections from offline stores to 4 retrievers
+\draw[darrow] (s1.south) -- (g1.north);
+\draw[darrow] (s2.south) -- (g2.north);
+\draw[darrow] (s2.south) -- ++(0,-0.45) -| ([xshift=0.75cm]g3.north);
+\draw[darrow] (s2.south) -- ++(0,-0.45) -| ([xshift=0.75cm]g4.north);
+\draw[darrow] (s3.south) -- (g3.north);
+\draw[darrow] (s4.south) -- (g4.north);
+
+% Solid query distribution bus
+\draw[arrow] (query.east) -| ([xshift=-0.85cm]g1.north);
+\draw[arrow] (query.east) -| ([xshift=-0.85cm]g2.north);
+\draw[arrow] (query.east) -| ([xshift=-0.85cm]g3.north);
+\draw[arrow] (query.east) -| ([xshift=-0.85cm]g4.north);
+
+% BaseRetriever interface box wrapping all 4 generations
+\node[draw=black, line width=0.8pt, rounded corners=1.5mm, inner xsep=8pt, inner ysep=10pt,
+      fit=(g1)(g2)(g3)(g4),
+      label={[font=\footnotesize\bfseries\sffamily, fill=white, inner sep=2pt]below:\texttt{BaseRetriever} (4 thế hệ truy xuất hoán đổi)}] (bret) {};
+
+% Downstream Formatter -> Ollama -> AnswerResult
+\node[box, text width=4.5cm] (l4) at (1.5, -9.05) {\textbf{\texttt{ContextFormatter}}\\Cây Chương/Khoản + Vai trò đồ thị};
+\node[box, fill=black!6, text width=4.9cm] (llm) at (7.5, -9.05) {\textbf{Ollama \texttt{llama3.1:8b}}\\($T=0{,}2$, \texttt{num\_ctx}=8192) $\bullet$ \textbf{IRAC}};
+\node[box, fill=black!8, text width=4.0cm] (ans) at (13.3, -9.05) {\textbf{\texttt{AnswerResult}}\\Căn cứ pháp lý + Độ trễ};
+
+\draw[arrow] (l4.north |- bret.south) -- (l4.north);
+\draw[arrow] (l4) -- (llm);
+\draw[arrow] (llm) -- (ans);
+
+\node[draw=black!65, dashed, rounded corners=2mm, inner xsep=11pt, inner ysep=12pt,
+      fit=(query)(bret)(l4)(llm)(ans),
+      label={[font=\footnotesize\bfseries\sffamily, fill=white, inner sep=2pt]below:PHA 2: ONLINE \texttt{LEGALRAGPIPELINE} (\texttt{BaseRetriever} $\rightarrow$ \texttt{ContextFormatter} $\rightarrow$ IRAC)}] (phase2) {};
+
+\end{tikzpicture}%
+}
+\caption{Kiến trúc tổng thể hệ thống \texttt{MY\_LEGAL\_AI} gồm pha lập chỉ mục đa tầng ngoại tuyến và pha truy xuất -- sinh lập luận IRAC trực tuyến với 4 thế hệ \texttt{BaseRetriever} hoán đổi được trong \texttt{LegalRAGPipeline}.}
+\label{fig:arch_pipeline}
+\end{figure}
+
+% ==============================================================================
+% MỤC 3.2: THẾ HỆ 1 & 2 - NAIVE DENSE RAG & HYBRID RAG
+% ==============================================================================
+\section{Thế hệ 1 \& 2: RAG Cơ bản (\textit{Naive Dense}) và RAG Nâng cao (\textit{Hybrid RAG})}
+\label{sec:method_basic_hybrid}
+
+Trước khi áp dụng Đồ thị Tri thức, hệ thống xây dựng và đánh giá hai đường cơ sở phẳng (\textit{flat baselines}) nhằm làm rõ đóng góp của chiến lược phân đoạn văn bản, tìm kiếm từ khóa tiếng Việt, hợp nhất thứ hạng và tái xếp hạng Cross-Encoder.
+
+\subsection{RAG cơ bản (\textit{Naive Dense RAG} -- chế độ \texttt{normal})}
+\label{subsec:method_naive}
+
+Kiến trúc \textit{Naive Dense RAG} (triển khai tại \texttt{src/retrievers/dense.py}) đại diện cho mô hình RAG truyền thống đơn giản nhất, chỉ sử dụng một pha tìm kiếm ngữ nghĩa dày (Dense Vector) không qua tái xếp hạng:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Phân đoạn kích thước cố định (\texttt{FixedSizeChunker}):} Trước khi lập chỉ mục, mỗi điều luật được ghép tiêu đề và toàn văn nội dung, sau đó cắt cơ học bằng \texttt{RecursiveCharacterTextSplitter} với độ dài tối đa $\text{chunk\_size} = 500$ ký tự và độ chồng lấp $\text{chunk\_overlap} = 50$ ký tự giữa hai mảnh liên tiếp. Quá trình này chia $909$ điều luật gốc thành $\mathbf{1.745}$ mảnh văn bản độc lập lưu trong kho ChromaDB \texttt{chroma}.
+    \item \textbf{Mã hóa vector và truy vấn Cosine (\texttt{DenseRetriever}):} Sử dụng mô hình nhúng đa ngữ \textbf{\texttt{BAAI/\allowbreak bge-m3}} \cite{chen2024bgem3} (suy luận bán đơn \texttt{FP16}, chuẩn hóa $\ell_2$) để ánh xạ câu hỏi $q$ và từng mảnh văn bản $d$ thành vector $1.024$ chiều. ChromaDB dùng khoảng cách Cosine (\texttt{hnsw:\allowbreak space="cosine"}) và lọc theo hiệu lực \texttt{filters = \{"status": "active"\}}. Điểm tương đồng giữa truy vấn $q$ và mảnh $d$ được tính theo công thức:
+    \begin{equation}
+        \text{Score}_{\text{Dense}}(q, d) = 1 - \text{dist}_{\cos}(\mathbf{e}_q, \mathbf{e}_d) = \frac{\mathbf{e}_q^\top \mathbf{e}_d}{\|\mathbf{e}_q\|_2 \cdot \|\mathbf{e}_d\|_2}
+        \label{eq:cosine}
+    \end{equation}
+\end{enumerate}
+
+\noindent\textbf{Trong đó:}
+\begin{itemize}[leftmargin=6mm, itemsep=1.2pt]
+    \item $\mathbf{e}_q \in \mathbb{R}^{1024}$ là vector nhúng ngữ nghĩa của câu hỏi người dùng $q$ sinh bởi \texttt{BAAI/bge-m3}.
+    \item $\mathbf{e}_d \in \mathbb{R}^{1024}$ là vector nhúng ngữ nghĩa của mảnh văn bản điều luật $d$ đã lưu trong ChromaDB.
+    \item $\mathbf{e}_q^\top \mathbf{e}_d = \sum_{j=1}^{1024} e_{q,j}\,e_{d,j}$ là tích vô hướng giữa hai vector.
+    \item $\|\mathbf{e}_q\|_2, \|\mathbf{e}_d\|_2$ là chuẩn Euclid ($\ell_2$) dùng chuẩn hóa độ dài vector (do \texttt{normalize\_\allowbreak embeddings=True}, hai chuẩn này đều bằng $1$).
+    \item $\text{dist}_{\cos}(\mathbf{e}_q, \mathbf{e}_d) = 1 - \cos(\mathbf{e}_q, \mathbf{e}_d)$ là khoảng cách Cosine mà ChromaDB trả về; giá trị $\text{Score}_{\text{Dense}}(q, d)$ càng gần $1$ thì câu hỏi và điều luật càng gần về ngữ nghĩa.
+\end{itemize}
+
+\noindent\textbf{Ý nghĩa trực quan:} Vì so sánh hướng của hai vector trong không gian ngữ nghĩa, \textit{Naive Dense RAG} hiểu tốt các câu hỏi diễn đạt đời thường (ví dụ \textit{``bị đuổi việc''} gần với \textit{``đơn phương chấm dứt hợp đồng''}) và chạy rất nhanh ($\sim 122\text{--}139\text{ ms}$ trên hai tập benchmark). Tuy nhiên, mô hình bộc lộ \textbf{ba hạn chế lớn}: (i) cắt cơ học $500$ ký tự làm đứt đôi điều luật dài, mất điều kiện áp dụng hoặc mức bồi thường; (ii) nhiều mảnh thuộc cùng một điều luật cùng lọt vào Top-$K$, chiếm chỗ các điều luật cần thiết khác; và (iii) dễ trôi ngữ nghĩa sang bộ luật khác khi thiếu khả năng so khớp chính xác từ khóa/số hiệu điều luật.
+
+\subsection{RAG nâng cao (\textit{Hybrid RAG} -- chế độ \texttt{hard})}
+\label{subsec:method_hybrid}
+
+Nhằm khắc phục trực tiếp ba nhược điểm của \textit{Naive Dense RAG}, kiến trúc \textit{Hybrid RAG} (triển khai tại \texttt{src/retrievers/sparse.py}, \texttt{dense.py} và \texttt{hybrid.py}) kết hợp \textbf{phân đoạn bảo toàn cấu trúc Điều luật}, \textbf{truy xuất song song thưa + dày}, \textbf{hợp nhất thứ hạng RRF} và \textbf{tái xếp hạng Cross-Encoder}:
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Phân đoạn bảo toàn Điều luật (\texttt{ArticleChunker}):} Mỗi Điều luật được giữ nguyên vẹn thành đúng một đoạn văn bản duy nhất ($1\text{ Điều luật} = 1\text{ chunk}$), ghép kèm tên bộ luật, số hiệu và tiêu đề điều. Kho chỉ mục ChromaDB \texttt{chroma\_1} chứa chính xác $\mathbf{909}$ đoạn không bị cắt vụn hay trùng lặp.
+
+    \item \textbf{Nhánh tìm kiếm từ khóa thưa (\texttt{BM25Retriever}):} Toàn bộ $909$ điều luật và câu hỏi $q$ được chuyển về chữ thường và tách từ ghép tiếng Việt bằng \texttt{underthesea.\allowbreak word\_tokenize(format="text")} \cite{underthesea2018} (giữ nguyên các thuật ngữ ghép như \texttt{sa\_thải}, \texttt{đơn\_phương}, \texttt{hợp\_đồng\_lao\_động}). Hệ thống lấy Top-$20$ ứng viên (\texttt{bm25\_k = 20}) theo công thức \textbf{Okapi BM25} \cite{robertson2009bm25}:
+    \begin{equation}
+        \text{Score}_{\text{BM25}}(q, d) = \sum_{i=1}^{m} \text{IDF}(t_i) \cdot \frac{f(t_i, d)\,(k_1 + 1)}{f(t_i, d) + k_1\left(1 - b + b \cdot \dfrac{|d|}{\text{avgdl}}\right)}
+        \label{eq:bm25}
+    \end{equation}
+    trong đó độ hiếm toàn kho của từ khóa $t_i$ được xác định bởi:
+    \begin{equation}
+        \text{IDF}(t_i) = \ln\!\left(\frac{N - n(t_i) + 0{,}5}{n(t_i) + 0{,}5} + 1\right)
+        \label{eq:bm25_idf}
+    \end{equation}
+    \noindent\textbf{Trong đó:}
+    \begin{itemize}[leftmargin=5mm, itemsep=1.2pt]
+        \item $q = (t_1, \dots, t_m)$ là tập gồm $m$ từ ghép tiếng Việt sau khi tách từ từ câu hỏi.
+        \item $f(t_i, d)$ là số lần từ khóa $t_i$ xuất hiện trong điều luật $d$.
+        \item $N$ là tổng số điều luật trong kho ($N = 909$); $n(t_i)$ là số lượng điều luật có chứa từ khóa $t_i$.
+        \item $|d|$ là độ dài (tính theo số token) của điều luật $d$; $\text{avgdl}$ là độ dài trung bình của toàn bộ $909$ điều luật.
+        \item $k_1$ (mặc định $1{,}5$) là tham số bão hòa tần suất từ (khi một từ lặp lại rất nhiều lần trong 1 điều, điểm không tăng tuyến tính vô hạn); $b$ (mặc định $0{,}75$) là tham số phạt độ dài (chống ưu ái điều luật quá dài chỉ vì có nhiều chữ).
+    \end{itemize}
+    \noindent\textbf{Ý nghĩa trực quan:} Từ khóa càng hiếm và đặc trưng (như \texttt{sa\_thải}, \texttt{di\_chúc}) có $\text{IDF}(t_i)$ càng cao, còn từ phổ biến (như \texttt{quy\_định}, \texttt{được}) có $\text{IDF}$ thấp để tránh gây nhiễu.
+
+    \item \textbf{Nhánh tìm kiếm ngữ nghĩa dày (\texttt{DenseRetriever}):} Truy vấn song song kho \texttt{chroma\_1} bằng \texttt{BAAI/bge-m3} theo công thức~(\ref{eq:cosine}) để lấy Top-$20$ điều luật gần nhất về ngữ nghĩa (\texttt{dense\_k = 20}), áp dụng cùng bộ lọc \texttt{filters = \{"status": "active"\}}.
+
+    \item \textbf{Hợp nhất thứ hạng bằng Reciprocal Rank Fusion (RRF):} Do điểm BM25 (dải $[0, +\infty)$) và điểm Cosine (dải $[-1, 1]$) khác hoàn toàn thang đo nên không thể cộng trực tiếp. Thuật toán RRF \cite{cormack2009rrf} hợp nhất hai danh sách xếp hạng $L_{\text{BM25}}$ và $L_{\text{Dense}}$ dựa thuần túy vào \textbf{vị trí thứ hạng}:
+    \begin{equation}
+        \text{Score}_{\text{RRF}}(d) = \sum_{L \in \{L_{\text{BM25}},\, L_{\text{Dense}}\}} \frac{1}{k_{\text{rrf}} + \text{rank}_L(d)}
+        \label{eq:rrf}
+    \end{equation}
+    \noindent\textbf{Trong đó:}
+    \begin{itemize}[leftmargin=5mm, itemsep=1.2pt]
+        \item $L_{\text{BM25}}, L_{\text{Dense}}$ là hai danh sách ứng viên Top-$20$ thu được từ nhánh từ khóa và nhánh ngữ nghĩa.
+        \item $\text{rank}_L(d) \in \{1, 2, \dots, 20\}$ là thứ hạng của điều luật $d$ trong danh sách $L$ (tính từ $1$ là đứng đầu); nếu $d$ không xuất hiện trong $L$ thì không cộng số hạng đó.
+        \item $k_{\text{rrf}} = 60$ là hằng số làm mượt thứ hạng (khai báo tại \texttt{src/config.py}), giúp giảm sự chênh lệch quá gắt giữa hạng 1 và hạng 2, đồng thời ưu tiên mạnh những điều luật đứng cao ổn định ở \textbf{cả hai kênh}.
+    \end{itemize}
+    \noindent\textbf{Ví dụ minh họa:} Giả sử Điều 41 đứng \textbf{hạng 1 ở BM25} và \textbf{hạng 3 ở Dense}, điểm tổng sẽ là $\frac{1}{60+1} + \frac{1}{60+3} \approx 0{,}0164 + 0{,}0159 = \mathbf{0{,}0323}$. Con số này vượt xa một điều luật nhiễu đứng hạng 1 ở riêng kênh Dense nhưng vắng mặt ở BM25 (chỉ đạt $0{,}0164$).
+
+    \item \textbf{Tái xếp hạng sâu bằng Cross-Encoder (\texttt{BAAI/\allowbreak bge-reranker-\allowbreak v2-m3}):} Sau RRF, lấy Top-$10$ ứng viên (\texttt{fusion\_k = 10}) ghép cặp trực tiếp $(q, d)$ đưa vào mô hình Cross-Encoder \texttt{BAAI/\allowbreak bge-reranker-\allowbreak v2-m3} ($\text{max\_length} = 512$ token, \texttt{FP16}). Khác với Bi-Encoder (mã hóa $q$ và $d$ tách biệt), Cross-Encoder cho phép cơ chế chú ý chéo (\textit{full cross-attention}) tương tác trực tiếp từng token giữa câu hỏi và điều luật, nhờ đó lọc chính xác hơn hẳn trước khi cắt lấy Top-$K$ cuối cùng.
+\end{enumerate}
+
+\begin{monobox}[Thuật toán 1: Quy trình truy xuất RAG nâng cao (\textit{Hybrid RAG})]
+\small
+\textbf{Đầu vào:} Câu hỏi $q$, kho chỉ mục \texttt{BM25Store} và \texttt{chroma\_1} ($909$ Điều luật), tham số \texttt{bm25\_k}$=20$, \texttt{dense\_k}$=20$, $k_{\text{rrf}}=60$, \texttt{fusion\_k}$=10$, bộ lọc \texttt{status="active"}, $K$.\\
+\textbf{Đầu ra:} Danh sách Top-$K$ điều luật xếp hạng giảm dần theo điểm Cross-Encoder.
+\begin{enumerate}[leftmargin=1.4em, itemsep=1.5pt]
+    \item Tách từ ghép tiếng Việt cho $q$ bằng \texttt{underthesea}; truy xuất danh sách $L_{\text{BM25}}$ (Top-$20$) theo công thức~(\ref{eq:bm25}).
+    \item Mã hóa $\mathbf{e}_q$ bằng \texttt{BAAI/bge-m3}; truy xuất danh sách $L_{\text{Dense}}$ (Top-$20$) từ \texttt{chroma\_1} theo công thức~(\ref{eq:cosine}).
+    \item Hợp nhất $L_{\text{BM25}}$ và $L_{\text{Dense}}$ bằng RRF theo công thức~(\ref{eq:rrf}); nếu chế độ tạo hạt giống (\texttt{use\_rerank=False}), trả về ngay Top-$K$.
+    \item Nếu \texttt{use\_rerank=True}, lấy Top-\texttt{fusion\_k} ($10$) ứng viên sau RRF, chấm điểm từng cặp $(q, d)$ bằng Cross-Encoder \texttt{bge-reranker-v2-m3} ($\text{max\_length}=512$) và trả về Top-$K$ có điểm cao nhất.
+\end{enumerate}
+\end{monobox}
+
+\noindent\textbf{Giới hạn còn tồn tại dẫn sang Thế hệ 3:} Dù cải thiện rõ rệt so với \textit{Naive Dense}, \textit{Hybrid RAG} vẫn chỉ xét từng điều luật độc lập nên (i) bỏ sót các điều luật được dẫn chiếu/liền kề không chứa từ khóa bề mặt giống câu hỏi, và (ii) gặp cắt cụt token tại giới hạn $512$ token đối với các điều luật có nhiều khoản.
+
+% ==============================================================================
+% MỤC 3.3: THẾ HỆ 3 - WEIGHTED PPR CLAUSE-LEVEL GRAPHRAG
+% ==============================================================================
+\section{Thế hệ 3: Hệ thống GraphRAG (\textit{Weighted PPR \& Clause-Level})}
+\label{sec:method_ppr}
+
+Để giải quyết đồng thời bài toán liên kết chéo và giới hạn $512$ token của Cross-Encoder, hệ thống nâng cấp lên kiến trúc \textbf{Weighted PPR Clause-Level GraphRAG} (hiện thực trong \texttt{src/\allowbreak stores/\allowbreak graph\_store.py} và \texttt{src/\allowbreak retrievers/\allowbreak graph.py}).
+
+\subsection{Mô hình hóa Đồ thị Tri thức Cấu trúc Pháp lý (\texttt{NetworkXGraphStore})}
+\label{subsec:method_kg_model}
+
+\textbf{Lý do tự xây dựng đồ thị cấu trúc thay vì dùng LLM trích xuất:} Nếu dùng LLM đọc từng điều luật để tự sinh bộ ba thực thể, quá trình lập chỉ mục vừa chậm và tốn chi phí, vừa có nguy cơ ảo giác hoặc làm sai lệch câu chữ pháp lý. Thay vào đó, \texttt{NetworkXGraphStore} tận dụng trực tiếp \textbf{cấu trúc phân cấp và liên kết viện dẫn sẵn có} của văn bản quy phạm pháp luật Việt Nam dưới dạng đồ thị có hướng \texttt{networkx.DiGraph} (\texttt{data/graph/legal\_kg.pkl}).
+
+Bảng~\ref{tab:kg_scale_compare} đối chiếu quy mô giữa đồ thị cơ sở (chỉ duyệt $1$-hop theo cạnh \texttt{REFERENCES}) và đồ thị mở rộng (\textit{Weighted PPR + Clause Expansion}).
+
+\begin{table}[htbp]
+\centering
+\caption{So sánh quy mô Đồ thị Tri thức Cấu trúc Pháp lý (\texttt{legal\_kg.pkl}) giữa hai phiên bản.}
+\label{tab:kg_scale_compare}
+{\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{3.2cm} Y Y@{}}
+\toprule
+\textbf{Chỉ số} & \textbf{Đồ thị cơ sở ($1$-hop \texttt{REFERENCES})} & \textbf{Đồ thị mở rộng (Weighted PPR + Clause)} \\
+\midrule
+Tổng số Đỉnh (Nodes) & $1.129$ & $\mathbf{3.489}$ \\
+Phân loại Đỉnh & \texttt{Law}: $2$, \texttt{Chapter}: $44$, \texttt{Article}: $909$, \texttt{Concept}: $174$ & Giữ nguyên $+$ \textbf{\texttt{Clause}: $2.360$} \\
+Tổng số Cạnh (Edges) & $8.216$ & $\mathbf{10.576}$ \\
+Phân loại Cạnh & \texttt{PART\_OF\_LAW}: $46$, \texttt{PART\_OF\_CHAPTER}: $907$, \texttt{HAS\_CONCEPT}: $6.180$, \texttt{NEXT\_IN\_CHAPTER}: $863$, \texttt{REFERENCES}: $220$ & Giữ nguyên $+$ \textbf{\texttt{HAS\_CLAUSE}: $2.360$} \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+Về mặt hình thức, đồ thị là cặp $G = (V, E)$, trong đó tập đỉnh $V$ được phân hoạch thành $5$ tập rời nhau:
+\begin{equation}
+    V = V_{\text{Law}} \cup V_{\text{Chapter}} \cup V_{\text{Article}} \cup V_{\text{Clause}} \cup V_{\text{Concept}}
+    \label{eq:kg_vertices}
+\end{equation}
+\noindent\textbf{Trong đó:} $V_{\text{Law}}$ chứa các bộ luật, $V_{\text{Chapter}}$ chứa các chương, $V_{\text{Article}}$ chứa các điều luật (đỉnh trung tâm), $V_{\text{Clause}}$ chứa từng khoản đơn lẻ bên trong điều luật, và $V_{\text{Concept}}$ chứa các khái niệm chủ đề (từ \texttt{tags} và \texttt{keywords}) làm cầu nối ngữ nghĩa giữa các điều không nhắc trực tiếp tên nhau. Hình~\ref{fig:kg_schema} mô tả trực quan quan hệ giữa $5$ loại đỉnh và $6$ loại cạnh; chi tiết thuộc tính và cách trích xuất được tổng hợp tại Bảng~\ref{tab:kg_nodes} và Bảng~\ref{tab:kg_edges}.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{0.92\textwidth}{!}{%
+\begin{tikzpicture}[
+    node distance=1.0cm and 1.8cm,
+    font=\footnotesize\sffamily,
+    vnode/.style={
+        rectangle, rounded corners=1.5mm, draw=black, line width=0.8pt,
+        fill=white, align=center, minimum width=2.8cm, minimum height=0.9cm, inner sep=4pt
+    },
+    core/.style={vnode, fill=black!7, line width=1.1pt},
+    edge/.style={-{Latex[length=2.1mm,width=1.5mm]}, thick, color=black},
+    lbl/.style={font=\scriptsize\ttfamily, fill=white, inner sep=1.5pt}
+]
+    \node[vnode] (law) {\textbf{Law}\\(\texttt{law::law\_id})};
+    \node[vnode, below=1.0cm of law] (chap) {\textbf{Chapter}\\(\texttt{chapter::law\_id::ch})};
+    \node[core, right=2.6cm of chap] (a1) {\textbf{Article $i$}\\(\texttt{article\_id})};
+    \node[core, below=1.2cm of a1] (a2) {\textbf{Article $i+1$}\\(\texttt{article\_id})};
+    \node[core, right=2.6cm of a1] (a3) {\textbf{Article $k$}\\(\texttt{article\_id})};
+    \node[vnode, below=1.2cm of a3] (cl) {\textbf{Clause}\\(\texttt{article\_id::khoan-n})};
+    \node[vnode, above=1.0cm of a3] (con) {\textbf{Concept}\\(\texttt{concept::name})};
+
+    \draw[edge] (chap) -- node[lbl, left] {PART\_OF\_LAW} (law);
+    \draw[edge] (a1) -- node[lbl, above] {PART\_OF\_CHAPTER} (chap);
+    \draw[edge, dashed] (a1) to[out=135, in=-20] node[lbl, above right=-2pt] {PART\_OF\_LAW*} (law);
+    \draw[edge] (a1) -- node[lbl, left] {NEXT\_IN\_CHAPTER} (a2);
+    \draw[edge] (a1) -- node[lbl, above] {REFERENCES} (a3);
+    \draw[edge] (a1) -- node[lbl, above left=-2pt] {HAS\_CONCEPT} (con);
+    \draw[edge] (a1) -- node[lbl, below left=-1pt] {HAS\_CLAUSE} (cl);
+\end{tikzpicture}%
+}
+\caption[Lược đồ 5 loại đỉnh và 6 loại cạnh của Đồ thị Tri thức Cấu trúc Pháp lý]{Lược đồ 5 loại đỉnh và 6 loại cạnh của Đồ thị Tri thức Cấu trúc Pháp lý (\texttt{NetworkX\allowbreak GraphStore}). Dấu (*) chỉ áp dụng khi điều luật không thuộc Chương nào.}
+\label{fig:kg_schema}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Chi tiết 5 loại đỉnh (\textit{Nodes}) trong Đồ thị Tri thức Pháp lý \texttt{legal\_kg.pkl}.}
+\label{tab:kg_nodes}
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{1.75cm} L{2.85cm} L{3.75cm} C{1.15cm} Y@{}}
+\toprule
+\textbf{Loại đỉnh} & \textbf{Định dạng ID} & \textbf{Thuộc tính lưu trữ chính} & \textbf{Số lượng} & \textbf{Vai trò trong hệ thống} \\
+\midrule
+\texttt{Law} & \texttt{law::\allowbreak<law\_id>} & \texttt{law\_id}, \texttt{law\_name}, \texttt{status} & $2$ & Đại diện toàn bộ bộ luật; giữ cấu trúc phân cấp vĩ mô. \\
+\texttt{Chapter} & \texttt{chapter::\allowbreak<law\_id>::\allowbreak<chapter>} & \texttt{law\_id}, \texttt{chapter}, \texttt{chapter\_title} & $44$ & Nhóm các điều luật cùng chế định/phạm vi điều chỉnh. \\
+\texttt{Article} & \texttt{<article\_id>} (vd: \texttt{45-2019-\allowbreak QH14-\allowbreak dieu-41}) & \texttt{law\_id}, \texttt{law\_name}, \texttt{article\_number}, \texttt{article\_title}, \texttt{chapter}, \texttt{status}, \texttt{effective\_date}, \texttt{actor\_focus}, \texttt{text} & $909$ & \textbf{Đỉnh trung tâm} chứa toàn văn điều luật và metadata phục vụ lọc, chạy PPR và gộp ngữ cảnh. \\
+\texttt{Concept} & \texttt{concept::\allowbreak<tên\_khái\_niệm>} & \texttt{name} & $174$ & Cầu nối ngữ nghĩa tạo từ \texttt{tags} và \texttt{keywords}, nối các điều cùng chủ đề. \\
+\texttt{Clause} & \texttt{<article\_id>::\allowbreak khoan-<số>} & \texttt{clause\_id}, \texttt{article\_id}, \texttt{clause\_number}, \texttt{text} (tên luật + tiêu đề điều + khoản) & $2.360$ & \textbf{Đơn vị chi tiết} giúp Cross-Encoder đọc trọn vẹn từng Khoản, tránh cắt cụt ở $512$ token. \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Chi tiết 6 loại cạnh (\textit{Edges}) và quy tắc trích xuất trong \texttt{legal\_kg.pkl}.}
+\label{tab:kg_edges}
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{2.75cm} L{2.35cm} L{4.45cm} C{1.15cm} Y@{}}
+\toprule
+\textbf{Loại cạnh} & \textbf{Chiều kết nối} & \textbf{Cách trích xuất từ dữ liệu JSON} & \textbf{Số lượng} & \textbf{Vai trò} \\
+\midrule
+\texttt{PART\_OF\_LAW} & \texttt{Chapter $\to$ Law} (hoặc \texttt{Article $\to$ Law}) & Đọc trực tiếp từ \texttt{law\_id} và \texttt{chapter}. & $46$ & Bảo toàn cây phân cấp văn bản pháp luật. \\
+\texttt{PART\_OF\_CHAPTER} & \texttt{Article $\to$ Chapter} & Đọc trực tiếp từ \texttt{chapter} và \texttt{chapter\_title}. & $907$ & Liên kết điều luật với chương chứa nó. \\
+\texttt{NEXT\_IN\_CHAPTER} & \texttt{Article $i \to$ Article $i+1$} & Nhóm theo \texttt{(law\_id, chapter)}, sắp tăng dần theo số điều rồi nối 2 điều liền kề. & $863$ & Nối cặp nguyên tắc -- ngoại lệ, quyền -- nghĩa vụ; \textbf{tham gia PPR}. \\
+\texttt{REFERENCES} & \texttt{Article $A \to$ Article $B$} & Regex \texttt{[Đđ]iều\textbackslash s+\allowbreak (\textbackslash d+[a-zA-Z]?)\textbackslash b} trong \texttt{content} (cùng \texttt{law\_id}, bỏ tự trỏ) + \texttt{related\_articles}. & $220$ & Viện dẫn pháp lý trực tiếp chính xác cao nhất; \textbf{tham gia PPR}. \\
+\texttt{HAS\_CONCEPT} & \texttt{Article $\to$ Concept} & Hợp tập \texttt{tags} $\cup$ \texttt{keywords} của mỗi điều luật. & $6.180$ & Cầu nối chủ đề qua đỉnh \texttt{Concept}; \textbf{tham gia PPR} theo Log-IDF. \\
+\texttt{HAS\_CLAUSE} & \texttt{Article $\to$ Clause} & Duyệt mảng \texttt{clauses} có sẵn; mỗi khoản hợp lệ nối từ điều cha. & $2.360$ & Dùng cho bước bung cấp Khoản sau PPR; \textbf{không tham gia PPR}. \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\subsection{Thuật toán Truy xuất 6 bước (\texttt{GraphRetriever})}
+\label{subsec:method_graph_6steps}
+
+Hình~\ref{fig:graphrag_6steps} minh họa toàn bộ luồng truy xuất $6$ bước của \texttt{GraphRetriever} phối hợp với lớp \texttt{LegalRAG\allowbreak Pipeline}.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    node distance=0.45cm and 0.45cm,
+    font=\footnotesize\sffamily,
+    sbox/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.7pt,
+        fill=white, align=center, minimum width=3.4cm, minimum height=1.25cm, inner sep=4pt
+    },
+    arr/.style={-{Latex[length=2.1mm,width=1.5mm]}, thick, color=black}
+]
+    \node[sbox, fill=black!5] (s1) {\textbf{Bước 1: Hybrid Seed}\\BM25 (20) + Dense (20) $\to$ RRF\\5 Seeds (\texttt{use\_rerank=False})};
+    \node[sbox, right=0.6cm of s1] (s2) {\textbf{Bước 2: Weighted PPR}\\(\texttt{Article+Concept}), $\alpha=0{,}85$\\Mở rộng thêm Top-$8$ Điều};
+    \node[sbox, right=0.6cm of s2] (s3) {\textbf{Bước 3: Clause Expansion}\\Điều $\ge 2$ Khoản $\to$ tách Khoản\\Điều $0\text{--}1$ Khoản $\to$ giữ nguyên};
+
+    \node[sbox, below=0.85cm of s3] (s4) {\textbf{Bước 4: Rerank \& Fusion}\\\texttt{bge-reranker-v2-m3} ($512$ tok)\\$0{,}85\,\tilde{S}_{\text{rerank}} + 0{,}15\,\tilde{S}_{\text{PPR}}$};
+    \node[sbox, left=0.6cm of s4] (s5) {\textbf{Bước 5: Article Aggregation}\\$\ge 2$ Khoản đạt $\tilde{S}_{\text{rerank}}\ge 0{,}55$\\$\to$ Gộp cả Điều; else 1 Khoản tốt nhất};
+    \node[sbox, left=0.6cm of s5, fill=black!5] (s6) {\textbf{Bước 6: Format \& IRAC}\\Định dạng phân cấp Chương/Khoản\\\texttt{llama3.1:8b} sinh IRAC};
+
+    \draw[arr] (s1) -- (s2);
+    \draw[arr] (s2) -- (s3);
+    \draw[arr] (s3) -- (s4);
+    \draw[arr] (s4) -- (s5);
+    \draw[arr] (s5) -- (s6);
+\end{tikzpicture}%
+}
+\caption[Lưu đồ 6 bước của Weighted PPR Clause-Level GraphRAG]{Lưu đồ 6 bước của thuật toán \textbf{Weighted PPR Clause-Level GraphRAG} (\texttt{GraphRetriever}).}
+\label{fig:graphrag_6steps}
+\end{figure}
+
+\textbf{Bước 1 -- Truy xuất mồi hỗn hợp (\textit{Hybrid Seed Retrieval}):}
+Hệ thống gọi \texttt{HybridRetriever(\allowbreak use\_rerank=False)} theo công thức~(\ref{eq:cosine})--(\ref{eq:rrf}) với bộ lọc \texttt{status="active"} để lấy $k_{\text{seed}} = 5$ điều luật đứng đầu làm tập mồi $S$ (\texttt{role="primary"}). Điểm RRF của $5$ điều này được chuẩn hóa tổng bằng $1$ để tạo vector xác suất khởi đầu (vector cá nhân hóa) $\mathbf{v}_{\text{seed}}$:
+\begin{equation}
+    v_{\text{seed}}(u) = \begin{cases}
+        \dfrac{s_{\text{seed}}(u)}{\sum_{w \in S} s_{\text{seed}}(w)} & \text{nếu } u \in S \\
+        0 & \text{nếu } u \notin S
+    \end{cases}
+    \label{eq:ppr_seed}
+\end{equation}
+\noindent\textbf{Trong đó:} $S$ là tập $5$ điều luật hạt giống; $s_{\text{seed}}(u) = \max(\text{Score}_{\text{RRF}}(u), 10^{-6})$ là điểm RRF đã chặn dưới dương của điều $u$ (tránh chia cho $0$); và $v_{\text{seed}}(u) \in [0, 1]$ thỏa mãn $\sum_{u} v_{\text{seed}}(u) = 1$, biểu thị xác suất thuật toán nhảy quay về từng điều mồi.
+
+\textbf{Bước 2 -- Lan truyền đồ thị có trọng số (\textit{Weighted Personalized PageRank}):}
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textit{Dựng đồ thị con lan truyền $G_{\text{prop}}$:} Chỉ giữ tập đỉnh $V_{\text{Article}} \cup V_{\text{Concept}}$ (bỏ \texttt{Law}, \texttt{Chapter}, \texttt{Clause} để dòng xác suất tập trung vào liên kết giữa các Điều). Thiết lập chiều và trọng số cạnh như sau:
+    \begin{itemize}[leftmargin=5mm, itemsep=1pt]
+        \item \texttt{REFERENCES}: cạnh xuôi $u \to v$ có trọng số $w = 1{,}0$; cạnh ngược $v \to u$ có trọng số $w = 0{,}6$ (để nếu một điều được dẫn chiếu, chiều ngược vẫn lan truyền thông tin liên quan).
+        \item \texttt{NEXT\_IN\_CHAPTER}: hai chiều $u \leftrightarrow v$ có trọng số $w = 0{,}4$ (giúp điều sau tìm ngược về điều nguyên tắc đứng trước trong cùng chương).
+        \item \texttt{HAS\_CONCEPT}: hai chiều $u \leftrightarrow c$ (bắt buộc có chiều ngược \texttt{Concept $\to$ Article}, nếu không đỉnh \texttt{Concept} sẽ trở thành nút cụt \textit{dead-end} làm nghẽn dòng xác suất).
+    \end{itemize}
+
+    \item \textit{Tính trọng số cạnh \texttt{HAS\_CONCEPT} theo độ hiếm Log-IDF:} Với mỗi khái niệm $c \in V_{\text{Concept}}$ kết nối với $\deg^-(c)$ điều luật, độ hiếm và trọng số cạnh được tính theo thang logarit:
+    \begin{equation}
+        \text{rarity}(c) = 1{,}0 - \frac{\ln(\max(\deg^-(c),\, 1))}{\ln(\max(d_{\max},\, 2))}, \qquad
+        w_{\text{concept}}(c) = w_{\min} + (w_{\max} - w_{\min}) \cdot \text{rarity}(c)
+        \label{eq:log_idf}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $\deg^-(c)$ là số lượng điều luật có nối tới khái niệm $c$; $d_{\max} = \max_{c'} \deg^-(c')$ là bậc lớn nhất trong các đỉnh \texttt{Concept} của toàn đồ thị; $w_{\min} = 0{,}2$ và $w_{\max} = 1{,}0$ là cận dưới và cận trên trọng số, bảo đảm $w_{\text{concept}}(c) \in [0{,}2;\, 1{,}0]$.\\
+    \noindent\textbf{Ví dụ minh họa} (giả sử $d_{\max} = 174$, $\ln(174) \approx 5{,}159$):
+    \begin{itemize}[leftmargin=5mm, nosep]
+        \item Một khái niệm \textbf{hiếm} chỉ xuất hiện ở $2$ điều ($\deg^- = 2$): $w_{\text{concept}} \approx 0{,}2 + 0{,}8 \times (1 - \frac{0{,}693}{5{,}159}) \approx \mathbf{0{,}89}$ (truyền điểm rất mạnh).
+        \item Một nhãn \textbf{phổ biến} xuất hiện ở $100$ điều ($\deg^- = 100$): $w_{\text{concept}} \approx 0{,}2 + 0{,}8 \times (1 - \frac{4{,}605}{5{,}159}) \approx \mathbf{0{,}29}$ (bị kìm lại để tránh nhiễu).
+    \end{itemize}
+
+    \item \textit{Giải phương trình điểm bất động PPR:} Vector xác suất dừng $\mathbf{p}$ thu được qua \texttt{nx.pagerank} là nghiệm của phương trình \cite{page1999pagerank}:
+    \begin{equation}
+        \mathbf{p} = \alpha\,\mathbf{P}^\top \mathbf{p} + (1 - \alpha)\,\mathbf{v}_{\text{seed}}
+        \label{eq:ppr}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $\mathbf{p}$ là vector điểm \texttt{ppr\_score} sau khi hội tụ ($\sum_u p_u = 1$); $\mathbf{P}$ là ma trận xác suất chuyển được chuẩn hóa theo tổng trọng số cạnh đi ra của mỗi đỉnh trên $G_{\text{prop}}$; $\alpha = 0{,}85$ là hệ số tắt dần (\textit{damping factor}); và $\mathbf{v}_{\text{seed}}$ là vector cá nhân hóa ở công thức~(\ref{eq:ppr_seed}).\\
+    \noindent\textbf{Ý nghĩa trực quan:} Hình dung một ``người đi ngẫu nhiên'' xuất phát từ $5$ điều mồi. Tại mỗi bước, với xác suất $\mathbf{85\%}$ ($\alpha = 0{,}85$) người đó đi tiếp sang điều hàng xóm theo tỷ lệ trọng số cạnh; với xác suất $\mathbf{15\%}$ ($1 - \alpha$) người đó nhảy quay về tập mồi $S$. Khi quá trình lặp ổn định, điều luật nào vừa gần các điều mồi vừa nối bằng các cạnh tin cậy (\texttt{REFERENCES}, khái niệm hiếm) sẽ có $p_u$ cao. Hệ thống lọc bỏ $5$ seed đã có, chỉ giữ điều \texttt{active}, lấy Top-$M$ ($M = 8$, \texttt{ppr\_top\_n = 8}) gắn nhãn \texttt{role="referenced"} (nếu có cạnh \texttt{REFERENCES} trực tiếp từ seed) hoặc \texttt{role="expanded"} (qua \texttt{NEXT\_IN\_CHAPTER}/\texttt{HAS\_CONCEPT}).
+\end{itemize}
+
+\textbf{Bước 3 -- Bung xuống cấp Khoản (\textit{Clause-Level Expansion}):}
+Tập ứng viên sau Bước 2 gồm tối đa $13$ Điều ($5$ Seed $+$ $8$ PPR). Với mỗi Điều, nếu số lượng khoản $\ge 2$ (\texttt{clause\_expand\_min\_clauses = 2}), hệ thống tách thành các ứng viên độc lập ở cấp \texttt{Clause} (mỗi khoản giữ đủ metadata Điều cha + tên luật + tiêu đề điều). Điều có $0\text{--}1$ khoản được giữ nguyên cả Điều.
+
+\textbf{Bước 4 -- Cross-Encoder Rerank \& Hợp nhất điểm:}
+Toàn bộ danh sách ứng viên (các \texttt{Clause} đã tách + các \texttt{Article} ngắn) được chấm qua \texttt{BAAI/bge-reranker-v2-m3} ($\text{max\_length} = 512$). Do đầu ra Cross-Encoder là điểm logit không bị chặn trong $[0, 1]$, còn $p_u$ là xác suất nhỏ ($\sim 0{,}007\text{--}0{,}04$), hệ thống chuẩn hóa cả hai về $[0, 1]$ rồi trộn tuyến tính:
+\begin{equation}
+    \tilde{S}_{\text{rerank}}(c) = \frac{S_{\text{rerank}}(c) - S_{\min}}{S_{\max} - S_{\min}}, \qquad
+    \tilde{S}_{\text{PPR}}(c) = \frac{S_{\text{PPR}}(\text{art}(c))}{\max_{c'} S_{\text{PPR}}(\text{art}(c'))}
+    \label{eq:ppr_norm}
+\end{equation}
+\begin{equation}
+    S_{\text{final}}(c) = (1 - \beta)\,\tilde{S}_{\text{rerank}}(c) + \beta\,\tilde{S}_{\text{PPR}}(c)
+    \label{eq:ppr_fusion}
+\end{equation}
+\noindent\textbf{Trong đó:} $S_{\text{rerank}}(c)$ là logit thô của Cross-Encoder cho cặp $(q, c)$; $S_{\min}, S_{\max}$ lần lượt là giá trị nhỏ nhất và lớn nhất trong tập ứng viên của câu hỏi hiện tại (quy ước $\tilde{S}_{\text{rerank}}(c) = 1{,}0$ nếu $S_{\max} = S_{\min}$); $S_{\text{PPR}}(\text{art}(c))$ là điểm PPR kế thừa từ Điều cha; và $\beta = 0{,}15$ (\texttt{ppr\_boost\_weight = 0.15}) là trọng số ưu tiên cấu trúc đồ thị, nên $S_{\text{final}}(c) = 0{,}85\,\tilde{S}_{\text{rerank}}(c) + 0{,}15\,\tilde{S}_{\text{PPR}}(c)$. Tỷ lệ $85\% / 15\%$ giữ vai trò quyết định cho mức độ khớp ngữ nghĩa trực tiếp của Khoản, đồng thời vẫn cộng thưởng cho các điều có vị thế trung tâm trên đồ thị.
+
+\textbf{Bước 5 -- Gom nhóm theo Điều và Nâng cấp (\textit{Article Aggregation \& Promotion}):}
+Gom toàn bộ ứng viên theo \texttt{article\_id}, xếp giảm dần theo $S_{\text{final}}$ và đếm số khoản có $\tilde{S}_{\text{rerank}}(c) \ge \theta = 0{,}55$ (\texttt{promote\_norm\_rerank\_threshold = 0.55}):
+\begin{itemize}[leftmargin=6mm, itemsep=1.5pt]
+    \item Nếu một Điều có \textbf{$\ge 2$ khoản} cùng đạt ngưỡng $\theta = 0{,}55$: chứng tỏ nhiều phần của Điều cùng trả lời câu hỏi $\rightarrow$ hệ thống tự động \textbf{nâng cấp (promote)} lấy \textbf{nguyên văn cả Điều} làm $1$ mục duy nhất (giữ $S_{\text{final}}$ cao nhất và lưu danh sách \texttt{matched\_clauses}).
+    \item Ngược lại (chỉ $1$ khoản nổi bật): giữ riêng \textbf{khoản cao điểm nhất} đại diện cho Điều đó.
+\end{itemize}
+\noindent\textbf{Ý nghĩa trực quan:} Quy tắc này tối ưu ngân sách \texttt{top\_k} ($5\text{--}6$ mục) đưa vào LLM --- tránh tình trạng $1$ Điều có $3\text{--}4$ khoản tốt chiếm hết slot và đẩy các điều bổ trợ khác ra ngoài, đồng thời không làm mất thông tin khi nhiều khoản cùng quan trọng.
+
+\textbf{Bước 6 -- Định dạng ngữ cảnh phân cấp và Sinh IRAC:} Xem chi tiết tại Mục~\ref{sec:method_irac}.
+
+\begin{monobox}[Thuật toán 2: Truy xuất Weighted PPR Clause-Level GraphRAG]
+\small
+\textbf{Đầu vào:} Câu hỏi $q$, đồ thị cấu trúc $G = (V, E)$, tham số $k_{\text{seed}}=5$, $\alpha=0{,}85$, $M=8$, $\beta=0{,}15$, $\theta=0{,}55$, $K$.\\
+\textbf{Đầu ra:} Top-$K$ kết quả (\texttt{Article} hoặc \texttt{Clause}) kèm nhãn vai trò (\texttt{primary}, \texttt{referenced}, \texttt{expanded}).
+\begin{enumerate}[leftmargin=1.4em, itemsep=1.5pt]
+    \item Chạy \texttt{HybridRetriever(use\_rerank=False)} lấy $k_{\text{seed}}=5$ điều mồi $S$; tính vector $\mathbf{v}_{\text{seed}}$ theo công thức~(\ref{eq:ppr_seed}).
+    \item Dựng đồ thị lan truyền $G_{\text{prop}}$ trên $V_{\text{Article}} \cup V_{\text{Concept}}$ với trọng số \texttt{REFERENCES} ($1{,}0/0{,}6$), \texttt{NEXT\_IN\_CHAPTER} ($0{,}4$) và \texttt{HAS\_CONCEPT} theo Log-IDF~(\ref{eq:log_idf}); giải PPR~(\ref{eq:ppr}) với $\alpha=0{,}85$.
+    \item Mở rộng $\mathcal{A}_{\text{cand}} \leftarrow S \cup \text{Top-}M(\{a \in V_{\text{Article}} \setminus S \mid \text{status}(a)=\text{"active"}\}, \mathbf{p})$ và gán nhãn \texttt{referenced}/\texttt{expanded}.
+    \item Với mỗi $a \in \mathcal{A}_{\text{cand}}$, nếu $|\mathcal{C}(a)| \ge 2$ thì bung thành các nút \texttt{Clause}; ngược lại giữ nguyên $a$.
+    \item Chấm \texttt{bge-reranker-v2-m3} ($\text{max\_length}=512$), chuẩn hóa~(\ref{eq:ppr_norm}) và tính $S_{\text{final}}$ theo công thức~(\ref{eq:ppr_fusion}).
+    \item Gom theo \texttt{article\_id}: nếu $\ge 2$ khoản đạt $\tilde{S}_{\text{rerank}} \ge 0{,}55$ thì nâng cấp lấy trọn văn Điều; ngược lại giữ khoản điểm $S_{\text{final}}$ cao nhất.
+    \item Sắp giảm dần theo $S_{\text{final}}$ và trả về Top-$K$.
+\end{enumerate}
+\end{monobox}
+
+\subsection{Lý giải các Quyết định Thiết kế: Kiến trúc vs. Lỗi Thực tế khi Chạy thử}
+\label{subsec:method_ppr_rationale}
+
+\textbf{(a) Các quyết định từ tư duy kiến trúc ban đầu:}
+\begin{enumerate}[leftmargin=6mm, itemsep=1.5pt]
+    \item \textit{Tắt Rerank ở vòng Seed (\texttt{use\_rerank=False}):} Để giữ độ phủ rộng cho đồ thị mở rộng trước, tránh loại sớm các điều liên quan và tránh tốn thời gian chạy Cross-Encoder hai lần.
+    \item \textit{Gom nhóm theo Điều và nâng cấp khi $\ge 2$ khoản đạt ngưỡng cao:} Tối ưu số slot \texttt{top\_k} hữu hạn đưa vào LLM như đã giải thích ở Bước 5.
+\end{enumerate}
+
+\textbf{(b) Các quyết định sửa đổi sau khi quan sát dữ liệu và chạy thử thấy lỗi:}
+\begin{enumerate}[leftmargin=6mm, itemsep=1.5pt]
+    \item \textit{Thay \texttt{1-hop REFERENCES} cứng bằng Weighted PPR:} Thống kê đồ thị cũ cho thấy trên $909$ điều chỉ có $220$ cạnh \texttt{REFERENCES} (rất thưa, $<0{,}25$ cạnh/điều), trong khi $863$ cạnh \texttt{NEXT\_IN\_CHAPTER} và $6.180$ cạnh \texttt{HAS\_CONCEPT} bị bỏ phí. Khi chạy thử câu hỏi sa thải trên bản cũ, \texttt{1-hop REFERENCES} kéo vào các điều ít liên quan trực tiếp (như Điều 169 tuổi nghỉ hưu, Điều 16, 97, 29) nhưng lại bỏ sót Điều 34, Điều 46 và nhóm kỷ luật lao động (Điều 124, 126). Weighted PPR khai thác cả $3$ loại cạnh mà vẫn tránh bùng nổ nhiễu như BFS $2$-hop.
+    \item \textit{Trọng số \texttt{HAS\_CONCEPT} theo Log-IDF trong $[0{,}2;\, 1{,}0]$:} Nhiều nhãn quá rộng (như \texttt{dan\_su}, \texttt{tai\_san}, \texttt{nghia\_vu\_dan\_su}) nối tới hàng trăm điều; nếu gán trọng số cao cố định, dòng xác suất PPR sẽ bị loãng. Log-IDF hạ tự động các nhãn phổ thông về $0{,}2$.
+    \item \textit{Bung cấp \texttt{Clause} trước Cross-Encoder:} Khắc phục giới hạn cắt cụt $\text{max\_length} = 512$ token ($\sim 1.500\text{--}1.800$ ký tự tiếng Việt) và chống pha loãng điểm trong điều dài. Sau nâng cấp, hệ thống đã bắt trúng đích \textbf{Điều 36 (Khoản 2)} (thời hạn báo trước của NSDLĐ) thay vì chấm chung cả Điều 36.
+    \item \textit{Chuẩn hóa Min-Max thay cho phép cộng thô \texttt{rerank + citation\_counts * 0.08}:} Logit của Cross-Encoder dao động rộng (âm đến dương), còn điểm PPR chỉ quanh $0{,}007\text{--}0{,}04$; cộng thô làm tín hiệu đồ thị gần như bị triệt tiêu. Chuẩn hóa Min-Max giữ tỷ lệ trộn $85\% / 15\%$ ổn định.
+\end{enumerate}
+
+\subsection{Minh họa Trace Thực thi Từng bước}
+\label{subsec:method_ppr_trace}
+
+Kiểm thử trực tiếp với câu hỏi: \textit{``Tôi làm việc 2 năm, bị công ty sa thải không báo trước 30 ngày. Tôi có được bồi thường không?''}
+\begin{itemize}[leftmargin=6mm, itemsep=1.5pt]
+    \item \textbf{Bước 1 -- Hybrid Seeds ($5$):} Điều 125 ($0{,}0320$), Điều 35 ($0{,}0318$), Điều 36 ($0{,}0297$), Điều 41 ($0{,}0276$), Điều 219 ($0{,}0262$).
+    \item \textbf{Bước 2 -- Weighted PPR mở rộng ($8$):} Điều 34 ($0{,}01189$), Điều 124 ($0{,}01142$), Điều 188 ($0{,}01111$), Điều 169 ($0{,}01040$), Điều 16 ($0{,}01020$), Điều 46 ($0{,}00961$), Điều 126 ($0{,}00950$), Điều 138 ($0{,}00775$).
+    \item \textbf{Bước 3 -- Clause Expansion:} Tách từ $13$ Điều thành tổng cộng $\mathbf{55}$ ứng viên đưa vào Cross-Encoder.
+    \item \textbf{Bước 4 \& 5 -- Top-5 cuối cùng sau gom nhóm:}
+    (1) \textbf{Điều 41 (Khoản 1)} [\texttt{primary}] — \texttt{final=0.9840 | rerank=0.6060 | ppr=0.03739};
+    (2) \textbf{Điều 36 (Khoản 2)} [\texttt{primary}] — \texttt{final=0.3386 | rerank=0.1352 | ppr=0.04160};
+    (3) \textbf{Điều 35 (Khoản 1)} [\texttt{primary}] — \texttt{final=0.3363 | rerank=0.1338 | ppr=0.04153};
+    (4) \textbf{Điều 219 (Khoản 1)} [\texttt{primary}] — \texttt{final=0.2315 | rerank=0.0615 | ppr=0.04056};
+    (5) \textbf{Điều 125 (Khoản 4)} [\texttt{primary}] — \texttt{final=0.1909 | rerank=0.0293 | ppr=0.04186}.
+\end{itemize}
+
+% ==============================================================================
+% MỤC 3.4: THẾ HỆ 4 - KG2RAG CẢI TIẾN (KHÔNG CÓ MỤC 3.5 GỐC!)
+% ==============================================================================
+\section{Thế hệ 4: Cài đặt và Cải tiến Thuật toán KG2RAG}
+\label{sec:method_kg2rag}
+
+Song song với đồ thị cấu trúc phân cấp, hệ thống tích hợp và cải tiến khung \textbf{KG2RAG} (\textit{Knowledge Graph-Guided RAG}) \cite{zhu2025kg2rag} vận hành trên đồ thị bộ ba tri thức $(h, r, t)$ (\texttt{data/\allowbreak graph/\allowbreak legal\_kg\_triplets.json}: $1.893$ bộ ba trên $868/909$ điều luật), đóng gói trong \texttt{src/\allowbreak retrievers/\allowbreak kg2rag\_retriever.py}.
+
+\subsection{Cơ chế KG2RAG nguyên bản (Baseline) và Chuyển đổi hệ thống}
+\label{subsec:kg2_base}
+
+Luồng xử lý nguyên bản của KG2RAG gồm $4$ giai đoạn tuần tự (Hình~\ref{fig:kg2rag_base}):
+\begin{enumerate}[leftmargin=6mm, itemsep=1.5pt]
+    \item \textbf{Seed Retrieval:} Dùng embedding Dense truy vấn Vector Store lấy top $K_{\text{seed}}$ điều luật ban đầu.
+    \item \textbf{Mở rộng $1$-hop trên KG (\texttt{KGRetrievePostProcessor}):} Tra các bộ ba $(h, r, t)$ trong từ điển \texttt{doc2kg} của điều seed, tìm thêm các điều khác có chung thực thể $h$ hoặc $t$ (giới hạn thực thể quá phổ biến xuất hiện ở $> 20$ điều và tối đa $5$ điều/thực thể), gán điểm kế thừa từ điều seed sinh ra nó rồi gộp vào tập ứng viên.
+    \item \textbf{Dựng đồ thị con, phân nhóm WCC \& tỉa MST (\texttt{GraphFilterPostProcessor}):} Dựng \texttt{nx.\allowbreak MultiGraph()} với đỉnh là thực thể $h, t$ và cạnh là bộ ba $(h, r, t)$ mang thuộc tính \texttt{source=art\_id}, \texttt{weight=node.score}. Tìm các thực thể/quan hệ khớp câu hỏi theo \texttt{ngram\_overlap >= 0.90} để nối cạnh giả bắc cầu (\texttt{source="query"}, \texttt{weight=0.0}). Sau đó tách thành phần liên thông yếu (\texttt{nx.\allowbreak connected\_components}) và chạy \textbf{Cây khung cực đại (MST)} trên từng nhóm có $> 1$ đỉnh.
+    \item \textbf{Rerank cấp nhóm \& cắt \texttt{top\_k} (\texttt{orig\_break}):} Ghép văn bản các điều trong mỗi cụm thành \texttt{cand\_str}, chấm Cross-Encoder Tầng 1 và xếp hạng cụm giảm dần. Duyệt cộng dồn từng cụm; hễ gặp cụm làm tổng số điều vượt quá $K$ thì \textbf{\texttt{break} dừng ngay} (chỉ khi chưa đủ $K // 2$ mới rerank lẻ để bù).
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+    node distance=0.45cm,
+    font=\footnotesize\sffamily,
+    box/.style={
+        rectangle, rounded corners=1.2mm, draw=black, line width=0.7pt,
+        fill=white, align=center, minimum width=2.95cm, minimum height=1.15cm, inner sep=4pt
+    },
+    arr/.style={-{Latex[length=2.1mm,width=1.5mm]}, thick, color=black}
+]
+    \node[box, fill=black!5] (b1) {\textbf{1. Seed Retrieval}\\Dense Vector ($K_{\text{seed}}=12$)};
+    \node[box, right=0.55cm of b1] (b2) {\textbf{2. Mở rộng 1-hop KG}\\\texttt{KGRetrievePostProcessor}\\(chung thực thể $h, t$)};
+    \node[box, right=0.55cm of b2] (b3) {\textbf{3. Phân nhóm WCC + MST}\\\texttt{MultiGraph} + cạnh \texttt{query}\\\texttt{GraphFilterPostProcessor}};
+    \node[box, right=0.55cm of b3] (b4) {\textbf{4. Rerank cấp nhóm}\\Cross-Encoder Tầng 1\\Cắt \texttt{top\_k} (\texttt{orig\_break})};
+    \draw[arr] (b1) -- (b2);
+    \draw[arr] (b2) -- (b3);
+    \draw[arr] (b3) -- (b4);
+\end{tikzpicture}%
+}
+\caption{Luồng 4 giai đoạn tuần tự của thuật toán KG2RAG nguyên bản (\textit{Baseline}).}
+\label{fig:kg2rag_base}
+\end{figure}
+
+Bảng~\ref{tab:kg2_convert} tóm tắt quá trình chuyển đổi từ mã nguồn gốc tiếng Anh (\texttt{nju-websoft/KG2RAG}) sang bài toán pháp luật Việt Nam trong \texttt{MY\_LEGAL\_AI}.
+
+\begin{table}[htbp]
+\centering
+\caption{Chuyển đổi và tích hợp các thành phần KG2RAG cho miền pháp luật Việt Nam.}
+\label{tab:kg2_convert}
+{\footnotesize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}L{2.9cm} L{4.5cm} Y@{}}
+\toprule
+\textbf{Thành phần} & \textbf{Bản gốc (\texttt{KG2RAG} tiếng Anh)} & \textbf{Hệ thống \texttt{MY\_LEGAL\_AI} đã chuyển đổi} \\
+\midrule
+Đơn vị tri thức & Đoạn văn Wikipedia (\texttt{entity\#\#seq}) & \textbf{Điều luật tiếng Việt} (\texttt{article\_id\#\#0}) kèm metadata (\texttt{law\_name}, \texttt{chapter\_title}, \texttt{tags}, \texttt{actor\_focus}) \\
+Embedding Model & Vector index chuẩn LlamaIndex & \textbf{\texttt{BAAI/bge-m3}} (\texttt{FP16} CUDA) $+$ \texttt{ChromaDB} (\texttt{chroma\_1}) \\
+Reranker Model & \texttt{FlagReranker} (\texttt{bge-reranker-large}) & \textbf{\texttt{BAAI/bge-reranker-v2-m3}} (đa ngữ, \texttt{FP16} dùng chung VRAM) \\
+Trích xuất KG & Bộ ba tiếng Anh có sẵn & \textbf{\texttt{llama3.1:8b}} trích xuất \texttt{(h\#\#r\#\#t)} từ \texttt{articles\_merged.json} ra \texttt{legal\_kg\_triplets.json} ($1.893$ bộ ba / $868$ điều) \\
+Sinh câu trả lời & Prompt QA ngắn & \textbf{\texttt{llama3.1:8b}} sinh lập luận pháp lý chuẩn \textbf{IRAC} \\
+Tích hợp Pipeline & Script rời & Gói gọn trong \texttt{kg2rag\_retriever.py} kế thừa \texttt{BaseRetriever} \\
+\bottomrule
+\end{tabularx}}
+\end{table}
+
+\noindent\textbf{Hai điểm nghẽn của KG2RAG nguyên bản trên miền pháp luật Việt Nam:} Khi áp dụng trực tiếp luồng $4$ giai đoạn nêu trên vào kho văn bản luật tiếng Việt, thuật toán gốc bộc lộ hai hạn chế bản chất: (1) \textbf{Hiện tượng đỉnh Hub tạo siêu cụm WCC} --- các thực thể pháp lý phổ biến như \textit{``người lao động''}, \textit{``người sử dụng lao động''}, \textit{``cá nhân''} hay \textit{``tài sản''} đóng vai trò cầu nối bậc cao kéo hàng chục điều luật thuộc nhiều chủ đề khác nhau nhập vào một thành phần liên thông yếu (WCC) khổng lồ duy nhất, khiến chuỗi văn bản \texttt{cand\_str} tràn giới hạn $512$ token của Cross-Encoder và bị loãng chủ đề; và (2) \textbf{Cơ chế dừng cứng \texttt{orig\_break}} --- khi cụm hạng cao nhất có số điều lớn hơn $K$ làm tổng cộng dồn vượt $K$, vòng lặp bị ngắt lập tức và làm mất chính cụm phù hợp nhất. Hai điểm nghẽn này là động lực trực tiếp cho bốn cải tiến được trình bày trong các mục tiếp theo.
+
+\subsection{Cải tiến 1: Bước Seed Lai (\textit{Hybrid Seed: BM25 + Dense RRF})}
+\label{subsec:kg2_imp_seed}
+
+\textbf{Vấn đề bản gốc:} KG2RAG gốc chỉ dùng Dense Vector ($K_{\text{seed}} = 12$). Trong pháp luật tiếng Việt, người dùng hay kèm thuật ngữ chính xác (\textit{``đơn phương chấm dứt hợp đồng''}, \textit{``thời hiệu khởi kiện''}, \textit{``người giám hộ''}). Dense thuần đôi khi xếp các điều gần nghĩa nhưng sai thuật ngữ lên trên, khiến điều luật vàng rớt khỏi $12$ seed --- một khi đã mất ở bước Seed thì toàn bộ đồ thị phía sau không thể cứu lại được.
+
+\textbf{Giải pháp:} Thay bước Seed bằng truy xuất lai chạy song song BM25 ($K_{\text{bm25}} = 20$) và Dense ($K_{\text{dense}} = 20$), hợp nhất bằng công thức RRF~(\ref{eq:rrf}) với $k_{\text{rrf}} = 60$:
+\[
+    \text{RRF}(d) = \sum_{L \in \{L_{\text{BM25}},\, L_{\text{Dense}}\}} \frac{1}{k_{\text{rrf}} + \text{rank}_L(d)}
+\]
+trong đó $\text{rank}_L(d)$ là thứ hạng (tính từ $1$) của điều $d$ trong danh sách $L$ (bỏ qua nếu $d \notin L$), rồi chọn Top-$K_{\text{seed}} = 12$ điều luật có $\text{RRF}(d)$ cao nhất đưa vào mở rộng $1$-hop.
+
+\subsection{Cải tiến 2: Giải quyết Đỉnh Hub và Chia nhỏ Cụm lớn (PA1: \texttt{hub\_louvain\_mst})}
+\label{subsec:kg2_imp_pa1}
+
+\textbf{Vấn đề bản gốc (kèm ví dụ):} Các thực thể pháp lý cực phổ biến như \textit{``người sử dụng lao động''}, \textit{``người lao động''}, \textit{``cá nhân''}, \textit{``tài sản''} tạo thành \textbf{đỉnh Hub}. Giả sử người dùng hỏi: \textit{``Người sử dụng lao động chậm trả tiền lương cho người lao động thì bị xử lý thế nào?''}. Tập ứng viên $1$-hop gồm $4$ điều về \textit{chậm trả lương}, $5$ điều về \textit{sa thải} và $3$ điều về \textit{thai sản/an toàn lao động}. Vì cả $12$ điều đều có bộ ba nhắc \textit{``người sử dụng lao động''}, hàm \texttt{nx.connected\_components} gộp tất cả thành \textbf{1 siêu cụm WCC duy nhất} $\rightarrow$ chuỗi \texttt{cand\_str} vượt $512$ token, bị cắt cụt và loãng chủ đề.
+
+\textbf{Giải pháp 4 bước (\texttt{external/KG2RAG/code/util/kg\_strategies/grouping.py}):}
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Phát hiện và tạm tách đỉnh Hub theo số điều luật nguồn khác nhau (\texttt{doc\_deg}):}
+    Với mỗi đỉnh thực thể $v \in V(g)$, đếm số lượng điều luật phân biệt chứa $v$ (bỏ qua cạnh giả \texttt{source="query"}):
+    \begin{gather}
+        \text{doc\_deg}(v) = \big|\{\,\text{source}(e) \mid e \in E(v),\; \text{source}(e) \neq \text{"query"}\,\}\big| \label{eq:doc_deg} \\
+        \tau_{\text{hub}} = \max\!\left(6,\; \left\lfloor \frac{|V(g)|}{5} \right\rfloor\right) \label{eq:tau_hub}
+    \end{gather}
+    \noindent\textbf{Trong đó:} $E(v)$ là tập các cạnh kề đỉnh $v$; $\text{source}(e)$ là mã điều luật sinh ra bộ ba của cạnh $e$; $|V(g)|$ là tổng số đỉnh thực thể của đồ thị con ứng viên; và $\tau_{\text{hub}}$ là ngưỡng xác định Hub. Nếu $\text{doc\_deg}(v) \ge \tau_{\text{hub}}$ thì đưa $v$ vào tập Hub $\mathcal{H}$.\\
+    \noindent\textbf{Ý nghĩa:} Đếm theo \textit{số điều luật khác nhau} thay vì tổng số cạnh \texttt{MultiGraph} giúp tránh nhận nhầm một thực thể chuyên biệt chỉ xuất hiện trong $1$ điều luật nhưng lặp lại trong $5$ bộ ba. Khi tạm loại bỏ $\mathcal{H}$ để dựng đồ thị đã tỉa $G' = g[V \setminus \mathcal{H}]$ rồi mới tách WCC, các cầu nối chung biến mất nên cụm \textit{chậm lương} và cụm \textit{sa thải} tự động tách rời thành hai cụm độc lập.
+
+    \item \textbf{Chia nhỏ cụm còn lớn bằng Community Detection (Louvain):}
+    Nếu một WCC trong $G'$ vẫn có kích thước vượt ngưỡng $|V_{\text{wcc}}| > M = \max(K + 2, 6)$, hệ thống ép trọng số về dương $w'(u, v) = \max(10^{-4}, w(u, v))$ rồi chạy thuật toán \textbf{Louvain} \cite{blondel2008louvain} tối ưu hóa hàm \textbf{Modularity $Q$}:
+    \begin{equation}
+        Q = \frac{1}{2m} \sum_{u, v} \left[A_{uv} - \gamma_{\text{louvain}}\,\frac{k_u k_v}{2m}\right] \delta(c_u, c_v)
+        \label{eq:modularity}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $A_{uv}$ là trọng số cạnh giữa hai đỉnh $u, v$; $k_u = \sum_v A_{uv}$ là tổng trọng số cạnh kề đỉnh $u$; $m = \frac{1}{2}\sum_{u,v} A_{uv}$ là tổng trọng số toàn đồ thị con; $c_u$ là nhãn cộng đồng của đỉnh $u$; $\delta(c_u, c_v) = 1$ nếu $u$ và $v$ cùng cộng đồng, ngược lại bằng $0$; và $\gamma_{\text{louvain}} = 1{,}2$ là tham số độ phân giải (\textit{resolution}).\\
+    \noindent\textbf{Ý nghĩa trực quan:} $Q$ càng lớn chứng tỏ mật độ liên kết \textit{nội cụm} càng chặt so với ngẫu nhiên; việc đặt $\gamma_{\text{louvain}} = 1{,}2 > 1{,}0$ hướng thuật toán chia tách các cụm hỗn tạp thành những \textbf{tiểu cụm nhỏ, gọn một chủ đề pháp lý}.
+
+    \item \textbf{Tỉa bằng Cây khung cực đại (MST) \& Bảo toàn các điều luật độc lập sau tách Hub:}
+    Trên mỗi tiểu cụm $G_c$, giữ lại bộ khung liên kết có tổng trọng số lớn nhất bằng cây khung cực đại:
+    \begin{equation}
+        T^* = \arg\max_{T \subseteq G_c,\; T\text{ là cây khung}} \sum_{e \in E(T)} w(e)
+        \label{eq:mst}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $G_c$ là đồ thị con của tiểu cụm; $T$ duyệt qua mọi cây khung nối thông toàn bộ đỉnh của $G_c$ không tạo chu trình; $E(T)$ là tập cạnh thuộc cây $T$; và $w(e)$ là trọng số cạnh (điểm của điều luật). Sau khi rút danh sách điều từ các cạnh của $T^*$, những điều luật trước đó chỉ nối với phần còn lại thông qua các đỉnh Hub (nên chưa xuất hiện ở tiểu cụm nào sau khi tách $\mathcal{H}$) được hệ thống bảo toàn thành các cụm đơn xếp theo trọng số $w(e)$ giảm dần để không bị bỏ sót.
+
+    \item \textbf{Giới hạn đại diện cụm Tầng 1 (\texttt{max\_repr\_docs = 6}):}
+    Khi ghép chuỗi \texttt{cand\_str} để Cross-Encoder Tầng 1 chấm điểm xếp hạng cụm, hệ thống chỉ nối văn bản của tối đa $6$ điều có điểm cao nhất làm đại diện chủ đề nhằm giữ độ dài đầu vào trong ngưỡng $512$ token, trong khi vẫn giữ nguyên toàn bộ danh sách điều của cụm cho pha chọn lọc Tầng 2 (trình bày chi tiết tại Mục~\ref{subsec:kg2_imp_margin}). \textit{Ví dụ:} Nếu một tiểu cụm gồm $10$ điều luật, Tầng 1 chỉ ghép $6$ điều đầu bảng vào \texttt{cand\_str} để tránh bị cắt cụt ngữ cảnh, còn cả $10$ điều vẫn được bảo toàn đầy đủ cho bước chấm chi tiết từng điều luật ở Tầng 2 (xem Mục~\ref{subsec:kg2_imp_margin}).
+\end{enumerate}
+
+\subsection{Cải tiến 3: Khai thác Quan hệ \texttt{rel} và Nhãn \texttt{tags} (PA2: \texttt{tag\_rel\_graph})}
+\label{subsec:kg2_imp_pa2}
+
+\textbf{Vấn đề bản gốc:} (1) Quan hệ động từ $r$ tiếng Việt (ví dụ \textit{``phải trả thêm''}, \textit{``chậm trả''}) bị bỏ phí vì điều kiện cứng \texttt{ngram\_overlap(r, query) >= 0.90} hầu như trả về \texttt{False} khi người hỏi diễn đạt khác một chút; (2) Trường \texttt{tags} sẵn có trong dữ liệu không được tận dụng; (3) Các cạnh giả \texttt{source="query"} vô tình nối dính lại các nhánh Hub vừa tách.
+
+\textbf{Giải pháp 4 bước (\texttt{external/KG2RAG/code/util/kg\_strategies/graph\_builder.py}):}
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Tính trọng số độ hiếm $\text{IDF}_{\text{tag}}(t)$ cho từng nhãn \texttt{tag}:}
+    \begin{equation}
+        \text{IDF}_{\text{tag}}(t) = \ln\!\left(\frac{N + 1}{\text{df}(t) + 1}\right) + 1{,}0
+        \label{eq:tag_idf}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $N$ là tổng số điều luật ($N = 909$); $\text{df}(t)$ là số điều luật mang nhãn $t$; cộng $1$ trong tử/mẫu giúp tránh chia cho $0$ (làm mượt Laplace), và cộng $1{,}0$ giữ trọng số luôn dương. Các nhãn quá rộng (\textit{``dan\_su''}, \textit{``lao\_dong''}) có $\text{IDF}_{\text{tag}}(t) < \tau_{\text{idf}} = 0{,}5$ sẽ bị hạ quyền so với nhãn hẹp (\textit{``cham\_tra\_luong''}).
+
+    \item \textbf{Tách đỉnh Hub theo ngữ cảnh nhãn đại diện \texttt{best\_tag} ($t^*$):}
+    Một thực thể $v$ bị coi là Hub nếu thỏa một trong hai điều kiện:
+    \begin{equation}
+        \text{df}_{\text{global}}(v) \ge 25 \qquad \text{hoặc} \qquad
+        \text{df}_{\text{local}}(v) \ge \max\!\left(4,\; \left\lfloor \frac{|N_{\text{cand}}|}{4} \right\rfloor\right)
+        \label{eq:pa2_hub}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $\text{df}_{\text{global}}(v)$ là số điều luật chứa thực thể $v$ trên toàn kho; $\text{df}_{\text{local}}(v)$ là số điều chứa $v$ trong tập ứng viên hiện tại; $|N_{\text{cand}}|$ là số lượng điều luật ứng viên sau mở rộng $1$-hop. Khi duyệt từng điều luật $a$, chọn nhanh trong $O(1)$ nhãn đại diện $t^*$ (ưu tiên nhãn trong \texttt{tags(a)} xuất hiện trong câu hỏi không dấu $\text{slug}(q)$ và có $\text{IDF}_{\text{tag}}(t) \ge 0{,}5$; nếu không có thì lấy nhãn $\text{IDF}_{\text{tag}}$ cao nhất của điều $a$), rồi đổi tên đỉnh Hub: $v \to \text{``}v\text{::}t^*\text{''}$.\\
+    \noindent\textbf{Ví dụ minh họa:} Cùng thực thể \textit{``người sử dụng lao động''}, các điều tiền lương nối vào đỉnh \texttt{người sử dụng lao động::tien\_luong}, còn các điều sa thải nối vào \texttt{người sử dụng lao động::sa\_thai} --- tách sạch hai chủ đề mà không mất bất kỳ cạnh nào.
+
+    \item \textbf{Công thức trọng số cạnh tổng hợp bám sát truy vấn (Query-aware Edge Weight):}
+    Chuẩn hóa tiếng Việt không dấu, tách token dài $\ge 2$ ký tự ($\text{Tok}(\cdot)$), tính độ khớp mềm giữa bộ ba $(h, r, t)$ và câu hỏi $q$:
+    \begin{gather}
+        \text{sim}_{\text{tok}}(s, q) = \frac{|\text{Tok}(s) \cap \text{Tok}(q)|}{|\text{Tok}(s)|} \label{eq:sim_tok} \\
+        \text{rel\_sim}(h, r, t, q) = \max\!\Big(\text{sim}_{\text{tok}}(r, q),\; \text{sim}_{\text{tok}}(h \oplus r \oplus t,\, q)\Big) \label{eq:rel_sim}
+    \end{gather}
+    Tính điểm thưởng chủ đề \texttt{tag\_boost} cho điều luật $a$:
+    \begin{equation}
+        \text{tag\_score}(a, q) = \sum_{\substack{t \in \text{tags}(a),\; t \in \text{slug}(q) \\ \text{IDF}_{\text{tag}}(t) \ge 0{,}5}} \text{IDF}_{\text{tag}}(t), \qquad
+        \text{tag\_boost}(a, q) = \min\!\left(1{,}0,\; \frac{\text{tag\_score}(a, q)}{3{,}0}\right)
+        \label{eq:tag_boost}
+    \end{equation}
+    Hợp nhất thành trọng số cạnh cuối cùng:
+    \begin{equation}
+        w(e) = \alpha_{\text{node}} \cdot \text{node\_score}(a) + \beta_{\text{rel}} \cdot \text{rel\_sim}(h, r, t, q) + \gamma_{\text{tag}} \cdot \text{tag\_boost}(a, q)
+        \label{eq:edge_weight_pa2}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $\text{sim}_{\text{tok}}(s, q) \in [0, 1]$ đo tỷ lệ token của chuỗi $s$ xuất hiện trong câu hỏi $q$; ký hiệu $h \oplus r \oplus t$ là phép nối chuỗi chủ thể, quan hệ và đối tượng cách nhau bởi dấu cách; $\text{slug}(q)$ là câu hỏi đã bỏ dấu và nối gạch dưới để so khớp nhãn; $\text{node\_score}(a)$ là điểm truy xuất ban đầu của điều luật $a$; hằng số $3{,}0$ dùng chuẩn hóa điểm thưởng nhãn về đoạn $[0, 1]$; và bộ trọng số $\alpha_{\text{node}} = 1{,}0$, $\beta_{\text{rel}} = 0{,}35$, $\gamma_{\text{tag}} = 0{,}35$ giúp ưu tiên các cạnh có quan hệ $r$ và nhãn chủ đề khớp câu hỏi, định hướng MST giữ đúng mạch lập luận.
+
+    \item \textbf{Chống nối chéo lại Hub ở cạnh \texttt{source="query"}:}
+    Chỉ nối cạnh đồng xuất hiện (\texttt{weight = 0.0}) giữa các thực thể \textbf{không phải Hub}, tuyệt đối không nối bắc cầu qua các nhánh \texttt{hub::tag} đã tách. \textit{Ví dụ:} Khi câu hỏi có cụm từ \textit{``người sử dụng lao động''}, việc chặn cạnh cầu nối \texttt{query} trên đỉnh Hub giúp ngăn không cho hai nhánh đã phân tách là \texttt{người sử dụng lao động::tien\_luong} và \texttt{người sử dụng lao động::sa\_thai} bị nhập ngược trở lại thành một siêu cụm.
+\end{enumerate}
+
+\subsection{Cải tiến 4: Chọn lọc Tầng 2 bằng Điểm lai và Cắt tỉa theo Ngưỡng động (\texttt{margin\_rerank})}
+\label{subsec:kg2_imp_margin}
+
+\textbf{Vấn đề bản gốc (kèm ví dụ):} Cơ chế \texttt{orig\_break} dừng ngay khi gặp cụm làm vượt quá $K$, dễ bỏ luôn cụm hạng 1 nếu cụm đó có $> K$ điều. Ngay cả bản $2$-tier trung gian (\texttt{gt\_topk\_rerank}) chỉ chấm lại khi cụm lớn hơn $K$; nếu đặt $K = 5$ và Cụm 1 có $4$ điều $[A, B, C, D]$ với điểm Cross-Encoder lần lượt $[0{,}92;\, 0{,}85;\, 0{,}15;\, 0{,}05]$, nó lấy cả $4$ điều --- làm hai điều ``ăn ké'' $C, D$ ($0{,}15;\, 0{,}05$) chiếm mất chỗ của điều $E$ ($0{,}85$) ở Cụm 2.
+
+\textbf{Giải pháp 3 bước (\texttt{external/KG2RAG/code/util/kg\_strategies/selector.py}):}
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Chấm điểm Cross-Encoder Tầng 2 theo lô (\textit{single-batch rerank}):} Duyệt lần lượt các cụm theo thứ tự điểm Tầng 1 giảm dần và thu thập tối đa $P_{\max} = \max(3K, 18)$ điều luật không trùng lặp, sau đó đưa toàn bộ tập ứng viên này qua Cross-Encoder Tầng 2 trong \textbf{một lần suy luận theo lô duy nhất} để tính điểm $S_{\text{CE}}(q, d) \in [0, 1]$ cho từng điều luật đơn lẻ.
+    \item \textbf{Tính điểm lai (Hybrid Article + Cluster Score):}
+    \begin{equation}
+        S_{\text{hyb}}(d) = \lambda_{\text{ce}} \cdot S_{\text{CE}}(q, d) + (1 - \lambda_{\text{ce}}) \cdot S_{\text{cluster}}(C_d)
+        \label{eq:margin_hybrid}
+    \end{equation}
+    \noindent\textbf{Trong đó:} $S_{\text{CE}}(q, d)$ là điểm Cross-Encoder Tầng 2 riêng của điều luật $d$; $S_{\text{cluster}}(C_d)$ là điểm Tầng 1 của cụm $C_d$ chứa $d$; và $\lambda_{\text{ce}} = 0{,}75$ giữ $75\%$ trọng số cho mức độ khớp trực tiếp của từng điều luật, cộng thêm $25\%$ uy tín ngữ cảnh từ cụm chứa nó.
+    \item \textbf{Cắt tỉa theo ngưỡng biên độ động $+$ ngưỡng sàn (\textit{Margin Pruning}):}
+    \begin{equation}
+        s_{\max}(C) = \max_{d' \in C} S_{\text{CE}}(q, d'), \qquad
+        \theta(C) = \max\!\big(\tau_{\min},\; r \cdot s_{\max}(C)\big)
+        \label{eq:margin_thresh}
+    \end{equation}
+    Giữ điều $d \in C$ vào tập ưu tiên khi và chỉ khi $S_{\text{CE}}(q, d) \ge \theta(C)$.\\
+    \noindent\textbf{Trong đó:} $s_{\max}(C)$ là điểm cao nhất trong cụm $C$; $r = 0{,}65$ (\texttt{margin\_ratio}) là tỷ lệ biên độ tương đối so với điều tốt nhất cụm (trên tập $400$ chuẩn tinh chỉnh lưới cho $r = 0{,}55$); và $\tau_{\min} = 0{,}15$ (\texttt{min\_score}) là ngưỡng sàn chặn trường hợp cả cụm đều nhiễu (ví dụ $s_{\max} = 0{,}10$, nếu không có $\tau_{\min}$ thì ngưỡng tụt còn $0{,}065$ vẫn cho qua). Nếu số điều giữ được $< K$, hệ thống lấy bù từ các điều bị loại theo $S_{\text{hyb}}$ giảm dần (\textit{fallback}) để luôn trả đủ Top-$K$.\\
+    \noindent\textbf{Áp dụng lại ví dụ trên:} Cụm 1 có điểm $[0{,}92;\, 0{,}85;\, 0{,}15;\, 0{,}05]$ $\Rightarrow s_{\max} = 0{,}92 \Rightarrow \theta(C_1) = \max(0{,}15;\, 0{,}65 \times 0{,}92) = \mathbf{0{,}598}$. Hai điều $[0{,}92;\, 0{,}85]$ được giữ, hai điều ăn ké $[0{,}15;\, 0{,}05]$ bị loại, nhường chỗ cho điều $E$ ($0{,}85$) ở Cụm 2.
+\end{enumerate}
+
+\subsection{Phương án đối chứng không cụm (\texttt{flat\_all + flat\_rerank})}
+\label{subsec:kg2_flat}
+
+Để đo khách quan đóng góp thực sự của bước dựng đồ thị và phân cụm/MST so với xếp hạng phẳng, hệ thống cài đặt thêm cấu hình đối chứng \textbf{KG2 Control} (\texttt{group\_\allowbreak strategy="flat\_all"}, \texttt{select\_\allowbreak strategy=\allowbreak "flat\_rerank"}) chạy qua cùng giao diện:
+\[
+    \text{Hybrid Seed } (12) \longrightarrow \text{Mở rộng } 1\text{-hop KG} \longrightarrow \text{Cross-Encoder phẳng toàn bộ ứng viên} \longrightarrow \text{Top-}K
+\]
+Cấu hình này giúp đối chiếu công bằng giữa \textbf{lọc có cấu trúc cụm (PA1, PA2)} và \textbf{xếp hạng phẳng (\textit{Flat Rerank})} trên cùng tập ứng viên đầu vào.
+
+\begin{monobox}[Thuật toán 3: Truy xuất KG2RAG Cải tiến (PA1/PA2 + Margin Pruning)]
+\small
+\textbf{Đầu vào:} Câu hỏi $q$, đồ thị bộ ba \texttt{doc2kg}, nhãn \texttt{art\_tags}, trọng số \texttt{tag\_idf}, tham số $K_{\text{seed}}=12$, $\lambda_{\text{ce}}=0{,}75$, $r$, $\tau_{\min}$, $K$.\\
+\textbf{Đầu ra:} Top-$K$ điều luật xếp hạng giảm dần theo điểm lai $S_{\text{hyb}}$.
+\begin{enumerate}[leftmargin=1.4em, itemsep=1.5pt]
+    \item Tìm $12$ hạt giống bằng \textit{Hybrid Seed} (BM25 + Dense RRF, công thức~\ref{eq:rrf}).
+    \item Mở rộng $1$-hop qua thực thể chung bằng \texttt{KGRetrievePostProcessor} (bỏ thực thể xuất hiện $> 20$ điều; lấy tối đa $5$ điều/thực thể).
+    \item Dựng đồ thị và phân cụm theo chiến lược chọn:
+    \begin{itemize}[leftmargin=1.2em, nosep]
+        \item \textit{PA1 (\texttt{hub\_louvain\_mst}):} Tách Hub theo \texttt{doc\_deg}~(\ref{eq:doc_deg}), tách cụm lớn bằng Louvain~(\ref{eq:modularity}), tỉa MST~(\ref{eq:mst}) và bảo toàn các điều luật độc lập sau tách Hub.
+        \item \textit{PA2 (\texttt{tag\_rel\_graph}):} Tách Hub theo \texttt{best\_tag} IDF~(\ref{eq:tag_idf})--(\ref{eq:pa2_hub}), gán trọng số cạnh bám truy vấn~(\ref{eq:rel_sim})--(\ref{eq:edge_weight_pa2}), không nối chéo Hub ở cạnh \texttt{query}, rồi chạy \texttt{wcc\_mst}.
+    \end{itemize}
+    \item Chấm Cross-Encoder Tầng 1 cấp cụm (giới hạn \texttt{max\_repr\_docs=6}); gom tối đa $\max(3K, 18)$ điều từ các cụm dẫn đầu chấm Cross-Encoder Tầng 2 trong $1$ batch lấy $S_{\text{CE}}(q, d)$.
+    \item Tính $S_{\text{hyb}}(d)$ theo~(\ref{eq:margin_hybrid}) và lọc theo ngưỡng biên độ động $\theta(C)$~(\ref{eq:margin_thresh}); nếu thiếu $K$ thì bù theo $S_{\text{hyb}}$ giảm dần.
+\end{enumerate}
+\end{monobox}
+
+% ==============================================================================
+% MỤC 3.5: ĐỊNH DẠNG NGỮ CẢNH PHÂN CẤP & SINH LẬP LUẬN IRAC
+% ==============================================================================
+\section{Định dạng Ngữ cảnh Phân cấp và Sinh Lập luận chuẩn IRAC}
+\label{sec:method_irac}
+
+Sau pha truy xuất, chất lượng câu trả lời của mô hình cục bộ \texttt{llama3.1:8b} \cite{dubey2024llama3} phụ thuộc trực tiếp vào cách cấu trúc ngữ cảnh và ràng buộc trong Prompt (\texttt{src/generation/formatter.py} và \texttt{prompts.py}):
+
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Định dạng ngữ cảnh phân cấp (\texttt{ContextFormatter.format(..., style="auto")}):}
+    Khi phát hiện kết quả có vai trò đồ thị, hệ thống tự động gắn nhãn tường minh cho từng căn cứ:
+    \begin{itemize}[leftmargin=5mm, nosep]
+        \item \texttt{[ĐIỀU LUẬT CHÍNH]} cho các hạt giống trực tiếp (kèm dòng \texttt{Dẫn chiếu tới: Điều X, Y} nếu có).
+        \item \texttt{[ĐIỀU LUẬT ĐƯỢC DẪN CHIẾU\allowbreak\ (từ Điều X)]} cho các điều phụ thuộc theo cạnh \texttt{REFERENCES}.
+        \item \texttt{[ĐIỀU LUẬT MỞ RỘNG QUA ĐỒ THỊ (PPR)]} cho các điều tìm được qua lan truyền Weighted PPR.
+    \end{itemize}
+    Đồng thời, hệ thống hiển thị rõ số Khoản nếu kết quả ở cấp \texttt{Clause} (ví dụ: \textit{Điều 36 (Khoản 2) Bộ luật Lao động 2019}) cùng dòng phân cấp \texttt{Chương -- Tiêu đề chương} giúp LLM tách bạch chế định \textit{Hợp đồng lao động} với \textit{Kỷ luật lao động}.
+
+    \item \textbf{Thiết kế Prompt chuẩn IRAC chống nhầm lẫn chủ thể:}
+    \texttt{SYSTEM\_PROMPT} định danh vai trò trợ lý pháp lý chuyên về Luật Lao động và Luật Dân sự Việt Nam, đặt ràng buộc cứng: \textit{``Phân biệt rõ chủ thể áp dụng của từng điều luật (người lao động vs. người sử dụng lao động) và chỉ trích dẫn đúng nội dung từ ngữ cảnh được cung cấp''}. \texttt{OllamaClient} (\texttt{llama3.1:8b}, \texttt{temperature = 0.2}, \texttt{num\_ctx = 8192}) sinh câu trả lời theo đúng $4$ mục \textbf{Issue -- Rule -- Application -- Conclusion} kèm trích dẫn số hiệu điều khoản cụ thể.
+\end{enumerate}

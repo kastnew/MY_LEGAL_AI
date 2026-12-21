@@ -1,0 +1,69 @@
+\chapter{Giới thiệu}
+\label{ch:intro}
+
+\section{Bối cảnh và Đặc thù bài toán Hỏi -- Đáp Pháp luật Việt Nam}
+\label{sec:intro_context}
+
+Trong bối cảnh nhu cầu tra cứu, đối chiếu và giải thích quy định pháp luật của người dân và doanh nghiệp tại Việt Nam ngày càng tăng, hai đạo luật nền tảng điều chỉnh trực tiếp phần lớn các quan hệ đời thường là \textbf{Bộ luật Dân sự năm 2015} (Luật số \texttt{91/2015/QH13}) \cite{blds2015} và \textbf{Bộ luật Lao động năm 2019} (Luật số \texttt{45/2019/QH14}) \cite{blld2019}. Tuy nhiên, khi gặp các tình huống thực tế (như bị sa thải không báo trước, chậm trả lương, tranh chấp hợp đồng vay tài sản hoặc di chúc), người dùng thường đặt câu hỏi bằng ngôn ngữ đời thường thay vì thuật ngữ pháp lý chuẩn, khiến việc tự tra cứu văn bản quy phạm pháp luật trở nên khó khăn.
+
+So với các bài toán hỏi -- đáp trên miền tri thức mở thông thường, truy xuất và tư vấn pháp luật Việt Nam đặt ra \textbf{hai đặc thù cốt lõi}:
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Tính liên kết chéo và cấu trúc phân cấp chặt chẽ:} Văn bản quy phạm pháp luật được tổ chức nghiêm ngặt theo cây thứ bậc \textit{Bộ luật $\rightarrow$ Phần $\rightarrow$ Chương $\rightarrow$ Mục $\rightarrow$ Điều $\rightarrow$ Khoản $\rightarrow$ Điểm}. Đồng thời, một điều luật thường dẫn chiếu trực tiếp sang điều khác (ví dụ: \textit{Điều 41} Bộ luật Lao động 2019 dẫn chiếu sang \textit{Điều 36}, \textit{Điều 39}, \textit{Điều 46}) hoặc đi kèm các điều liền kề quy định ngoại lệ, bồi thường và thủ tục. Nếu chỉ tìm kiếm từng đoạn độc lập, hệ thống dễ bỏ sót các điều liên đới quan trọng.
+    \item \textbf{Khoảng cách ngôn ngữ, hiệu lực và chủ thể pháp lý:} Người dùng hỏi bằng cách diễn đạt tự nhiên (\textit{``bị công ty sa thải không báo trước''}), trong khi văn bản luật dùng thuật ngữ chuẩn (\textit{``đơn phương chấm dứt hợp đồng lao động trái pháp luật''}). Ngoài ra, hệ thống chỉ được trích dẫn văn bản đang có hiệu lực (\texttt{status="active"}) và phải phân biệt rạch ròi chủ thể mang quyền/nghĩa vụ (ví dụ: \textit{người lao động} ở Điều 40 với \textit{người sử dụng lao động} ở Điều 41).
+\end{enumerate}
+
+Các mô hình ngôn ngữ lớn (LLM) suy luận thuần túy không có ngữ cảnh bổ trợ dễ gặp hiện tượng \textit{ảo giác pháp lý} (bịa số điều luật, trộn quy định đã hết hiệu lực hoặc nhầm chế tài). Kỹ thuật \textit{Retrieval-Augmented Generation (RAG)} \cite{lewis2020rag} khắc phục một phần hạn chế này bằng cách neo câu trả lời vào văn bản truy xuất được. Tuy vậy, RAG phẳng truyền thống vẫn gặp giới hạn khi xử lý các vụ việc phức tạp đòi hỏi truy vết nhiều điều luật liên kết chéo. Do đó, nghiên cứu này tiếp cận bài toán theo lộ trình tiến hóa từ RAG cơ bản, RAG lai, đến các kiến trúc Đồ thị Tri thức Pháp lý (\textit{Weighted PPR GraphRAG} và \textit{KG2RAG cải tiến}).
+
+\section{Phát biểu bài toán hình thức}
+\label{sec:intro_problem}
+
+\begin{monobox}[Phát biểu bài toán Hỏi -- Đáp Pháp lý Việt Nam]
+Cho kho văn bản quy phạm pháp luật đang có hiệu lực $\mathcal{D} = \{d_1, d_2, \dots, d_N\}$ và một truy vấn tình huống đời thực $q$ bằng tiếng Việt. Hệ thống giải quyết bài toán qua hai pha liên tiếp:
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Pha Truy xuất (Legal Retrieval):} Tìm tập con có thứ tự gồm tối đa $K$ đơn vị điều luật tối ưu $\mathcal{R}_K(q) = (d_{(1)}, d_{(2)}, \dots, d_{(K)}) \subset \mathcal{D}$ sao cho vừa tối đa hóa độ bao phủ tập điều luật chuẩn $\mathcal{G}(q)$ (bao gồm cả điều chính và điều dẫn chiếu), vừa duy trì độ trễ truy vấn hợp lý khi triển khai cục bộ.
+    \item \textbf{Pha Sinh lập luận (Legal IRAC Generation):} Từ cặp $(q, \mathcal{R}_K(q))$, sinh câu trả lời có căn cứ pháp lý tuân thủ nghiêm ngặt cấu trúc \textbf{IRAC} bốn phần: \textit{Issue} (Vấn đề pháp lý cần giải quyết), \textit{Rule} (Quy phạm và điều khoản áp dụng), \textit{Application} (Đối chiếu tình tiết với quy định, phân biệt rõ chủ thể) và \textit{Conclusion} (Kết luận phương án xử lý).
+\end{enumerate}
+\end{monobox}
+
+\noindent\textbf{Trong đó:}
+\begin{itemize}[leftmargin=6mm, itemsep=1.5pt]
+    \item $\mathcal{D}$ là toàn bộ kho văn bản pháp luật đang có hiệu lực (trong nghiên cứu này gồm $N = 909$ điều luật thuộc Bộ luật Dân sự 2015 và Bộ luật Lao động 2019).
+    \item $d_i$ là điều luật thứ $i$, đi kèm cấu trúc phân cấp, tập Khoản $\mathcal{C}(d_i)$, siêu dữ liệu hiệu lực (\texttt{status=\allowbreak "active"}) và liên kết viện dẫn chéo.
+    \item $q$ là câu hỏi tình huống thực tế của người dùng viết bằng tiếng Việt tự nhiên.
+    \item $K$ là số lượng điều luật tối đa đưa vào danh sách kết quả đánh giá hoặc ngữ cảnh cho LLM (thường xét $K \in \{3, 5, 10\}$).
+    \item $\mathcal{R}_K(q)$ là danh sách có thứ tự gồm tối đa $K$ điều luật do hệ thống truy xuất trả về cho câu hỏi $q$; thứ tự phần tử phản ánh mức độ liên quan giảm dần.
+    \item $\mathcal{G}(q) \subseteq \mathcal{D}$ là tập điều luật chuẩn (\textit{ground-truth / gold articles}) thực sự cần thiết để giải quyết đầy đủ tình huống $q$, bao gồm cả điều chính lẫn các điều được dẫn chiếu.
+\end{itemize}
+
+\section{Mục tiêu và Các câu hỏi nghiên cứu}
+\label{sec:intro_objectives}
+
+Mục tiêu tổng quát của đề tài là nghiên cứu, thiết kế và đánh giá thực nghiệm hệ thống \texttt{MY\_LEGAL\_AI} vận hành hoàn toàn cục bộ, đảm bảo độ chính xác truy xuất cao, bảo toàn mạng lưới viện dẫn chéo giữa các điều luật và sinh lập luận minh bạch theo chuẩn IRAC. Cụ thể, đề tài tập trung vào ba mục tiêu:
+\begin{enumerate}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Xây dựng và kiểm chứng pipeline module hóa thống nhất qua bốn thế hệ kiến trúc:} Triển khai trọn vẹn lộ trình tiến hóa từ \textit{Naive Dense RAG} (phân đoạn cố định $500$ ký tự) $\rightarrow$ \textit{Hybrid RAG} (bảo toàn cấu trúc Điều luật, kết hợp BM25 + Dense RRF + Cross-Encoder) $\rightarrow$ \textit{Weighted PPR Clause-Level GraphRAG} (mở rộng liên kết cấu trúc và tái xếp hạng cấp Khoản) $\rightarrow$ \textit{KG2RAG cải tiến} (tổ chức cụm bộ ba tri thức và cắt tỉa biên độ), kết nối đồng nhất qua giao diện \texttt{BaseRetriever} tới pha sinh lập luận chuẩn IRAC.
+    \item \textbf{Thiết kế và cải tiến thuật toán chuyên biệt gắn với từng kiến trúc đồ thị:} Đối với \textit{Weighted PPR Clause-Level GraphRAG}, thiết kế cơ chế lan truyền \textit{Weighted Personalized PageRank} (PPR) dùng trọng số độ hiếm \textit{Log-IDF}, bung ứng viên xuống cấp Khoản và nâng cấp tự động về cấp Điều khi nhiều khoản cùng đạt ngưỡng cao. Đối với \textit{KG2RAG}, chuyển hóa và cải tiến từ mô hình cơ sở tiếng Anh sang miền pháp luật Việt Nam bằng hạt giống lai (\textit{Hybrid Seed}), tách đỉnh Hub kết hợp phân rã cộng đồng Louvain (\texttt{hub\_louvain\_mst}), đồ thị nhãn -- quan hệ bám truy vấn (\texttt{tag\_rel\_graph}) và chọn lọc biên độ động (\texttt{margin\_rerank}).
+    \item \textbf{Chuẩn hóa kho văn bản pháp luật đang có hiệu lực và đánh giá định lượng nghiêm ngặt:} Chuẩn hóa toàn vẹn $909$ điều luật thuộc Bộ luật Dân sự 2015 và Bộ luật Lao động 2019 kèm quy trình kiểm định chất lượng (KCS), đồng thời tiến hành đánh giá thực nghiệm khách quan trên hai bộ benchmark chuẩn ($400$ tình huống chuẩn) và phức tạp đa điều luật ($300$ tình huống khó).
+\end{enumerate}
+
+Nghiên cứu được dẫn dắt bởi \textbf{bốn câu hỏi nghiên cứu (RQ1--RQ4)} gắn trực tiếp với bốn thế hệ kiến trúc:
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{RQ1 (Từ Naive Dense đến Hybrid RAG):} Việc chuyển từ phân đoạn cố định $500$ ký tự sang phân đoạn bảo toàn trọn vẹn Điều luật kết hợp tìm kiếm lai \textit{Hybrid Search} (BM25 từ ghép tiếng Việt + Dense \texttt{BAAI/bge-m3} + RRF + Cross-Encoder) cải thiện độ chính xác truy xuất như thế nào so với \textit{Naive Dense RAG}?
+    \item \textbf{RQ2 (Weighted PPR Clause-Level GraphRAG):} Mô hình hóa cấu trúc văn bản luật thành Đồ thị Tri thức đa quan hệ (\textit{Law, Chapter, Article, Clause, Concept}) kết hợp lan truyền \textit{Weighted Personalized PageRank (PPR)} và bung ứng viên xuống cấp Khoản giải quyết bài toán đứt gãy viện dẫn chéo và cắt cụt $512$ token của Cross-Encoder ra sao?
+    \item \textbf{RQ3 (Cải tiến KG2RAG trên miền Pháp luật Việt Nam):} Trên đồ thị bộ ba tri thức $(h, r, t)$, các cải tiến hạt giống lai (\textit{Hybrid Seed}), tách đỉnh Hub và phân rã Louvain (\texttt{hub\_louvain\_mst}), liên kết nhãn ngữ nghĩa (\texttt{tag\_rel\_graph}) cùng chọn cụm theo biên độ (\texttt{margin\_rerank}) khắc phục nhược điểm siêu cụm và dừng cứng (\texttt{orig\_break}) của KG2RAG gốc như thế nào?
+    \item \textbf{RQ4 (Đánh đổi Chất lượng -- Độ trễ khi vận hành cục bộ):} Sự đánh đổi giữa độ bao phủ/độ chính xác truy xuất và thời gian xử lý trung bình diễn ra như thế nào giữa RAG phẳng và Graph-based RAG khi triển khai toàn bộ pipeline cục bộ kết hợp \texttt{llama3.1:8b} sinh lập luận IRAC?
+\end{itemize}
+
+\section{Phạm vi nghiên cứu và Bố cục báo cáo}
+\label{sec:intro_scope}
+
+\textbf{Phạm vi nghiên cứu:} Kho tri thức pháp luật trung tâm gồm trọn vẹn $909$ điều luật đang có hiệu lực của \textbf{Bộ luật Dân sự 2015} ($689$ điều) \cite{blds2015} và \textbf{Bộ luật Lao động 2019} ($220$ điều) \cite{blld2019}. Quá trình đánh giá tập trung vào hai bộ benchmark chính là tập \textbf{400 tình huống chuẩn} (trung bình $1,46$ điều/ca) và tập \textbf{300 tình huống khó đa điều luật} (trung bình $5,08$ điều/ca). Toàn bộ mô hình nhúng (\texttt{BAAI/bge-m3}), tái xếp hạng (\texttt{BAAI/bge-reranker-v2-m3}) và sinh ngôn ngữ (\texttt{llama3.1:8b} qua Ollama) đều vận hành cục bộ.
+
+\textbf{Bố cục báo cáo:} Báo cáo được tổ chức chặt chẽ thành 6 chương theo mạch đi từ vấn đề $\rightarrow$ cơ sở lý thuyết $\rightarrow$ thuật toán đề xuất $\rightarrow$ dữ liệu \& thiết lập thực nghiệm $\rightarrow$ kết quả \& phân tích $\rightarrow$ kết luận:
+\begin{itemize}[leftmargin=6mm, itemsep=2pt]
+    \item \textbf{Chương \ref{ch:related} -- Tổng quan nghiên cứu:} Trình bày các kỹ thuật truy xuất thưa/dày, Hybrid RAG, các biến thể Graph-based RAG (Microsoft GraphRAG, LightRAG, KG2RAG), cơ chế lan truyền Personalized PageRank (PPR) và phân tích \textbf{ba điểm nghẽn} cụ thể trên dữ liệu pháp luật Việt Nam làm cầu nối trực tiếp sang Chương~\ref{ch:method}.
+    \item \textbf{Chương \ref{ch:method} -- Phương pháp đề xuất và Thuật toán:} Trọng tâm của báo cáo, trình bày sâu kiến trúc hệ thống và thuật toán chi tiết của cả bốn thế hệ truy xuất (\textit{Naive Dense RAG}, \textit{Hybrid RAG}, \textit{Weighted PPR Clause-Level GraphRAG}, \textit{KG2RAG cải tiến}) cùng cơ chế sinh lập luận chuẩn IRAC, với mọi công thức đều được giải thích ký hiệu và minh họa trực quan.
+    \item \textbf{Chương \ref{ch:experiments} -- Dữ liệu, Thiết lập và Kịch bản Thực nghiệm:} Mô tả quy trình thu thập, chuẩn hóa văn bản luật và tình huống, ẩn danh PII, kiểm định KCS dữ liệu nguồn, cấu hình môi trường/mô hình, 7 cấu hình đối sánh và hệ thống độ đo đánh giá (kèm giải thích chi tiết từng công thức).
+    \item \textbf{Chương \ref{ch:results} -- Kết quả và Đánh giá:} Báo cáo kết quả định lượng trên tập 400 chuẩn, 300 khó, tinh chỉnh lưới siêu tham số Margin Pruning cho KG2RAG và đánh đổi độ chính xác -- độ trễ nhằm trả lời RQ1--RQ4.
+    \item \textbf{Chương \ref{ch:conclusion} -- Kết luận và Hướng phát triển:} Tổng kết đóng góp đạt được, chỉ ra các hạn chế kỹ thuật hiện tại và đề xuất hướng nâng cấp tiếp theo.
+    \item \textbf{Tài liệu tham khảo và Phụ lục Kỹ thuật:} Danh mục tài liệu trích dẫn, cấu trúc tổ chức mã nguồn chương trình, đặc tả JSON Schema 24 trường, bảng siêu tham số hệ thống và minh họa đầu ra IRAC thực tế.
+\end{itemize}
